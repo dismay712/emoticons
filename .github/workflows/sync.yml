@@ -51,10 +51,10 @@ jobs:
       - name: Run CDN integration tests
         run: node --test tests/*.mjs
 
-      - name: Download selected packs and build Artalk lists
+      - name: Build all Bilibili lists and download selected packs
         run: python scripts/sync.py --repo "$GITHUB_REPOSITORY" --ref "$SYNC_BRANCH"
 
-      - name: Validate generated lists and assets
+      - name: Validate all lists and selected assets
         run: python scripts/sync.py --repo "$GITHUB_REPOSITORY" --ref "$SYNC_BRANCH" --check
 
       - name: Commit generated files when changed

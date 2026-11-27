@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""同步选中的 BiliEmoji JSON，为每个包生成三种 Artalk 原生清单。
+"""转换上游全部 BiliEmoji JSON，并为选中的包下载仓库图片。
 
 Python 3.10+，仅使用标准库。默认优先 GIF；webp 模式依次选择 WebP/GIF/url。
---offline 使用已保存的源 JSON 和图片；--check 完全离线检查生成结果。
+全部上游包生成原生 Bilibili 清单；只有 config.packs 中的包下载图片。
+首次联网取得完整上游目录快照后，--offline 和 --check 均不请求网络。
 所有图片成功、校验通过后才更新清单；旧图片保留，避免已有评论链接失效。
 每包文件位于 packs/<id>/；根 artalk.*.json 仅为可选的绝对 URL 索引。
 """
@@ -12,8 +13,10 @@ from __future__ import annotations
 import argparse
 from collections import deque
 from concurrent.futures import ThreadPoolExecutor
+import gzip
 import hashlib
 from http.client import IncompleteRead
+import io
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -25,12 +28,16 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
+import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUTS = ("artalk.github.json", "artalk.cdn.json", "artalk.bilibili.json")
 PACK_OUTPUTS = ("github.json", "cdn.json", "bilibili.json")
-SCHEMA_VERSION = 2
-LAYOUT_VERSION = 2
+SCHEMA_VERSION = 3
+LAYOUT_VERSION = 3
+CATALOG_FILE = "sources/upstream.json.gz"
+MAX_ARCHIVE_BYTES = 100_000_000
+MAX_CATALOG_BYTES = 256_000_000
 HEADERS = {
     "User-Agent": "Mozilla/5.0 Emoticons-Artalk-Sync/1.0",
     "Referer": "https://www.bilibili.com/",
@@ -123,8 +130,14 @@ def load_config(path, repo=None, ref=None):
     upstream.setdefault("ref", "master")
     upstream.setdefault("directory", "list")
     packs = config.get("packs")
-    if not isinstance(packs, list) or not packs:
-        raise SyncError("packs 必须是非空数组")
+    if not isinstance(packs, list):
+        raise SyncError("packs 必须是数组；空数组表示只生成全部原生 Bilibili 清单")
+    if not isinstance(upstream["ref"], str) or not upstream["ref"].strip():
+        raise SyncError("upstream.ref 不能为空")
+    directory = upstream["directory"]
+    if (not isinstance(directory, str) or not directory or directory.startswith("/")
+            or any(part in {".", "..", ""} for part in directory.split("/"))):
+        raise SyncError("upstream.directory 必须是有效的仓库相对目录")
     for pack in packs:
         if not isinstance(pack, dict) or bool(pack.get("file")) == bool(pack.get("source")):
             raise SyncError("每个 pack 必须且只能提供 file 或 source")
@@ -194,12 +207,180 @@ def get_source(url, retries=2):
             time.sleep(0.5 * 2 ** attempt)
 
 
+def get_binary(url, max_bytes=MAX_ARCHIVE_BYTES, retries=2):
+    """读取有大小限制的上游归档；此函数不用于表情图片。"""
+    for attempt in range(retries + 1):
+        try:
+            with request(url) as response:
+                if response.status != 200:
+                    raise SyncError(f"上游归档需要 HTTP 200，实际为 {response.status}")
+                length = response.headers.get("Content-Length")
+                if length is not None and not length.isdigit():
+                    raise SyncError("上游归档的 Content-Length 无效")
+                expected = int(length) if length is not None else None
+                if expected is not None and expected > max_bytes:
+                    raise SyncError(f"上游归档超过 {max_bytes} 字节上限")
+                output = io.BytesIO()
+                while chunk := response.read(1024 * 1024):
+                    output.write(chunk)
+                    if output.tell() > max_bytes:
+                        raise SyncError(f"上游归档超过 {max_bytes} 字节上限")
+                if expected is not None and output.tell() != expected:
+                    raise EOFError("上游归档下载不完整")
+                return output.getvalue()
+        except Exception as error:
+            if isinstance(error, HTTPError):
+                error.close()
+            if attempt == retries or not retryable(error):
+                raise
+            time.sleep(0.5 * 2 ** attempt)
+
+
+def source_data(data, label):
+    if not isinstance(data, dict) or not re.fullmatch(r"\d+", str(data.get("id", ""))):
+        raise SyncError(f"源 JSON 缺少有效的数字包 id：{label}")
+    pack_id = str(int(data["id"]))
+    entries = data.get("emote")
+    entries = [] if entries is None else entries
+    if not isinstance(entries, list):
+        raise SyncError(f"源 JSON 的 emote 不是数组：{label}")
+    if any(not isinstance(item, dict) for item in entries):
+        raise SyncError(f"源 JSON 的 emote 含非对象条目：{label}")
+    return pack_id, entries
+
+
+def catalog_records(catalog):
+    """每个源文件独立保留；同编号旧版/新版包使用稳定文件名后缀。"""
+    files = catalog.get("files")
+    if not isinstance(files, list) or not files:
+        raise SyncError("上游目录快照不完整：没有任何 JSON 文件")
+    counts, seen_files, records = {}, set(), []
+    for row in files:
+        if not isinstance(row, dict) or not isinstance(row.get("file"), str):
+            raise SyncError("上游目录快照含无效文件记录")
+        filename = row["file"]
+        parts = PurePosixPath(filename).parts
+        if (not parts or filename.startswith("/") or "\\" in filename
+                or any(part in {".", ".."} for part in parts)
+                or not filename.lower().endswith(".json") or filename in seen_files):
+            raise SyncError(f"上游目录快照的文件路径无效或重复：{filename}")
+        seen_files.add(filename)
+        pack_id, _ = source_data(row.get("data"), filename)
+        counts[pack_id] = counts.get(pack_id, 0) + 1
+        records.append({"id": pack_id, "file": filename, "data": row["data"]})
+    seen_keys = set()
+    for record in records:
+        pack_id = record["id"]
+        record["pack_key"] = (pack_id if counts[pack_id] == 1 else
+                              f"{pack_id}-{digest_bytes(record['file'].encode())[:8]}")
+        if record["pack_key"] in seen_keys:
+            raise SyncError("源文件稳定目录编号发生冲突，请检查上游文件名")
+        seen_keys.add(record["pack_key"])
+    return sorted(records, key=lambda record: (int(record["id"]), record["file"]))
+
+
+def validate_catalog(config, catalog):
+    if not isinstance(catalog, dict) or catalog.get("schema_version") != 1:
+        raise SyncError("全集源快照格式不正确")
+    for key in ("repository", "ref", "directory"):
+        if catalog.get(key) != config["upstream"][key]:
+            raise SyncError(f"全集源快照的 {key} 与当前 upstream 配置不一致，请联网同步")
+    if not re.fullmatch(r"[0-9a-f]{40}", str(catalog.get("commit", ""))):
+        raise SyncError("全集源快照缺少固定上游 commit")
+    catalog_records(catalog)
+
+
+def fetch_upstream_catalog(config):
+    """一次解析 commit，加一次不可变 ZIP，完整读取 list，避免 Contents 的千项限制。"""
+    upstream = config["upstream"]
+    repository, ref, directory = (upstream[key] for key in ("repository", "ref", "directory"))
+    api_url = f"https://api.github.com/repos/{repository}/commits/{quote(ref, safe='')}"
+    commit_data = get_source(api_url)
+    commit = commit_data.get("sha") if isinstance(commit_data, dict) else None
+    if not isinstance(commit, str) or not re.fullmatch(r"[0-9a-fA-F]{40}", commit):
+        raise SyncError("无法从 GitHub 取得固定上游 commit")
+    commit = commit.lower()
+    print(f"读取全部上游 JSON：{repository}@{commit[:12]}/{directory}", flush=True)
+    archive_bytes = get_binary(f"https://codeload.github.com/{repository}/zip/{commit}")
+    files, total, seen = [], 0, set()
+    try:
+        with zipfile.ZipFile(io.BytesIO(archive_bytes)) as archive:
+            roots = {PurePosixPath(info.filename).parts[0] for info in archive.infolist()
+                     if PurePosixPath(info.filename).parts}
+            if len(roots) != 1 or not next(iter(roots)).endswith("-" + commit):
+                raise SyncError("上游归档顶级目录与固定 commit 不一致")
+            prefix = next(iter(roots)) + "/" + directory + "/"
+            for info in archive.infolist():
+                if info.is_dir() or not info.filename.startswith(prefix) or not info.filename.lower().endswith(".json"):
+                    continue
+                filename = info.filename[len(prefix):]
+                if filename in seen:
+                    raise SyncError(f"归档中存在重复源文件：{filename}")
+                seen.add(filename)
+                total += info.file_size
+                if info.file_size > 10_000_000 or total > MAX_CATALOG_BYTES:
+                    raise SyncError("上游 JSON 数据超过允许的解析上限")
+                try:
+                    data = json.loads(archive.read(info).decode("utf-8-sig"))
+                except (UnicodeError, json.JSONDecodeError) as error:
+                    raise SyncError(f"上游 JSON 无法解析：{filename}：{error}") from error
+                source_data(data, filename)
+                files.append({"file": filename, "data": data})
+    except zipfile.BadZipFile as error:
+        raise SyncError(f"上游归档损坏或不完整：{error}") from error
+    catalog = {"schema_version": 1, "repository": repository, "ref": ref,
+               "commit": commit, "directory": directory,
+               "files": sorted(files, key=lambda row: row["file"])}
+    validate_catalog(config, catalog)
+    return catalog
+
+
+def catalog_bytes(catalog):
+    compact = json.dumps(catalog, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    if len(compact) > MAX_CATALOG_BYTES:
+        raise SyncError("全集源快照超过允许大小")
+    output = io.BytesIO()
+    with gzip.GzipFile(filename="", mode="wb", fileobj=output, mtime=0) as stream:
+        stream.write(compact)
+    return output.getvalue()
+
+
+def load_upstream_catalog(config, root, previous, offline=False):
+    if not offline:
+        catalog = fetch_upstream_catalog(config)
+        return catalog, catalog_bytes(catalog)
+    metadata = previous.get("upstream")
+    if not isinstance(metadata, dict) or not metadata.get("catalog_file"):
+        raise SyncError("尚无完整上游目录快照；旧版只有选中包，请先联网运行一次同步再使用 --offline")
+    blob = inside(root, metadata["catalog_file"]).read_bytes()
+    if digest_bytes(blob) != metadata.get("catalog_sha256"):
+        raise SyncError("完整上游目录快照 SHA-256 校验失败")
+    try:
+        with gzip.GzipFile(fileobj=io.BytesIO(blob)) as stream:
+            data = stream.read(MAX_CATALOG_BYTES + 1)
+        if len(data) > MAX_CATALOG_BYTES:
+            raise SyncError("全集源快照超过允许大小")
+        catalog = json.loads(data.decode("utf-8"))
+    except (OSError, EOFError, UnicodeError, json.JSONDecodeError) as error:
+        raise SyncError(f"完整上游目录快照损坏：{error}") from error
+    validate_catalog(config, catalog)
+    for key in ("repository", "ref", "commit", "directory"):
+        if metadata.get(key) != catalog[key]:
+            raise SyncError(f"manifest 与全集快照的 {key} 不一致")
+    if metadata.get("pack_count") != len(catalog["files"]):
+        raise SyncError("manifest 与全集快照的文件总数不一致")
+    return catalog, blob
+
+
+def upstream_source_url(config, filename, ref=None):
+    upstream = config["upstream"]
+    path = quote(upstream["directory"] + "/" + filename, safe="/")
+    return f"https://raw.githubusercontent.com/{upstream['repository']}/{quote(ref or upstream['ref'], safe='')}/{path}"
+
+
 def source_location(pack, config, root):
     if pack.get("file"):
-        upstream = config["upstream"]
-        suffix = "/".join((str(upstream["directory"]).strip("/"), pack["file"].lstrip("/")))
-        url = f"https://raw.githubusercontent.com/{upstream['repository']}/{quote(str(upstream['ref']), safe='')}/{suffix}"
-        return normalize_url(url), None
+        return upstream_source_url(config, pack["file"]), None
     source = pack["source"]
     if source.startswith(("http://", "https://", "//")):
         return normalize_url(source), None
@@ -244,64 +425,105 @@ def choose_url(entry, variant):
     return next((entry.get(key) for key in keys if entry.get(key)), None)
 
 
-def prepare_packs(config, root, previous, offline):
-    prepared, snapshots = [], {}
-    used_ids, used_names, used_keys = set(), set(), set()
+def unique_group_name(value, pack_id, used_names):
+    base = group_name(value)
+    name = base
+    if name in used_names:
+        name = f"{base}（{pack_id}）"
+        ordinal = 2
+        while name in used_names:
+            name = f"{base}（{pack_id}-{ordinal}）"
+            ordinal += 1
+    used_names.add(name)
+    return name
+
+
+def prepare_packs(config, root, previous, offline, catalog):
+    """先编译全集，再筛选下载目标；这里从不请求任何图片。"""
+    records = catalog_records(catalog)
+    by_file = {record["file"]: record for record in records}
+    by_url, by_id = {}, {}
+    for record in records:
+        by_id.setdefault(record["id"], []).append(record)
+        for ref in (config["upstream"]["ref"], catalog["commit"]):
+            by_url[upstream_source_url(config, record["file"], ref)] = record
     caches = {pack.get("source"): pack for pack in previous["packs"]}
+    selections = {}
     for selection in config["packs"]:
         source, local = source_location(selection, config, root)
-        if local is not None:
-            with local.open(encoding="utf-8-sig") as stream:
-                data = json.load(stream)
-        elif offline:
-            cached = caches.get(source)
-            if not cached:
-                raise SyncError(f"没有源 JSON 快照，不能离线同步：{source}")
-            path = inside(root, cached["source_file"])
-            if digest_file(path) != cached["source_sha256"]:
-                raise SyncError(f"源快照校验失败：{path}")
-            data = json.loads(path.read_text(encoding="utf-8-sig"))
+        if selection.get("file"):
+            record = by_file.get(selection["file"])
+            if record is None:
+                raise SyncError(f"完整上游目录中不存在指定文件：{selection['file']}")
+        elif source in by_url:
+            record = by_url[source]
         else:
-            print(f"读取源 JSON：{selection.get('file') or selection['source']}", flush=True)
-            data = get_source(source)
-        if not isinstance(data, dict) or not re.fullmatch(r"\d+", str(data.get("id", ""))):
-            raise SyncError(f"源 JSON 缺少有效的数字包 id：{source}")
-        pack_id = str(data["id"])
-        if pack_id in used_ids:
-            raise SyncError(f"重复选择了表情包 ID {pack_id}")
-        used_ids.add(pack_id)
-        name = group_name(selection.get("name") or data.get("text") or f"Bili {pack_id}")
-        if name in used_names:
-            raise SyncError(f"重复的 Artalk 分组名：{name}；请通过 pack.name 区分")
-        used_names.add(name)
-        entries = data.get("emote") or []
-        if not isinstance(entries, list):
-            raise SyncError(f"包 {pack_id} 的 emote 不是数组")
+            if local is not None:
+                with local.open(encoding="utf-8-sig") as stream:
+                    data = json.load(stream)
+            elif offline:
+                cached = caches.get(source)
+                if not cached:
+                    raise SyncError(f"没有选中源 JSON 的快照，不能离线同步：{source}")
+                path = inside(root, cached["source_file"])
+                if digest_file(path) != cached["source_sha256"]:
+                    raise SyncError(f"选中源快照校验失败：{path}")
+                data = json.loads(path.read_text(encoding="utf-8-sig"))
+            else:
+                print(f"读取额外选中源 JSON：{source}", flush=True)
+                data = get_source(source)
+            pack_id, _ = source_data(data, source)
+            existing = by_id.get(pack_id, [])
+            identical = [record for record in existing if record["data"] == data]
+            if existing:
+                if len(identical) != 1:
+                    raise SyncError(f"自定义源 ID {pack_id} 与上游目录冲突或无法唯一匹配；请用 file 精确选择上游文件")
+                record = identical[0]
+            else:
+                record = {"id": pack_id, "pack_key": pack_id, "file": None,
+                          "data": data, "custom_source": source}
+                records.append(record)
+                by_id[pack_id] = [record]
+        if record["pack_key"] in selections:
+            raise SyncError(f"重复选择同一表情包文件：{record['file'] or source}")
+        selections[record["pack_key"]] = {"selection": selection, "source": source}
+
+    records.sort(key=lambda record: (int(record["id"]), record["file"] or record.get("custom_source", "")))
+    selected, native, snapshots = [], [], {}
+    used_names, used_keys = set(), set()
+    for record in records:
+        data, pack_id, pack_key = record["data"], record["id"], record["pack_key"]
+        choice = selections.get(pack_key)
+        selection = choice["selection"] if choice else {}
+        source = choice["source"] if choice else upstream_source_url(config, record["file"], catalog["commit"])
+        _, entries = source_data(data, record["file"] or source)
+        name = unique_group_name(selection.get("name") or data.get("text") or f"Bili {pack_id}", pack_id, used_names)
         variant = selection.get("variant", config["variant"])
-        pack = {"id": pack_id, "name": name, "source": source,
-                "source_file": f"sources/{pack_id}.json", "variant": variant, "items": []}
-        snapshots[pack["source_file"]] = json_bytes(data)
-        pack["source_sha256"] = digest_bytes(snapshots[pack["source_file"]])
+        pack = {"id": pack_id, "pack_key": pack_key, "file": record["file"],
+                "name": name, "source": source, "variant": variant, "items": []}
+        if choice:
+            pack["source_file"] = f"sources/{pack_key}.json"
+            snapshots[pack["source_file"]] = json_bytes(data)
+            pack["source_sha256"] = digest_bytes(snapshots[pack["source_file"]])
         for index, entry in enumerate(entries, 1):
-            if not isinstance(entry, dict):
-                raise SyncError(f"包 {pack_id} 的第 {index} 个 emote 不是对象")
             url = choose_url(entry, variant)
             if not url:
-                raise SyncError(f"包 {pack_id} 的第 {index} 个表情没有可用图片链接")
+                raise SyncError(f"源文件 {record['file'] or source} 第 {index} 个表情没有可用图片链接")
             url = normalize_url(url)
-            extension = PurePosixPath(urlsplit(url).path).suffix.lower()
-            if extension not in IMAGE_EXTS:
-                raise SyncError(f"暂不支持无扩展名或此图片格式：{url}")
-            text = str(entry.get("text") or f"表情{index}")
-            pack["items"].append({
-                "key": entry_key(pack_id, text, used_keys),
-                "source_url": url,
-                "path": f"images/{pack_id}/{digest_bytes(url.encode())[:24]}{extension}",
-            })
-        if not entries:
-            print(f"提示：{name}（{pack_id}）没有 emote，保留源快照，不生成空分组。", flush=True)
-        prepared.append(pack)
-    return prepared, snapshots
+            if "text" in entry and not isinstance(entry["text"], str):
+                raise SyncError(f"源文件 {record['file'] or source} 第 {index} 个表情 text 不是字符串")
+            text = entry.get("text") or f"表情{index}"
+            item = {"key": entry_key(pack_id, text, used_keys), "source_url": url}
+            if choice:
+                extension = PurePosixPath(urlsplit(url).path).suffix.lower()
+                if extension not in IMAGE_EXTS:
+                    raise SyncError(f"选中图片暂不支持无扩展名或此图片格式：{url}")
+                item["path"] = f"images/{pack_id}/{digest_bytes(url.encode())[:24]}{extension}"
+            pack["items"].append(item)
+        native.append(pack)
+        if choice:
+            selected.append(pack)
+    return selected, native, snapshots
 
 
 def image_magic(data):
@@ -395,23 +617,33 @@ def bounded_map(function, values, workers):
                 pending.append((replacement, pool.submit(function, replacement)))
 
 
-def make_documents(config, packs):
+def make_documents(config, packs, native_packs=None):
+    native_packs = packs if native_packs is None else native_packs
     documents = {filename: [] for filename in OUTPUTS}
+    for pack in native_packs:
+        relative = f"packs/{pack['pack_key']}/bilibili.json"
+        group = {"name": pack["name"], "type": "image", "items": [
+            {"key": item["key"], "val": item["source_url"]} for item in pack["items"]]}
+        documents[relative] = [group] if pack["items"] else []
+        if pack["items"]:
+            # 只加速加载 JSON；其图片 URL 始终直接使用上游所给地址。
+            documents["artalk.bilibili.json"].append(hosted_urls(config, relative)[1])
     for pack in packs:
-        if not pack["items"]:
-            continue
-        groups = [{"name": pack["name"], "type": "image", "items": []} for _ in OUTPUTS]
+        groups = [{"name": pack["name"], "type": "image", "items": []} for _ in range(2)]
         for item in pack["items"]:
-            raw, accelerated = hosted_urls(config, item["path"])
-            for group, url in zip(groups, (raw, accelerated, item["source_url"])):
+            for group, url in zip(groups, hosted_urls(config, item["path"])):
                 group["items"].append({"key": item["key"], "val": url})
-        for index, (filename, group) in enumerate(zip(PACK_OUTPUTS, groups)):
-            relative = f"packs/{pack['id']}/{filename}"
-            documents[relative] = [group]
-            raw, accelerated = hosted_urls(config, relative)
-            # Bilibili 版本仅图片使用原生 CDN；JSON 默认通过仓库加速地址加载。
-            documents[OUTPUTS[index]].append(raw if index == 0 else accelerated)
+        for index, (filename, group) in enumerate(zip(PACK_OUTPUTS[:2], groups)):
+            relative = f"packs/{pack['pack_key']}/{filename}"
+            documents[relative] = [group] if pack["items"] else []
+            if pack["items"]:
+                documents[OUTPUTS[index]].append(hosted_urls(config, relative)[index])
     return documents
+
+
+def native_inventory(packs):
+    return [{"id": pack["id"], "pack_key": pack["pack_key"], "file": pack["file"],
+             "name": pack["name"], "count": len(pack["items"])} for pack in packs]
 
 
 def publish(root, payloads):
@@ -430,7 +662,8 @@ def publish(root, payloads):
 
 def sync(config, root, workers=4, offline=False):
     previous = previous_manifest(root)
-    packs, snapshots = prepare_packs(config, root, previous, offline)
+    catalog, compressed_catalog = load_upstream_catalog(config, root, previous, offline)
+    packs, native_packs, snapshots = prepare_packs(config, root, previous, offline, catalog)
     old_assets = {item["path"]: item for pack in previous["packs"] for item in pack.get("items", [])}
     assets = {item["path"]: item for pack in packs for item in pack["items"]}
     stats, failures, downloaded = {}, [], 0
@@ -453,16 +686,27 @@ def sync(config, root, workers=4, offline=False):
     manifest = {"schema_version": SCHEMA_VERSION, "layout_version": LAYOUT_VERSION,
                 "config_sha256": config_fingerprint(config),
                 "repository": config["repository"], "ref": config["ref"],
-                "cdn_template": config["cdn_template"], "packs": packs,
+                "cdn_template": config["cdn_template"],
+                "upstream": {**{key: catalog[key] for key in ("repository", "ref", "commit", "directory")},
+                             "catalog_file": CATALOG_FILE,
+                             "catalog_sha256": digest_bytes(compressed_catalog),
+                             "pack_count": len(catalog["files"])},
+                "native_packs": native_inventory(native_packs),
+                "native_pack_keys": [pack["pack_key"] for pack in native_packs],
+                "native_empty_pack_keys": [pack["pack_key"] for pack in native_packs if not pack["items"]],
+                "native_total_entries": sum(len(pack["items"]) for pack in native_packs),
+                "packs": packs,
                 "total_images": len(assets), "total_bytes": sum(value["size_bytes"] for value in stats.values())}
-    documents = make_documents(config, packs)
+    documents = make_documents(config, packs, native_packs)
     payloads = dict(snapshots)
+    payloads[CATALOG_FILE] = compressed_catalog
     payloads.update({name: json_bytes(data) for name, data in documents.items()})
     payloads["manifest.json"] = json_bytes(manifest)
     publish(root, payloads)
     check(config, root)
     total = manifest["total_bytes"]
-    print(f"完成：{sum(bool(pack['items']) for pack in packs)} 个分组，{len(assets)} 个图片文件，{total:,} 字节（{total / 2**20:.2f} MiB）。")
+    print(f"完成：{len(native_packs)} 个原生清单（{len(manifest['native_empty_pack_keys'])} 个空包）；"
+          f"下载选择 {len(packs)} 个包，{len(assets)} 个图片文件，{total:,} 字节（{total / 2**20:.2f} MiB）。")
     all_images = sum(path.stat().st_size for path in (root / "images").rglob("*") if path.is_file() and not path.name.endswith(".part"))
     if all_images > 150_000_000:
         print("提示：保留的图片累计超过 150 MB；jsDelivr 默认包体积限制可能影响加速，请改用合适的 CDN 或拆分仓库。", file=sys.stderr)
@@ -472,30 +716,48 @@ def sync(config, root, workers=4, offline=False):
 def check(config, root):
     manifest = previous_manifest(root)
     if manifest.get("schema_version") != SCHEMA_VERSION or manifest.get("layout_version") != LAYOUT_VERSION:
-        raise SyncError("manifest.json 尚未使用当前单包清单布局；请先运行同步（旧版可用 --offline 升级）")
+        raise SyncError("manifest.json 尚未使用全量原生清单布局；旧版请先联网同步一次取得完整目录快照")
     if manifest.get("config_sha256") != config_fingerprint(config):
-        raise SyncError("当前配置与生成清单时不同；请重新同步（已有快照可使用 --offline）")
+        raise SyncError("当前配置与生成清单时不同；请重新同步（已有全集快照可使用 --offline）")
     for key in ("repository", "ref", "cdn_template"):
         if manifest.get(key) != config[key]:
             raise SyncError(f"manifest.json 的 {key} 与当前配置不同，请重新生成清单")
-    seen_groups, seen_keys, assets = set(), set(), {}
-    for pack in manifest["packs"]:
+    catalog, _ = load_upstream_catalog(config, root, manifest, offline=True)
+    expected_packs, native_packs, _ = prepare_packs(config, root, manifest, True, catalog)
+    if manifest.get("native_packs") != native_inventory(native_packs):
+        raise SyncError("manifest 的全集原生包目录与源快照不一致")
+    if manifest.get("native_pack_keys") != [pack["pack_key"] for pack in native_packs]:
+        raise SyncError("manifest 的全集原生包编号不完整或顺序不同")
+    if manifest.get("native_empty_pack_keys") != [pack["pack_key"] for pack in native_packs if not pack["items"]]:
+        raise SyncError("manifest 的原生空包记录不一致")
+    if manifest.get("native_total_entries") != sum(len(pack["items"]) for pack in native_packs):
+        raise SyncError("manifest 的全集原生表情总数不一致")
+    seen_groups, seen_keys = set(), set()
+    for pack in native_packs:
         if pack["name"] != group_name(pack["name"]) or pack["name"] in seen_groups:
-            raise SyncError("分组名称不安全或重复")
+            raise SyncError("原生分组名称不安全或重复")
         seen_groups.add(pack["name"])
-        source_path = inside(root, pack["source_file"])
-        if digest_file(source_path) != pack["source_sha256"]:
-            raise SyncError(f"源 JSON 校验失败：{pack['source_file']}")
         for item in pack["items"]:
             key = item["key"]
             if not isinstance(key, str) or not key or any(not (c.isalnum() or c in "_-") for c in key) or key in seen_keys:
                 raise SyncError(f"表情 key 不安全或重复：{key}")
             seen_keys.add(key)
-            if not item["path"].startswith(f"images/{pack['id']}/"):
-                raise SyncError(f"图片路径不属于对应表情包：{item['path']}")
+    if len(manifest["packs"]) != len(expected_packs):
+        raise SyncError("manifest 中选中下载的包数量与配置不一致")
+    assets = {}
+    for pack, expected in zip(manifest["packs"], expected_packs):
+        for field, value in expected.items():
+            if field != "items" and pack.get(field) != value:
+                raise SyncError(f"选中包 {expected['pack_key']} 的 {field} 与源快照不一致")
+        source_path = inside(root, pack["source_file"])
+        if digest_file(source_path) != pack["source_sha256"]:
+            raise SyncError(f"选中源 JSON 校验失败：{pack['source_file']}")
+        if len(pack["items"]) != len(expected["items"]):
+            raise SyncError(f"选中包 {pack['pack_key']} 的表情数量不一致")
+        for item, expected_item in zip(pack["items"], expected["items"]):
+            if any(item.get(field) != value for field, value in expected_item.items()):
+                raise SyncError(f"选中包 {pack['pack_key']} 的 key、原生链接或本地路径与源快照不一致")
             target = inside(root, item["path"])
-            if item["source_url"] != normalize_url(item["source_url"]):
-                raise SyncError("图片原始链接不是规范 HTTP(S) 地址")
             if item["path"] not in assets:
                 if not cached_asset(target, item):
                     raise SyncError(f"图片缺失、大小或 SHA-256 不匹配：{item['path']}")
@@ -503,12 +765,12 @@ def check(config, root):
             elif any(assets[item["path"]][field] != item[field] for field in ("size_bytes", "sha256", "source_url")):
                 raise SyncError(f"同一图片的记录不一致：{item['path']}")
     if manifest["total_images"] != len(assets) or manifest["total_bytes"] != sum(item["size_bytes"] for item in assets.values()):
-        raise SyncError("manifest.json 的总数量或体积不一致")
-    for filename, expected in make_documents(config, manifest["packs"]).items():
+        raise SyncError("manifest.json 的已下载图片总数量或体积不一致")
+    for filename, expected in make_documents(config, expected_packs, native_packs).items():
         with (root / filename).open(encoding="utf-8") as stream:
             if json.load(stream) != expected:
-                raise SyncError(f"{filename} 与对应图片、分组或链接不一致")
-    print("校验通过：各包的三种 Artalk 清单、根索引、原始快照和本地图片一致。", flush=True)
+                raise SyncError(f"{filename} 与对应源快照、分组或链接不一致")
+    print("校验通过：全部原生清单、所选仓库清单、根索引、完整源快照及所选图片一致。", flush=True)
 
 
 def main():

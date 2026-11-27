@@ -1,0 +1,39 @@
+<!--
+  可直接复制到 Blowfish 的 layouts/partials/comments.html。
+  需已有 Artalk.css 和 Artalk.js，并保证 Artalk.js 在初始化前加载完成。
+  用本片段替换旧评论容器和 Artalk.init，不要在同一容器重复初始化。
+-->
+  <div id="Comments"></div>
+
+  <script>
+    (function () {
+      var initialized = false;
+
+      function initComments() {
+        if (initialized) {
+          return;
+        }
+        if (!window.Artalk || typeof window.Artalk.init !== 'function') {
+          console.error('请先加载你原有的 Artalk.js，再执行评论初始化。');
+          return;
+        }
+
+        initialized = true;
+        window.Artalk.init({
+          el: '#Comments',
+          server: 'https://YOUR-ARTALK-SERVER.example', // 替换成你的 Artalk 服务地址
+          site: 'YOUR_ARTALK_SITE_NAME', // 替换成你已有的 Artalk 站点名称
+          emoticons: [
+            'https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/packs/1/cdn.json',
+            'https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/packs/2/cdn.json'
+          ]
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initComments, false);
+      } else {
+        initComments();
+      }
+    }());
+  </script>
