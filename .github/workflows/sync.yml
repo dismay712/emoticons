@@ -9,6 +9,7 @@ on:
       - config.json
       - scripts/**
       - integrations/**
+      - examples/**
       - tests/**
       - .github/workflows/sync.yml
 

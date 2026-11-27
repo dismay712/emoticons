@@ -1,45 +1,223 @@
 <!--
-  将这段脚本加入现有的 layouts/partials/comments.html。
-  保留原来的评论容器、Artalk.js/CSS 和 Artalk 初始化代码。
+  用本片段替换现有评论容器及启动脚本；保留原有 Artalk.js/CSS 加载方式。
+  将原来的 Artalk.init 配置放进 startComments，保留 emoticons: emoticons。
+  表情清单由前端管理，后端 frontend.emoticons 设为 []，避免合并另一套清单。
   Worker 文件放在博客的 static/artalk-bilibili-sw.js。
+  备用清单仅使用已经下载到仓库的表情包。
 -->
+<div id="Comments"></div>
+
 <script>
   (function () {
-    if (!('serviceWorker' in navigator) || !window.isSecureContext) {
-      console.warn('[emoticons] 当前页面不支持 Service Worker，请使用 HTTPS 或 localhost。');
-      return;
-    }
+    var nativeEmoticons = [
+      'https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/packs/1/bilibili.json',
+      'https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/packs/2/bilibili.json'
+    ];
+    var fallbackEmoticons = [
+      'https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/packs/1/cdn.json',
+      'https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/packs/2/cdn.json'
+    ];
+    var started = false;
+    var expectedWorkerURL;
 
-    var serviceWorker = navigator.serviceWorker;
-    var workerURL = new URL('/artalk-bilibili-sw.js', window.location.href).href;
-    var workerScope = new URL('./', workerURL).href;
-
-    function checkWorker(worker) {
-      if (worker && worker.scriptURL !== workerURL) {
-        throw new Error('当前范围已有其他 Service Worker：' + worker.scriptURL);
+    function hasReadyWorker() {
+      try {
+        var controller = navigator.serviceWorker.controller;
+        return controller && controller.scriptURL === expectedWorkerURL &&
+          controller.state === 'activated';
+      } catch (error) {
+        return false;
       }
     }
 
-    serviceWorker.getRegistrations()
-      .then(function (registrations) {
-        checkWorker(serviceWorker.controller);
+    function startComments(emoticons) {
+      function init() {
+        if (started) {
+          return;
+        }
+        started = true;
 
-        registrations.forEach(function (registration) {
-          if (registration.scope.indexOf(workerScope) === 0 ||
-              workerScope.indexOf(registration.scope) === 0) {
-            checkWorker(registration.active);
-            checkWorker(registration.waiting);
-            checkWorker(registration.installing);
+        try {
+          // DOM 等待期间控制者可能变化；初始化前再检查一次。
+          if (emoticons === nativeEmoticons && !hasReadyWorker()) {
+            emoticons = fallbackEmoticons;
+            console.warn('[emoticons] Worker 已失去控制，使用仓库加速表情。');
           }
-        });
 
-        return serviceWorker.register(workerURL);
-      })
-      .then(function (registration) {
-        console.info('[emoticons] Service Worker 已注册：', registration.scope);
-      })
-      .catch(function (error) {
-        console.error('[emoticons] Service Worker 注册失败：', error);
+          if (!window.Artalk || typeof window.Artalk.init !== 'function') {
+            throw new Error('请先加载原有的 Artalk.js。');
+          }
+
+          window.Artalk.init({
+            el: '#Comments',
+            server: 'https://YOUR-ARTALK-SERVER.example',
+            site: 'YOUR_ARTALK_SITE_NAME',
+            // 其余参数沿用原有配置；这里只改变选中的表情来源。
+            emoticons: emoticons
+          });
+        } catch (error) {
+          console.error('[emoticons] Artalk 初始化失败：', error);
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init, false);
+      } else {
+        init();
+      }
+    }
+
+    function prepareWorker(timeoutMs) {
+      return new Promise(function (resolve, reject) {
+        var serviceWorker;
+        var workerURL;
+        var workerScope;
+        var observedController;
+        var timer;
+        var finished = false;
+        var deadline = Date.now() + timeoutMs;
+
+        function timeoutError() {
+          return new Error('等待 Service Worker 超时。');
+        }
+
+        function shouldStop() {
+          if (!finished && Date.now() >= deadline) {
+            finish(false, timeoutError());
+          }
+          return finished;
+        }
+
+        function finish(success, error) {
+          if (finished) {
+            return;
+          }
+          if (success && Date.now() >= deadline) {
+            success = false;
+            error = timeoutError();
+          }
+          finished = true;
+          clearTimeout(timer);
+
+          if (serviceWorker) {
+            serviceWorker.removeEventListener('controllerchange', checkController);
+          }
+          if (observedController) {
+            observedController.removeEventListener('statechange', checkController);
+          }
+
+          if (success) {
+            resolve();
+          } else {
+            reject(error);
+          }
+        }
+
+        function checkWorker(worker) {
+          if (worker && worker.scriptURL !== workerURL) {
+            throw new Error('当前范围已有其他 Service Worker：' + worker.scriptURL);
+          }
+        }
+
+        function checkController() {
+          if (shouldStop()) {
+            return;
+          }
+          try {
+            var controller = serviceWorker.controller;
+            checkWorker(controller);
+
+            if (observedController !== controller) {
+              if (observedController) {
+                observedController.removeEventListener('statechange', checkController);
+              }
+              observedController = controller;
+              if (observedController) {
+                observedController.addEventListener('statechange', checkController);
+              }
+            }
+
+            if (controller && controller.state === 'activated') {
+              finish(true);
+            } else if (controller && controller.state === 'redundant') {
+              finish(false, new Error('Service Worker 激活失败。'));
+            }
+          } catch (error) {
+            finish(false, error);
+          }
+        }
+
+        try {
+          if (!window.isSecureContext || !('serviceWorker' in navigator)) {
+            throw new Error('当前页面不支持 Service Worker。');
+          }
+
+          serviceWorker = navigator.serviceWorker;
+          workerURL = new URL(
+            '/artalk-bilibili-sw.js',
+            window.location.href
+          ).href;
+          expectedWorkerURL = workerURL;
+          workerScope = new URL('./', workerURL).href;
+
+          if (window.location.href.indexOf(workerScope) !== 0) {
+            throw new Error('当前页面不在 Worker 的作用范围内。');
+          }
+
+          // 同一个期限覆盖注册发现、安装及等待页面控制权。
+          timer = setTimeout(function () {
+            finish(false, timeoutError());
+          }, timeoutMs);
+
+          serviceWorker.getRegistrations()
+            .then(function (registrations) {
+              if (shouldStop()) {
+                return;
+              }
+
+              checkWorker(serviceWorker.controller);
+              registrations.forEach(function (registration) {
+                if (registration.scope.indexOf(workerScope) === 0 ||
+                    workerScope.indexOf(registration.scope) === 0) {
+                  checkWorker(registration.active);
+                  checkWorker(registration.waiting);
+                  checkWorker(registration.installing);
+                }
+              });
+
+              if (shouldStop()) {
+                return;
+              }
+              checkWorker(serviceWorker.controller);
+              return serviceWorker.register(workerURL);
+            })
+            .then(function (registration) {
+              if (shouldStop() || !registration) {
+                return;
+              }
+
+              // 先订阅再检查，兼顾首次接管和已经受控的页面。
+              serviceWorker.addEventListener('controllerchange', checkController);
+              checkController();
+            })
+            .catch(function (error) {
+              finish(false, error);
+            });
+        } catch (error) {
+          finish(false, error);
+        }
       });
+    }
+
+    prepareWorker(3000).then(
+      function () {
+        console.info('[emoticons] Worker 已控制当前页面，使用 Bilibili 表情。');
+        startComments(nativeEmoticons);
+      },
+      function (error) {
+        console.warn('[emoticons] 使用仓库加速表情：', error);
+        startComments(fallbackEmoticons);
+      }
+    );
   }());
 </script>
