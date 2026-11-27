@@ -1,39 +1,45 @@
 <!--
-  可直接复制到 Blowfish 的 layouts/partials/comments.html。
-  需已有 Artalk.css 和 Artalk.js，并保证 Artalk.js 在初始化前加载完成。
-  用本片段替换旧评论容器和 Artalk.init，不要在同一容器重复初始化。
+  将这段脚本加入现有的 layouts/partials/comments.html。
+  保留原来的评论容器、Artalk.js/CSS 和 Artalk 初始化代码。
+  Worker 文件放在博客的 static/artalk-bilibili-sw.js。
 -->
-  <div id="Comments"></div>
+<script>
+  (function () {
+    if (!('serviceWorker' in navigator) || !window.isSecureContext) {
+      console.warn('[emoticons] 当前页面不支持 Service Worker，请使用 HTTPS 或 localhost。');
+      return;
+    }
 
-  <script>
-    (function () {
-      var initialized = false;
+    var serviceWorker = navigator.serviceWorker;
+    var workerURL = new URL('/artalk-bilibili-sw.js', window.location.href).href;
+    var workerScope = new URL('./', workerURL).href;
 
-      function initComments() {
-        if (initialized) {
-          return;
-        }
-        if (!window.Artalk || typeof window.Artalk.init !== 'function') {
-          console.error('请先加载你原有的 Artalk.js，再执行评论初始化。');
-          return;
-        }
+    function checkWorker(worker) {
+      if (worker && worker.scriptURL !== workerURL) {
+        throw new Error('当前范围已有其他 Service Worker：' + worker.scriptURL);
+      }
+    }
 
-        initialized = true;
-        window.Artalk.init({
-          el: '#Comments',
-          server: 'https://YOUR-ARTALK-SERVER.example', // 替换成你的 Artalk 服务地址
-          site: 'YOUR_ARTALK_SITE_NAME', // 替换成你已有的 Artalk 站点名称
-          emoticons: [
-            'https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/packs/1/cdn.json',
-            'https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/packs/2/cdn.json'
-          ]
+    serviceWorker.getRegistrations()
+      .then(function (registrations) {
+        checkWorker(serviceWorker.controller);
+
+        registrations.forEach(function (registration) {
+          if (registration.scope.indexOf(workerScope) === 0 ||
+              workerScope.indexOf(registration.scope) === 0) {
+            checkWorker(registration.active);
+            checkWorker(registration.waiting);
+            checkWorker(registration.installing);
+          }
         });
-      }
 
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initComments, false);
-      } else {
-        initComments();
-      }
-    }());
-  </script>
+        return serviceWorker.register(workerURL);
+      })
+      .then(function (registration) {
+        console.info('[emoticons] Service Worker 已注册：', registration.scope);
+      })
+      .catch(function (error) {
+        console.error('[emoticons] Service Worker 注册失败：', error);
+      });
+  }());
+</script>

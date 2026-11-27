@@ -30,8 +30,7 @@ emoticons: [
 ]
 ```
 
-普通 HTML + JavaScript 片段见 [examples/comments.html](examples/comments.html)，可复制到 Blowfish 的 `layouts/partials/comments.html`。沿用原有 Artalk.js/CSS，替换 `server`、`site`，并替换旧初始化；同一容器只初始化一次。
-示例默认使用 `cdn.json`；需要原生图片时可换为 `bilibili.json`。
+保留原有 Artalk 初始化配置；上述地址使用 `cdn.json`，需要原生图片时可换为 `bilibili.json`。
 如果配置未生效，请检查 Artalk 后端或控制中心是否另设了 `frontend.emoticons`。
 
 ## 选择需要保存到仓库的图片
