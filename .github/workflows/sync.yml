@@ -1,0 +1,77 @@
+name: Sync emoticons
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - config.json
+      - scripts/**
+      - integrations/**
+      - tests/**
+      - .github/workflows/sync.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: emoticons-sync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SYNC_BRANCH: ${{ github.ref_name }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Check out the current branch head
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Set up Node for CDN integration tests
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Run CDN integration tests
+        run: node --test tests/*.mjs
+
+      - name: Download selected packs and build Artalk lists
+        run: python scripts/sync.py --repo "$GITHUB_REPOSITORY" --ref "$SYNC_BRANCH"
+
+      - name: Validate generated lists and assets
+        run: python scripts/sync.py --repo "$GITHUB_REPOSITORY" --ref "$SYNC_BRANCH" --check
+
+      - name: Commit generated files when changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- artalk.github.json artalk.cdn.json artalk.bilibili.json manifest.json
+          for directory in images sources packs; do
+            if [ -d "$directory" ]; then
+              git add -- "$directory"
+            fi
+          done
+          if git diff --cached --quiet; then
+            echo "No generated files changed."
+            exit 0
+          fi
+          git commit -m "chore: sync Artalk emoticons"
+          git push origin "HEAD:refs/heads/$SYNC_BRANCH"

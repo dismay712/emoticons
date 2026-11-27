@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.part
+*.tmp
+sync_failures.json
+download_failures.json
+.sync.lock
+.sync-staging/

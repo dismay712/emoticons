@@ -1,0 +1,21 @@
+{
+  "repository": "dismay712/emoticons",
+  "ref": "main",
+  "upstream": {
+    "repository": "lrhtony/BiliEmoji-cron",
+    "ref": "master",
+    "directory": "list"
+  },
+  "variant": "auto",
+  "cdn_template": "https://cdn.jsdelivr.net/gh/{repository}@{ref}/{path}",
+  "packs": [
+    {
+      "file": "1-小黄脸.json",
+      "name": "小黄脸"
+    },
+    {
+      "file": "2-tv_小电视.json",
+      "name": "小电视"
+    }
+  ]
+}
