@@ -1,0 +1,88 @@
+[
+  {
+    "name": "雪糕",
+    "type": "image",
+    "items": [
+      {
+        "key": "雪糕_mvp",
+        "val": "https://i0.hdslb.com/bfs/garb/c544c526c0c14a123ec1cdfb7188973da3f0f9a8.gif"
+      },
+      {
+        "key": "雪糕_out",
+        "val": "https://i0.hdslb.com/bfs/garb/6c76f76c75c66d66b61c303c34e25190fd4df08a.gif"
+      },
+      {
+        "key": "雪糕_prpr",
+        "val": "https://i0.hdslb.com/bfs/garb/9e9a79003f7b148960655c5ae77aee2523b54797.gif"
+      },
+      {
+        "key": "雪糕_爆点米",
+        "val": "https://i0.hdslb.com/bfs/garb/5df8280a2fee21f4c4d2ae92365091a1c89f9bde.gif"
+      },
+      {
+        "key": "雪糕_爆了",
+        "val": "https://i0.hdslb.com/bfs/garb/9dc1c65e5587ecc86918355a33f17f108e745d41.gif"
+      },
+      {
+        "key": "雪糕_都市丽人",
+        "val": "https://i0.hdslb.com/bfs/garb/c96e475468fa4ca66d368fe445a1c2ea7f0a7bfc.gif"
+      },
+      {
+        "key": "雪糕_糕手",
+        "val": "https://i0.hdslb.com/bfs/garb/c5928b2483120ef6e5d63e6873276bc54eee2e19.gif"
+      },
+      {
+        "key": "雪糕_可靠",
+        "val": "https://i0.hdslb.com/bfs/garb/5964dee71e3216fce9ab3ec5a2918a5a49bcbd50.gif"
+      },
+      {
+        "key": "雪糕_拿下",
+        "val": "https://i0.hdslb.com/bfs/garb/0ff1a1db94d47fde6c34bd68c5c6e3f1079724ce.gif"
+      },
+      {
+        "key": "雪糕_那咋了",
+        "val": "https://i0.hdslb.com/bfs/garb/8465dd5571054722871220fe9d4914d8ff7ee3a4.gif"
+      },
+      {
+        "key": "雪糕_你好结芬",
+        "val": "https://i0.hdslb.com/bfs/garb/b73e6436ad8be8664b2f22f168f434b673ca9b2c.gif"
+      },
+      {
+        "key": "雪糕_你真棒",
+        "val": "https://i0.hdslb.com/bfs/garb/22fb26f4c3af3962e851c0a5bb4b285ba87bd83f.gif"
+      },
+      {
+        "key": "雪糕_破防",
+        "val": "https://i0.hdslb.com/bfs/garb/fe24dd38e5950d86adb40f91cd41ff34315ff76c.gif"
+      },
+      {
+        "key": "雪糕_神人",
+        "val": "https://i0.hdslb.com/bfs/garb/3e395c40668f34542555fa016dd4fcc1ed104ce3.gif"
+      },
+      {
+        "key": "雪糕_苔美味了",
+        "val": "https://i0.hdslb.com/bfs/garb/b67ab2e52417422704d16eb677ba506c0fee2dc2.gif"
+      },
+      {
+        "key": "雪糕_糖糕",
+        "val": "https://i0.hdslb.com/bfs/garb/5be76a1eda5616c1997188a61a9020ad77251d1d.gif"
+      },
+      {
+        "key": "雪糕_偷糕",
+        "val": "https://i0.hdslb.com/bfs/garb/4e15acd120df25b9ebbec4945ebd51542ede8ac6.gif"
+      },
+      {
+        "key": "雪糕_虾头",
+        "val": "https://i0.hdslb.com/bfs/garb/de44a1614d2069fa7c6f7797056d64b4077fb1d2.gif"
+      },
+      {
+        "key": "雪糕_已老实",
+        "val": "https://i0.hdslb.com/bfs/garb/97ac1ca6daa737dc63f634dd10b10c2c112aee70.gif"
+      },
+      {
+        "key": "雪糕_晚安",
+        "val": "https://i0.hdslb.com/bfs/garb/290bdd5242edd8b784fdf8438c1847ff5d8f2d22.gif"
+      }
+    ]
+  }
+]

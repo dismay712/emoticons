@@ -1,0 +1,36 @@
+[
+  {
+    "name": "甜蜜守护动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "甜蜜守护_正面",
+        "val": "https://i0.hdslb.com/bfs/emote/edb4773b02fa117bfd89a52b3680d00a4f852dc6.gif"
+      },
+      {
+        "key": "甜蜜守护_甜美微笑",
+        "val": "https://i0.hdslb.com/bfs/emote/199e73a9b5f2e28ca9b21c8c870f583274f74f13.gif"
+      },
+      {
+        "key": "甜蜜守护_爱心发射",
+        "val": "https://i0.hdslb.com/bfs/emote/86817b2d84bb89c496a24e06a27a506b802da6a3.gif"
+      },
+      {
+        "key": "甜蜜守护_爱心传递",
+        "val": "https://i0.hdslb.com/bfs/emote/aa4e12a535ea377bd63807de2637a5637ab01554.gif"
+      },
+      {
+        "key": "甜蜜守护_故障模式",
+        "val": "https://i0.hdslb.com/bfs/emote/6b2eb0a57ec3f76bd650f81f522476265c973cac.gif"
+      },
+      {
+        "key": "甜蜜守护_电量补给",
+        "val": "https://i0.hdslb.com/bfs/emote/34aa6da65e557b33e5730ce6435a335e535e52e8.gif"
+      },
+      {
+        "key": "甜蜜守护_能量满格",
+        "val": "https://i0.hdslb.com/bfs/emote/34dea68fcac49133cad5cb79f6a319bc22859dc0.gif"
+      }
+    ]
+  }
+]

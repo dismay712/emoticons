@@ -1,0 +1,68 @@
+[
+  {
+    "name": "银河花海",
+    "type": "image",
+    "items": [
+      {
+        "key": "银河花海_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/e44374731a5ac70755d40e0587704cc142e75e26.png"
+      },
+      {
+        "key": "银河花海_暗中观察",
+        "val": "https://i0.hdslb.com/bfs/garb/66b4c3e68ccddf9e081a73f64825f5bf2432bced.png"
+      },
+      {
+        "key": "银河花海_晕",
+        "val": "https://i0.hdslb.com/bfs/garb/ff635768499e9cd2028bbe3b72b0a84921566adf.png"
+      },
+      {
+        "key": "银河花海_暴怒",
+        "val": "https://i0.hdslb.com/bfs/garb/6cd913ecaca99308c0eb3dabc31bf631827700e6.png"
+      },
+      {
+        "key": "银河花海_突然出现",
+        "val": "https://i0.hdslb.com/bfs/garb/3804deb69d73828e306b5f3d8ec09eb289d0f340.png"
+      },
+      {
+        "key": "银河花海_潜水",
+        "val": "https://i0.hdslb.com/bfs/garb/ec52f0bcd77f778544c5e1df8f71fc6a04578056.png"
+      },
+      {
+        "key": "银河花海_委屈",
+        "val": "https://i0.hdslb.com/bfs/garb/b4dff0878993a3ce23c574ccba00ff448a877ec4.png"
+      },
+      {
+        "key": "银河花海_鼓掌",
+        "val": "https://i0.hdslb.com/bfs/garb/c0500249ce19d80c5531d5c23be141fcd2c4c3a3.png"
+      },
+      {
+        "key": "银河花海_不对",
+        "val": "https://i0.hdslb.com/bfs/garb/b17801cf5702f8c2cfd057a5165875075a0988b7.png"
+      },
+      {
+        "key": "银河花海_全对",
+        "val": "https://i0.hdslb.com/bfs/garb/4fc4c7428d086a0b785632f2b0d37775b18182c6.png"
+      },
+      {
+        "key": "银河花海_开心",
+        "val": "https://i0.hdslb.com/bfs/garb/fc6bad368107817abff2470fe1d596d4821052b3.png"
+      },
+      {
+        "key": "银河花海_吃瓜",
+        "val": "https://i0.hdslb.com/bfs/garb/23c2aca99267ab0e670933a92c280e47de96a941.png"
+      },
+      {
+        "key": "银河花海_坏笑",
+        "val": "https://i0.hdslb.com/bfs/garb/b9577b0a1cca4fab458e3e122be509fb10f55eb2.png"
+      },
+      {
+        "key": "银河花海_尴尬",
+        "val": "https://i0.hdslb.com/bfs/garb/08e60a2721857e7b9d3a3fcd429bc56fb2ef8067.png"
+      },
+      {
+        "key": "银河花海_无奈",
+        "val": "https://i0.hdslb.com/bfs/garb/a6fc1726a9207ab743ce77eac46f915e0b45c0b4.png"
+      }
+    ]
+  }
+]

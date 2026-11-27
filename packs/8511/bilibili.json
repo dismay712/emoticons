@@ -1,0 +1,68 @@
+[
+  {
+    "name": "卡拉彼丘嘉年华",
+    "type": "image",
+    "items": [
+      {
+        "key": "卡拉彼丘嘉年华_挥剑",
+        "val": "https://i0.hdslb.com/bfs/emote/b3cf74c25627a41acb1e64a04f7f5a69275c3690.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_潜水",
+        "val": "https://i0.hdslb.com/bfs/emote/44c575b90a31dcfaa8a8253c6d999be2e5e30d70.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_晒太阳",
+        "val": "https://i0.hdslb.com/bfs/emote/13856d6e79be0b1466064d43f9e2fec22e0d7c6b.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_悠闲",
+        "val": "https://i0.hdslb.com/bfs/emote/2a0d9dbadb9ee18b71867616b0ddb6aac683c2e6.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_玩沙",
+        "val": "https://i0.hdslb.com/bfs/emote/c7abfaf3c46ffd174823d4b128149e7fc60864e1.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_冲呀",
+        "val": "https://i0.hdslb.com/bfs/emote/0d5e437588bd96e17b06974db9704181c3bac660.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_热",
+        "val": "https://i0.hdslb.com/bfs/emote/e1f1bf2284deaea4c520abf6216c888121984606.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_冲浪",
+        "val": "https://i0.hdslb.com/bfs/emote/8f9d0988a7ad19b2772cabdeda5e4e0a02ae09ef.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_吹",
+        "val": "https://i0.hdslb.com/bfs/emote/97eb6b3351578d621a322418145dd9cfc21787f2.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_喝水",
+        "val": "https://i0.hdslb.com/bfs/emote/e8649b0d9e03f4f48a4e8bb38bf8d362240e2773.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_打西瓜",
+        "val": "https://i0.hdslb.com/bfs/emote/8738291fb15436b2adc0730bc8b1cb5990535a75.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_吃冰",
+        "val": "https://i0.hdslb.com/bfs/emote/e59cf844b17faf5aaf96ab49dfec5796abcda18d.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_拍照",
+        "val": "https://i0.hdslb.com/bfs/emote/c26ad84eebfe8f96498d81e80f32cc880c75d2c8.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_水枪",
+        "val": "https://i0.hdslb.com/bfs/emote/f7fb7a98d505125690e56069be167bb9a34f5858.png"
+      },
+      {
+        "key": "卡拉彼丘嘉年华_吃西瓜",
+        "val": "https://i0.hdslb.com/bfs/emote/cbd187a9529e8c44da144493ad7a1a767db02b87.png"
+      }
+    ]
+  }
+]

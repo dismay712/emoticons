@@ -1,0 +1,28 @@
+[
+  {
+    "name": "智能路障（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_79577853_我觉得OK",
+        "val": "https://i0.hdslb.com/bfs/garb/e0ab8a5edfc891891be5e8f1c46eafd1f440d5b8.png"
+      },
+      {
+        "key": "UPOWER_79577853_流汗",
+        "val": "https://i0.hdslb.com/bfs/garb/8a0954649f99302bcd0858bbda5f4d8d0a976d86.png"
+      },
+      {
+        "key": "UPOWER_79577853_流泪",
+        "val": "https://i0.hdslb.com/bfs/garb/c25bd67b7d6e3ad59b590ef4da58800068836bca.png"
+      },
+      {
+        "key": "UPOWER_79577853_路障",
+        "val": "https://i0.hdslb.com/bfs/garb/c56e840b6a4c0c70d0340a7f7ef5102c22f95e8b.png"
+      },
+      {
+        "key": "UPOWER_79577853_牛哇",
+        "val": "https://i0.hdslb.com/bfs/garb/740c098e30c73e4349b04ce72e782d66b7946a51.png"
+      }
+    ]
+  }
+]

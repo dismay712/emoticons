@@ -1,0 +1,48 @@
+[
+  {
+    "name": "萌妻食神",
+    "type": "image",
+    "items": [
+      {
+        "key": "萌妻食神_awsl",
+        "val": "https://i0.hdslb.com/bfs/emote/98c3159d9f5a9b430673fd2c890a8702446e39e3.png"
+      },
+      {
+        "key": "萌妻食神_喝奶茶",
+        "val": "https://i0.hdslb.com/bfs/emote/0cd3fb06310a895966d9b995d6da607b1b273d42.png"
+      },
+      {
+        "key": "萌妻食神_加鸡腿",
+        "val": "https://i0.hdslb.com/bfs/emote/dea9dc10bc01a53b38d014812b2dff0c4803247e.png"
+      },
+      {
+        "key": "萌妻食神_撒娇",
+        "val": "https://i0.hdslb.com/bfs/emote/9ba56aa6b47883baa0c13e4dd651dab27ef714fb.png"
+      },
+      {
+        "key": "萌妻食神_秀",
+        "val": "https://i0.hdslb.com/bfs/emote/bcf0242ff713557a7fedd4eccaa216803ea8fcbc.png"
+      },
+      {
+        "key": "萌妻食神_危",
+        "val": "https://i0.hdslb.com/bfs/emote/da7f4a8543a58dea684e654b8322a489fbc61544.png"
+      },
+      {
+        "key": "萌妻食神_中毒",
+        "val": "https://i0.hdslb.com/bfs/emote/46672e56ad0cca4eb7f3d1eda8206613ae47f100.png"
+      },
+      {
+        "key": "萌妻食神_主角buff",
+        "val": "https://i0.hdslb.com/bfs/emote/c1e8a70bc76d928a9e78d59208774aaec930b7ef.png"
+      },
+      {
+        "key": "萌妻食神_馋",
+        "val": "https://i0.hdslb.com/bfs/emote/d1979c5ba302541a047bc13463b3dc167919a5fa.png"
+      },
+      {
+        "key": "萌妻食神_饱了",
+        "val": "https://i0.hdslb.com/bfs/emote/d0d8725c1c0a429a193ed1b5995f3a36cf78db14.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "V我",
+    "type": "image",
+    "items": [
+      {
+        "key": "V我_夸颂小猫",
+        "val": "https://i0.hdslb.com/bfs/garb/item/ca0cd212ce991a301d0a9f7d5ef9d5ea7977bd85.png"
+      },
+      {
+        "key": "V我_晚安",
+        "val": "https://i0.hdslb.com/bfs/garb/item/d951c5a2ab6ded852dbf2a6cd314fba2a0b3e986.png"
+      },
+      {
+        "key": "V我_汗堡堡",
+        "val": "https://i0.hdslb.com/bfs/garb/item/5645f4f33024b18a89f8bd1c0fc7aea091aa3349.png"
+      },
+      {
+        "key": "V我_披萨心肠",
+        "val": "https://i0.hdslb.com/bfs/garb/item/935db99fc563d55f55afec5c79d4bb9b96410db3.png"
+      },
+      {
+        "key": "V我_猪柳蛋太阳",
+        "val": "https://i0.hdslb.com/bfs/garb/item/afa394aecb4af95a5f8564434dace1ee4cd56aa2.png"
+      },
+      {
+        "key": "V我_大脑宕机",
+        "val": "https://i0.hdslb.com/bfs/garb/item/ada494f224e25578a34cc3c96b4b668426ea7811.png"
+      },
+      {
+        "key": "V我_干杯",
+        "val": "https://i0.hdslb.com/bfs/garb/item/4712407df17e80fa1651a6d61aaebfe7e05e61b7.png"
+      },
+      {
+        "key": "V我_你是我的宝",
+        "val": "https://i0.hdslb.com/bfs/garb/item/59dd852a3115bc2ba5b7a2dee3023fa45c8806fd.png"
+      },
+      {
+        "key": "V我_V我50",
+        "val": "https://i0.hdslb.com/bfs/garb/item/4925482e4239b8f90b6dfe33c221a6ce55dfc6d4.png"
+      },
+      {
+        "key": "V我_卷不动了",
+        "val": "https://i0.hdslb.com/bfs/garb/item/24d705fff0e8fc990091710640a2434dd9524710.png"
+      },
+      {
+        "key": "V我_强颜欢笑",
+        "val": "https://i0.hdslb.com/bfs/emote/25557786cc7b99038546062233a610cd00518cff.png"
+      },
+      {
+        "key": "V我_薯薯",
+        "val": "https://i0.hdslb.com/bfs/emote/9c511ad7456377c1ead9b3e0a07b7eb41b3c196b.png"
+      },
+      {
+        "key": "V我_有点傻啦",
+        "val": "https://i0.hdslb.com/bfs/emote/2b4f9b03e80bc30ba9ac4b4a58e0f6cabc60803a.png"
+      },
+      {
+        "key": "V我_真的吗_",
+        "val": "https://i0.hdslb.com/bfs/emote/0685af1421dd8f4acec9afbf21297632f321389f.png"
+      },
+      {
+        "key": "V我_整点薯条",
+        "val": "https://i0.hdslb.com/bfs/emote/94c2e45896f68aeda38341fff7e17915786a555b.png"
+      }
+    ]
+  }
+]

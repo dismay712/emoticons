@@ -1,0 +1,32 @@
+[
+  {
+    "name": "牛仔小姐姐动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "牛仔小姐姐动态表情包_瞄准",
+        "val": "https://i0.hdslb.com/bfs/emote/380b269589279b1159407e408d54dd558dc44fc4.gif"
+      },
+      {
+        "key": "牛仔小姐姐动态表情包_喝茶",
+        "val": "https://i0.hdslb.com/bfs/emote/14b30b90b75c9717ba611f723559b8a86f5a5cad.gif"
+      },
+      {
+        "key": "牛仔小姐姐动态表情包_耍帅",
+        "val": "https://i0.hdslb.com/bfs/emote/9044f03205a53fae00158769cd279afdc3330dcd.gif"
+      },
+      {
+        "key": "牛仔小姐姐动态表情包_心虚",
+        "val": "https://i0.hdslb.com/bfs/emote/478caa16e396b80af215683f0590f9220745a97d.gif"
+      },
+      {
+        "key": "牛仔小姐姐动态表情包_来咯",
+        "val": "https://i0.hdslb.com/bfs/emote/a7a6f30316984a4b1cc135cc7bf91c64d6f6956d.gif"
+      },
+      {
+        "key": "牛仔小姐姐动态表情包_好累",
+        "val": "https://i0.hdslb.com/bfs/emote/c2404b622300674137f4ccdff28907f27693f90f.gif"
+      }
+    ]
+  }
+]

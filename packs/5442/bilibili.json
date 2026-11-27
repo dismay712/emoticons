@@ -1,0 +1,36 @@
+[
+  {
+    "name": "骑士动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "骑士动态表情包_输出",
+        "val": "https://i0.hdslb.com/bfs/emote/051ee36a6c83a19017100269d9db4b2d48e9b913.gif"
+      },
+      {
+        "key": "骑士动态表情包_嘲讽",
+        "val": "https://i0.hdslb.com/bfs/emote/e2424720c977191dc811bd1ccbad0aecb0748a39.gif"
+      },
+      {
+        "key": "骑士动态表情包_攻击",
+        "val": "https://i0.hdslb.com/bfs/emote/e1e27b4a3dbcaafd373731a919a50f5fbc5bccf5.gif"
+      },
+      {
+        "key": "骑士动态表情包_护盾",
+        "val": "https://i0.hdslb.com/bfs/emote/25f37a08f97f78882302e09035062161f5f4d369.gif"
+      },
+      {
+        "key": "骑士动态表情包_攻击特效",
+        "val": "https://i0.hdslb.com/bfs/emote/386b2cf0d690ad6852f52ef25490f05b11bf4bf7.gif"
+      },
+      {
+        "key": "骑士动态表情包_闪避",
+        "val": "https://i0.hdslb.com/bfs/emote/239093deb6e4af03df9e864e95dbed67747b4eea.gif"
+      },
+      {
+        "key": "骑士动态表情包_跑步",
+        "val": "https://i0.hdslb.com/bfs/emote/be0150f5b94033f2edb3e824cad68eb06d8d6b7f.gif"
+      }
+    ]
+  }
+]

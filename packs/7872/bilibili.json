@@ -1,0 +1,32 @@
+[
+  {
+    "name": "梦之精灵表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "梦之精灵表情包_装酷",
+        "val": "https://i0.hdslb.com/bfs/emote/3ffc6fe033e4501ae82a066bbf29873d4aef49dd.png"
+      },
+      {
+        "key": "梦之精灵表情包_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/d458593abc1d6a542cbe4ffd826440900d32f4ac.png"
+      },
+      {
+        "key": "梦之精灵表情包_比心",
+        "val": "https://i0.hdslb.com/bfs/emote/2f7414c0b3600fd8ad1a3c7a6af32b46960f6966.png"
+      },
+      {
+        "key": "梦之精灵表情包_求抱",
+        "val": "https://i0.hdslb.com/bfs/emote/21daf875a2c7d552682a38725c7eeb6d5bba322c.png"
+      },
+      {
+        "key": "梦之精灵表情包_道歉",
+        "val": "https://i0.hdslb.com/bfs/emote/3ce8b4cd8f678a190fea4adfa470845bc75c22a2.png"
+      },
+      {
+        "key": "梦之精灵表情包_流泪",
+        "val": "https://i0.hdslb.com/bfs/emote/40b4ec7e1f923d6f7974c25e20536deefaa40941.png"
+      }
+    ]
+  }
+]

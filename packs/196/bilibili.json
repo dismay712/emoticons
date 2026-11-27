@@ -1,0 +1,48 @@
+[
+  {
+    "name": "不思议之旅",
+    "type": "image",
+    "items": [
+      {
+        "key": "不思议之旅_YE_",
+        "val": "https://i0.hdslb.com/bfs/emote/cbad8c5d65e806f780b3e8896d2bda4491b442e6.png"
+      },
+      {
+        "key": "不思议之旅_大笑",
+        "val": "https://i0.hdslb.com/bfs/emote/5f0de0fc10dd2c3572d95e8edecca4c3fbeff201.png"
+      },
+      {
+        "key": "不思议之旅_惊吓兔",
+        "val": "https://i0.hdslb.com/bfs/emote/f1e2ac51057b32c2946991033868acb5175b2535.png"
+      },
+      {
+        "key": "不思议之旅_冷漠",
+        "val": "https://i0.hdslb.com/bfs/emote/c70dd6628af80edd548b4a84008ef37c26f6af06.png"
+      },
+      {
+        "key": "不思议之旅_卖萌",
+        "val": "https://i0.hdslb.com/bfs/emote/0986a19501cee37803508d33d0868fd7ef557413.png"
+      },
+      {
+        "key": "不思议之旅_摸鱼猫",
+        "val": "https://i0.hdslb.com/bfs/emote/753eeb015961430193ac40f5d10d9bb7174f7b14.png"
+      },
+      {
+        "key": "不思议之旅_谁也不爱",
+        "val": "https://i0.hdslb.com/bfs/emote/96d76beafa94ef381b344a8f382aa47811d4722b.png"
+      },
+      {
+        "key": "不思议之旅_踢石子",
+        "val": "https://i0.hdslb.com/bfs/emote/77ec2d93bc6562b3e5d25d6580f67a740075b39e.png"
+      },
+      {
+        "key": "不思议之旅_疑问",
+        "val": "https://i0.hdslb.com/bfs/emote/a724c27cf296f9da5f7296a43baf6e8833190201.png"
+      },
+      {
+        "key": "不思议之旅_嘤嘤嘤",
+        "val": "https://i0.hdslb.com/bfs/emote/c0e015337916d5345fa9876402bac1932bd1c46e.png"
+      }
+    ]
+  }
+]

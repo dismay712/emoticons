@@ -1,0 +1,28 @@
+[
+  {
+    "name": "三上烤鸭（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_679023184_打我鸭",
+        "val": "https://i0.hdslb.com/bfs/garb/c0ea2ea8e58f5a3ab5595ed3b07f826ee759ea43.png"
+      },
+      {
+        "key": "UPOWER_679023184_开心鸭",
+        "val": "https://i0.hdslb.com/bfs/garb/a51e1c1cb1ac649ab88fa8ad23cdd9bb228f09a0.png"
+      },
+      {
+        "key": "UPOWER_679023184_期待鸭",
+        "val": "https://i0.hdslb.com/bfs/garb/1fd0a4fc78f0309d8e94f6990b65b42d09172d70.png"
+      },
+      {
+        "key": "UPOWER_679023184_我看看鸭",
+        "val": "https://i0.hdslb.com/bfs/garb/d1d1c8445655c92d862ec2828ee37770aef78be2.png"
+      },
+      {
+        "key": "UPOWER_679023184_人傻了鸭",
+        "val": "https://i0.hdslb.com/bfs/garb/aacef6aac97fd3215df9ff8f5627666fb8c22bd7.png"
+      }
+    ]
+  }
+]

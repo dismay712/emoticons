@@ -1,0 +1,44 @@
+[
+  {
+    "name": "一盒土豆酱（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_375260358_你小子",
+        "val": "https://i0.hdslb.com/bfs/garb/415dce86aa61268fff297122b11e73c3d5761905.png"
+      },
+      {
+        "key": "UPOWER_375260358_偷笑",
+        "val": "https://i0.hdslb.com/bfs/garb/a13ffde9d11c92140f77c1f8125adc8d4cfb2564.png"
+      },
+      {
+        "key": "UPOWER_375260358_摸鱼",
+        "val": "https://i0.hdslb.com/bfs/garb/4962e6f482ac5ea7946a7669cf3344de394b844e.png"
+      },
+      {
+        "key": "UPOWER_375260358_吃瓜",
+        "val": "https://i0.hdslb.com/bfs/garb/a5f7790f56681887347519dfedee34735b542e18.png"
+      },
+      {
+        "key": "UPOWER_375260358_催更",
+        "val": "https://i0.hdslb.com/bfs/garb/50d2348715696e3702718c2635a28cc58ed6f37a.png"
+      },
+      {
+        "key": "UPOWER_375260358_星星眼",
+        "val": "https://i0.hdslb.com/bfs/garb/e004370f928e626eae88e9c066840e6182fd8002.png"
+      },
+      {
+        "key": "UPOWER_375260358_达咩",
+        "val": "https://i0.hdslb.com/bfs/garb/a271be59b1cc843b216c7082ce8c725d745feb49.png"
+      },
+      {
+        "key": "UPOWER_375260358_耍帅",
+        "val": "https://i0.hdslb.com/bfs/garb/b50a007e4c606705351dc99015b07769cfa555ba.png"
+      },
+      {
+        "key": "UPOWER_375260358_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/f3266325214bfc28cec3f312c85d43995cf21975.png"
+      }
+    ]
+  }
+]

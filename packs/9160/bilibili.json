@@ -1,0 +1,68 @@
+[
+  {
+    "name": "下雪天",
+    "type": "image",
+    "items": [
+      {
+        "key": "下雪天_Hi_",
+        "val": "https://i0.hdslb.com/bfs/garb/7d6214f7e3ff18c73038bc1359c78c3f12e4cdd2.png"
+      },
+      {
+        "key": "下雪天_冷",
+        "val": "https://i0.hdslb.com/bfs/garb/fefd878f015738576d4e4cf4750a624bbc34a8fa.png"
+      },
+      {
+        "key": "下雪天_哼_",
+        "val": "https://i0.hdslb.com/bfs/garb/5d9a601a2cb3b328f9da53bdab7d5b51198b1f39.png"
+      },
+      {
+        "key": "下雪天_晚安",
+        "val": "https://i0.hdslb.com/bfs/garb/fa7be6407a6c6d2b52a4533438c41d5e052ba6f7.png"
+      },
+      {
+        "key": "下雪天_嗯嗯",
+        "val": "https://i0.hdslb.com/bfs/garb/2fdda4721aeea77f50b619b9a2077f96d283cc35.png"
+      },
+      {
+        "key": "下雪天_哭泣",
+        "val": "https://i0.hdslb.com/bfs/garb/d313180c47fb4f83f453b3bc5899d7a9f7e40965.png"
+      },
+      {
+        "key": "下雪天_雪球",
+        "val": "https://i0.hdslb.com/bfs/garb/541e4f05537ee57b4bfc5479f8af96e0edd549bd.png"
+      },
+      {
+        "key": "下雪天_送你",
+        "val": "https://i0.hdslb.com/bfs/garb/5d4e78957a0b35f783e9741d64d8a96b0b6837b8.png"
+      },
+      {
+        "key": "下雪天__",
+        "val": "https://i0.hdslb.com/bfs/garb/6519c4ddb1d7d8fff2725f94d53ff631a036dd1c.png"
+      },
+      {
+        "key": "下雪天_晕",
+        "val": "https://i0.hdslb.com/bfs/garb/059982442cf6b3ac3f93ae88409f051f63b75a9c.png"
+      },
+      {
+        "key": "下雪天_玩耍",
+        "val": "https://i0.hdslb.com/bfs/garb/b15019feabe58fe15950c590be8471707818ad84.png"
+      },
+      {
+        "key": "下雪天_雪人",
+        "val": "https://i0.hdslb.com/bfs/garb/9a1e4ca8e21c7eeb834743a75af0e0f28b6a2ba2.png"
+      },
+      {
+        "key": "下雪天_堆雪人",
+        "val": "https://i0.hdslb.com/bfs/garb/ec9130d31b6f652112fb694d5e7995fb63ec372a.png"
+      },
+      {
+        "key": "下雪天_爱心",
+        "val": "https://i0.hdslb.com/bfs/garb/bc2597dd4d9b30c93a23e483e0dadbc5a9b07307.png"
+      },
+      {
+        "key": "下雪天_树",
+        "val": "https://i0.hdslb.com/bfs/garb/5715b40cfa33fae92d8180f27470d0bc48951fe3.png"
+      }
+    ]
+  }
+]

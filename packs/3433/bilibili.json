@@ -1,0 +1,28 @@
+[
+  {
+    "name": "黑猫大少爷（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_4831263_OMG",
+        "val": "https://i0.hdslb.com/bfs/garb/a466e2992be9a2b4e3886d73ccc78bceb6e776bc.png"
+      },
+      {
+        "key": "UPOWER_4831263_抱抱",
+        "val": "https://i0.hdslb.com/bfs/garb/831928ea55e8043a632d16cdc382d6dc1709e4ba.png"
+      },
+      {
+        "key": "UPOWER_4831263_冲冲冲",
+        "val": "https://i0.hdslb.com/bfs/garb/e9969fa039e940edec174013f76736f5bb421fe1.png"
+      },
+      {
+        "key": "UPOWER_4831263_害怕",
+        "val": "https://i0.hdslb.com/bfs/garb/7f656f62dd58ac49b947915564cca3b339e35d09.png"
+      },
+      {
+        "key": "UPOWER_4831263_用膳",
+        "val": "https://i0.hdslb.com/bfs/garb/5ac7e4421545e4906c72531ea1d6adac5c39989a.png"
+      }
+    ]
+  }
+]

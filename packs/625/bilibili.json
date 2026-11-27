@@ -1,0 +1,108 @@
+[
+  {
+    "name": "小怪兽",
+    "type": "image",
+    "items": [
+      {
+        "key": "小怪兽_一键三连",
+        "val": "https://i0.hdslb.com/bfs/emote/7c39b3322a6a18a697dacdcbe2a42c5a638de795.png"
+      },
+      {
+        "key": "小怪兽_你手短短",
+        "val": "https://i0.hdslb.com/bfs/emote/84585ae62599b95570ab6264964dba940eb61e7c.png"
+      },
+      {
+        "key": "小怪兽_偷听",
+        "val": "https://i0.hdslb.com/bfs/emote/c44b75472fa1a84db7a271b66d8b425ecea240dd.png"
+      },
+      {
+        "key": "小怪兽_冒头",
+        "val": "https://i0.hdslb.com/bfs/emote/bae15bedcf4886ed709da766562a22904c4bf941.png"
+      },
+      {
+        "key": "小怪兽_吃",
+        "val": "https://i0.hdslb.com/bfs/emote/6f3b93ecdf64a6909441e86be46c0e45836e644c.png"
+      },
+      {
+        "key": "小怪兽_咆哮",
+        "val": "https://i0.hdslb.com/bfs/emote/9da17feac2c63d0d8db6a21d306a47dd2874a2b7.png"
+      },
+      {
+        "key": "小怪兽_哭",
+        "val": "https://i0.hdslb.com/bfs/emote/c29096f60ca213704d6dff2b371539911de16919.png"
+      },
+      {
+        "key": "小怪兽_奸笑",
+        "val": "https://i0.hdslb.com/bfs/emote/be6f86b1303aa76b054da481c977d96f08f476d7.png"
+      },
+      {
+        "key": "小怪兽_害羞",
+        "val": "https://i0.hdslb.com/bfs/emote/87685372de6db0bd18838a42928b9934c4ebddff.png"
+      },
+      {
+        "key": "小怪兽_开心",
+        "val": "https://i0.hdslb.com/bfs/emote/ac71e86aa22829154086840b45c9336e9ca18f77.png"
+      },
+      {
+        "key": "小怪兽_怪兽光线",
+        "val": "https://i0.hdslb.com/bfs/emote/95a8d24c5c7e844843ca4094da15011a6d7c3910.png"
+      },
+      {
+        "key": "小怪兽_慌张",
+        "val": "https://i0.hdslb.com/bfs/emote/f12fe3fc065f0d79d1ba14897d548b55e61f394f.png"
+      },
+      {
+        "key": "小怪兽_拿来吧你",
+        "val": "https://i0.hdslb.com/bfs/emote/66c6215fb7ff1fcb8b4b17d8d4bddfa3e8eb2b79.png"
+      },
+      {
+        "key": "小怪兽_无语",
+        "val": "https://i0.hdslb.com/bfs/emote/48af33dbc17e1472bbbc5ab95ea9e81f49596e3f.png"
+      },
+      {
+        "key": "小怪兽_点赞",
+        "val": "https://i0.hdslb.com/bfs/emote/b9ec047b2b7cf2aec3e8f8d0301184c28ad5b956.png"
+      },
+      {
+        "key": "小怪兽_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/00cd438a6e44bfe199a9fc769d322d4b72936621.png"
+      },
+      {
+        "key": "小怪兽_疑问",
+        "val": "https://i0.hdslb.com/bfs/emote/a60bab610d93486d391460ec3f94a94bce1071ec.png"
+      },
+      {
+        "key": "小怪兽_睡觉",
+        "val": "https://i0.hdslb.com/bfs/emote/db457244c4e999bac77402d17bda829024f877b0.png"
+      },
+      {
+        "key": "小怪兽_石化",
+        "val": "https://i0.hdslb.com/bfs/emote/0c1fd5c1e6714448d84f5092c2ac24b8b1c1fd89.png"
+      },
+      {
+        "key": "小怪兽_笑哭",
+        "val": "https://i0.hdslb.com/bfs/emote/0e04798aca96f264ddbbac5d70ea2384c470c8d3.png"
+      },
+      {
+        "key": "小怪兽_耍酷",
+        "val": "https://i0.hdslb.com/bfs/emote/6829ad978a0d0297cbef6d840287252b8017071e.png"
+      },
+      {
+        "key": "小怪兽_贴贴",
+        "val": "https://i0.hdslb.com/bfs/emote/02e53c30d45e30fdc2bf4c24956a4900d86b6479.png"
+      },
+      {
+        "key": "小怪兽_被惊到了",
+        "val": "https://i0.hdslb.com/bfs/emote/26af23805c543033397e55a0c71d2b905b1df24f.png"
+      },
+      {
+        "key": "小怪兽_饿饿饭饭",
+        "val": "https://i0.hdslb.com/bfs/emote/a5dad40ad3fb23601dec1864719ea7bba0623300.png"
+      },
+      {
+        "key": "小怪兽_心碎",
+        "val": "https://i0.hdslb.com/bfs/emote/927503e55a751f45dc2b707df39c656a6a5d84ae.png"
+      }
+    ]
+  }
+]

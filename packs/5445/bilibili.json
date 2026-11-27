@@ -1,0 +1,52 @@
+[
+  {
+    "name": "伤害动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "伤害动态表情包_0伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/4de24d1c8fbf320012b3bc7c08b4efcf2930808c.gif"
+      },
+      {
+        "key": "伤害动态表情包_10伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/cc024f0cbb7a51f6d24f5105cab67a8b8ec9afc6.gif"
+      },
+      {
+        "key": "伤害动态表情包_20伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/c0817a66658602a1899b85bdc46aa81beb66358c.gif"
+      },
+      {
+        "key": "伤害动态表情包_30伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/27debc32292376c2edd36ea5f697cc420ced3962.gif"
+      },
+      {
+        "key": "伤害动态表情包_40伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/81d8fd53e19e3e2f1196ca41066ccee2e5803fd5.gif"
+      },
+      {
+        "key": "伤害动态表情包_50伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/5f96d15ff30b9ca5cfe5a9bfef05bda756839e36.gif"
+      },
+      {
+        "key": "伤害动态表情包_60伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/538099570812b8c3961cba627fd61022f4bf3036.gif"
+      },
+      {
+        "key": "伤害动态表情包_70伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/fa58ab1f0044920bbd97702e8c47e7f5263d86a6.gif"
+      },
+      {
+        "key": "伤害动态表情包_80伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/697cec0141c66273785e31bf3fa542eb441cae3c.gif"
+      },
+      {
+        "key": "伤害动态表情包_90伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/1f12d919e3884fe873133985f7409201fed83372.gif"
+      },
+      {
+        "key": "伤害动态表情包_100伤害",
+        "val": "https://i0.hdslb.com/bfs/emote/c01d33e14e3b1fe0ffac3b6f4202682467d3d169.gif"
+      }
+    ]
+  }
+]

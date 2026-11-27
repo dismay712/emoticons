@@ -1,0 +1,68 @@
+[
+  {
+    "name": "有兽焉可动塔罗",
+    "type": "image",
+    "items": [
+      {
+        "key": "有兽焉可动塔罗_你醒啦",
+        "val": "https://i0.hdslb.com/bfs/emote/18b9dccdeb9ddbfb174d05d45714afec4efc402a.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_举手",
+        "val": "https://i0.hdslb.com/bfs/emote/f374080ef0426f7a071020961c180dc6f9946707.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_拍照",
+        "val": "https://i0.hdslb.com/bfs/emote/44ad09aa12af1e7cf536068b64ea4324aa2c085d.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_风火轮",
+        "val": "https://i0.hdslb.com/bfs/emote/3a4ecfb9dd51ddbc313c88ccbf6ee2433067d3f7.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_害怕",
+        "val": "https://i0.hdslb.com/bfs/emote/e65bfa62c59f502731d5d55f96cdc92eab849ff4.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_快跑",
+        "val": "https://i0.hdslb.com/bfs/emote/7742859063ab8ebaafb04bd048f15bb8f041c851.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_略略略",
+        "val": "https://i0.hdslb.com/bfs/emote/29259228f19445b643592f021a56d164f00ad5fa.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_睡觉",
+        "val": "https://i0.hdslb.com/bfs/emote/d6f1fa6e847a75d79ad4556bcef06b7da93b9477.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_干杯",
+        "val": "https://i0.hdslb.com/bfs/emote/3790dbd18f9a811a274f882b730caf2d65813dfc.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_发射",
+        "val": "https://i0.hdslb.com/bfs/emote/754a0a6a24b2a35313791fbdec762258cfb88d1f.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_拼手速",
+        "val": "https://i0.hdslb.com/bfs/emote/7cf29b2a6f504196578e2829b7b12fa2e4266f51.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_撒钱",
+        "val": "https://i0.hdslb.com/bfs/emote/fb2e55373a231b495cd24857ebf4d4fd12335bd7.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_笔芯",
+        "val": "https://i0.hdslb.com/bfs/emote/493be4fbde6b730b58d9ed2f401c03fe281388a1.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_好香",
+        "val": "https://i0.hdslb.com/bfs/emote/bf7c5dcaf5bbd492e2f3ca0a4a006e37f36ad5e7.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_晕倒",
+        "val": "https://i0.hdslb.com/bfs/emote/0a6cf97de147fa12b1520328608d71e9deb39766.gif"
+      }
+    ]
+  }
+]

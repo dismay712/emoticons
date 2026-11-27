@@ -1,0 +1,44 @@
+[
+  {
+    "name": "蜜瓜兔（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_335144284_爱心",
+        "val": "https://i0.hdslb.com/bfs/garb/c97859d2bf30947ef8df1919f7a714f1bc142c3b.png"
+      },
+      {
+        "key": "UPOWER_335144284_心碎",
+        "val": "https://i0.hdslb.com/bfs/garb/03f52950552225813807a530589253f966c267fa.png"
+      },
+      {
+        "key": "UPOWER_335144284_送你",
+        "val": "https://i0.hdslb.com/bfs/garb/b5b0935733cf697985e1a96fc914f25fbd0c7b9c.png"
+      },
+      {
+        "key": "UPOWER_335144284_哇",
+        "val": "https://i0.hdslb.com/bfs/garb/51a666a811398b7ea196606f03558fe38501f67c.png"
+      },
+      {
+        "key": "UPOWER_335144284_lu喵",
+        "val": "https://i0.hdslb.com/bfs/garb/1a8ea05e44e166f570adec8f39f2f4f40630ccd0.png"
+      },
+      {
+        "key": "UPOWER_335144284_投喂",
+        "val": "https://i0.hdslb.com/bfs/garb/6cd080b1b9ac17d4e37d593202e22ddbb663f43d.png"
+      },
+      {
+        "key": "UPOWER_335144284_打call",
+        "val": "https://i0.hdslb.com/bfs/garb/425955239f0f7cbb94ed0d6c47465eb752b170ac.png"
+      },
+      {
+        "key": "UPOWER_335144284_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/263c88843dbf096679ee39dec34f4c0c1df62012.png"
+      },
+      {
+        "key": "UPOWER_335144284_晚安",
+        "val": "https://i0.hdslb.com/bfs/garb/90be831a3183e0271993c8d9b48c43a75f7ed816.png"
+      }
+    ]
+  }
+]

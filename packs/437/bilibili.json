@@ -1,0 +1,48 @@
+[
+  {
+    "name": "夏日音乐会",
+    "type": "image",
+    "items": [
+      {
+        "key": "夏日音乐会_放烟花",
+        "val": "https://i0.hdslb.com/bfs/emote/e5140be445f2f91a12136c73269bc3d7615187de.png"
+      },
+      {
+        "key": "夏日音乐会_钢琴",
+        "val": "https://i0.hdslb.com/bfs/emote/58b15e4a195072cc2a5a513493ee7029104aa101.png"
+      },
+      {
+        "key": "夏日音乐会_话筒",
+        "val": "https://i0.hdslb.com/bfs/emote/181af9d51977cf669041b8bc409d931cc10f7b3a.png"
+      },
+      {
+        "key": "夏日音乐会_吉他",
+        "val": "https://i0.hdslb.com/bfs/emote/c7322ce43802d91529ce2ccb081ad6a4ba944e8b.png"
+      },
+      {
+        "key": "夏日音乐会_架子鼓",
+        "val": "https://i0.hdslb.com/bfs/emote/0582e4d455b2f6ae72decfcf6f7771d68d337fcc.png"
+      },
+      {
+        "key": "夏日音乐会_美妙音符",
+        "val": "https://i0.hdslb.com/bfs/emote/53e83b089f1d8ba69668b5d0b662886386365f69.png"
+      },
+      {
+        "key": "夏日音乐会_手风琴",
+        "val": "https://i0.hdslb.com/bfs/emote/4978505e32b2cdb196d9f544f11af5936f9042c7.png"
+      },
+      {
+        "key": "夏日音乐会_小号",
+        "val": "https://i0.hdslb.com/bfs/emote/670945c733ae9f52e5d5ee4f0c357e8a24bb93ed.png"
+      },
+      {
+        "key": "夏日音乐会_小提琴",
+        "val": "https://i0.hdslb.com/bfs/emote/09a3c82d3d4169da5b1d3af630ca101ae6041a30.png"
+      },
+      {
+        "key": "夏日音乐会_奏乐",
+        "val": "https://i0.hdslb.com/bfs/emote/1f5f6f63700c8c8a98732635cc5f18f034de815b.png"
+      }
+    ]
+  }
+]

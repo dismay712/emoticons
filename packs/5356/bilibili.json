@@ -1,0 +1,44 @@
+[
+  {
+    "name": "豆泥大陆动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "豆泥大陆动态表情包_饭饭",
+        "val": "https://i0.hdslb.com/bfs/emote/97b04eece72a92e29233eea44906b6f55b304a78.gif"
+      },
+      {
+        "key": "豆泥大陆动态表情包_哼",
+        "val": "https://i0.hdslb.com/bfs/emote/846f477637ca9d12c76e17f3e9295a35c26382f6.gif"
+      },
+      {
+        "key": "豆泥大陆动态表情包_惊",
+        "val": "https://i0.hdslb.com/bfs/emote/1ffb245f9108f2be359577595ea03ebfc34427ea.gif"
+      },
+      {
+        "key": "豆泥大陆动态表情包_哭哭",
+        "val": "https://i0.hdslb.com/bfs/emote/c649333951ee52adaed5a39878e6a960a2e31f87.gif"
+      },
+      {
+        "key": "豆泥大陆动态表情包_来了",
+        "val": "https://i0.hdslb.com/bfs/emote/88a539d7fc9e56b58df60225cd2018db2f8a8efb.gif"
+      },
+      {
+        "key": "豆泥大陆动态表情包_燃起来了",
+        "val": "https://i0.hdslb.com/bfs/emote/f8e684b7f081356ea5c8d8aba50743e951d7dcc2.gif"
+      },
+      {
+        "key": "豆泥大陆动态表情包_贴贴",
+        "val": "https://i0.hdslb.com/bfs/emote/9442ef1b955f7f71a83cd32f795b237e74036fae.gif"
+      },
+      {
+        "key": "豆泥大陆动态表情包_心动",
+        "val": "https://i0.hdslb.com/bfs/emote/895620c900e8221e0d48bfeed7473defacbf050d.gif"
+      },
+      {
+        "key": "豆泥大陆动态表情包_幸福",
+        "val": "https://i0.hdslb.com/bfs/emote/be7f242178c6e1af00282a34c992c3b23cfb9248.gif"
+      }
+    ]
+  }
+]

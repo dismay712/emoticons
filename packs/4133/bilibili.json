@@ -1,0 +1,88 @@
+[
+  {
+    "name": "嗨嗨表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "嗨嗨表情包_兴奋",
+        "val": "https://i0.hdslb.com/bfs/garb/32dbe69cbefb8f6a176f4be849e89cb73f6877ec.png"
+      },
+      {
+        "key": "嗨嗨表情包_害羞",
+        "val": "https://i0.hdslb.com/bfs/garb/ddae5ab85908472467276ecb0e75fa348883c7f4.png"
+      },
+      {
+        "key": "嗨嗨表情包_好耶",
+        "val": "https://i0.hdslb.com/bfs/garb/4841ab4726142d0ff517e481431ff870cab9041a.png"
+      },
+      {
+        "key": "嗨嗨表情包_点赞",
+        "val": "https://i0.hdslb.com/bfs/garb/703eac172a938de480f16934a30597829e652a6f.png"
+      },
+      {
+        "key": "嗨嗨表情包_晚安",
+        "val": "https://i0.hdslb.com/bfs/garb/b5b38d1050745115bb7f5d071797d280b03c13ea.png"
+      },
+      {
+        "key": "嗨嗨表情包_摸鱼",
+        "val": "https://i0.hdslb.com/bfs/garb/bfeb0602073ed90dca36a1cbefe7e903f9953640.png"
+      },
+      {
+        "key": "嗨嗨表情包_思考",
+        "val": "https://i0.hdslb.com/bfs/garb/17ae1a043b27a296c05500bf6db543e6725af747.png"
+      },
+      {
+        "key": "嗨嗨表情包_震惊",
+        "val": "https://i0.hdslb.com/bfs/garb/2771e655dd89b97e6968751b8d18f356960fb671.png"
+      },
+      {
+        "key": "嗨嗨表情包_疑惑",
+        "val": "https://i0.hdslb.com/bfs/garb/5dcdd07a20c4cf802bfb1869a19248da6e23d80f.png"
+      },
+      {
+        "key": "嗨嗨表情包_喜欢",
+        "val": "https://i0.hdslb.com/bfs/garb/3684aa75ed7b078c1e6892e2ce20357accc4de5c.png"
+      },
+      {
+        "key": "嗨嗨表情包_吃瓜",
+        "val": "https://i0.hdslb.com/bfs/garb/3f47a1282b0e3441ee167312ece0b3cda6a88cfe.png"
+      },
+      {
+        "key": "嗨嗨表情包_暗中观察",
+        "val": "https://i0.hdslb.com/bfs/garb/3430564854d0f9b1d478b2eec3e05f2b930db04f.png"
+      },
+      {
+        "key": "嗨嗨表情包_气鼓鼓",
+        "val": "https://i0.hdslb.com/bfs/garb/b9098caf5a7eb19d660258c6b127190614830480.png"
+      },
+      {
+        "key": "嗨嗨表情包_泪目",
+        "val": "https://i0.hdslb.com/bfs/garb/58a6289fcd8fa6e72088de632c11a899fe4cda11.png"
+      },
+      {
+        "key": "嗨嗨表情包_干杯",
+        "val": "https://i0.hdslb.com/bfs/garb/1863b18791d22d793505069f1a4bbac824d6f97b.png"
+      },
+      {
+        "key": "嗨嗨表情包_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/4e2993851cfdb1e5006f3a819f1eaa1df26cf505.png"
+      },
+      {
+        "key": "嗨嗨表情包_离开了",
+        "val": "https://i0.hdslb.com/bfs/garb/b259aec24650c6f2a8d44c40e1cd02b37b712ad1.png"
+      },
+      {
+        "key": "嗨嗨表情包_不愧是我",
+        "val": "https://i0.hdslb.com/bfs/garb/66a1aa53eb57cc07b5f1719b3079d3c57573f3ba.png"
+      },
+      {
+        "key": "嗨嗨表情包_花花",
+        "val": "https://i0.hdslb.com/bfs/garb/850bcfc5fc9cca85d44dd9e71b73381c46af6dba.png"
+      },
+      {
+        "key": "嗨嗨表情包_无语",
+        "val": "https://i0.hdslb.com/bfs/garb/bb7b28f1498ddf8b8f8371813c8626ffaa9b6a89.png"
+      }
+    ]
+  }
+]

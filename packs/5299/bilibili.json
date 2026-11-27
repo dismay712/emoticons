@@ -1,0 +1,68 @@
+[
+  {
+    "name": "西游表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "西游表情包_流泪",
+        "val": "https://i0.hdslb.com/bfs/garb/32d1725b2d1b7462d8f2515aa49f47c5a622c41a.png"
+      },
+      {
+        "key": "西游表情包_抓狂",
+        "val": "https://i0.hdslb.com/bfs/garb/468965eaa5ddeb943d20f990f4d31fc92a52b411.png"
+      },
+      {
+        "key": "西游表情包_轻蔑",
+        "val": "https://i0.hdslb.com/bfs/garb/c8654657cba902c607fc66f955f1af0abb598cda.png"
+      },
+      {
+        "key": "西游表情包_烦闷",
+        "val": "https://i0.hdslb.com/bfs/garb/aa10d9719c0d99d7c3ddcb77f2a0f202ec5282ef.png"
+      },
+      {
+        "key": "西游表情包_邪笑",
+        "val": "https://i0.hdslb.com/bfs/garb/be566079d5a8f6378af1d73a3f4fc2c233caba2b.png"
+      },
+      {
+        "key": "西游表情包_双手合十",
+        "val": "https://i0.hdslb.com/bfs/garb/9c8368b5259672aa713fd2cfb2dc1ca2004ddfa8.png"
+      },
+      {
+        "key": "西游表情包_混乱",
+        "val": "https://i0.hdslb.com/bfs/garb/e7a900c878b1a75f00b69e13adc7599b92949b48.png"
+      },
+      {
+        "key": "西游表情包_愣住",
+        "val": "https://i0.hdslb.com/bfs/garb/c852a809d0357a828c60da8126260b6258a0fbf6.png"
+      },
+      {
+        "key": "西游表情包_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/a58f50652f3ba36a4e8248bccc1c88b0a7ff2bc2.png"
+      },
+      {
+        "key": "西游表情包_点赞",
+        "val": "https://i0.hdslb.com/bfs/garb/ad8f32db6b4ce538f1c1b5046b442782e4cabf92.png"
+      },
+      {
+        "key": "西游表情包_贫穷",
+        "val": "https://i0.hdslb.com/bfs/garb/b508988fe48683d241713f06558702342fd42671.png"
+      },
+      {
+        "key": "西游表情包_献花",
+        "val": "https://i0.hdslb.com/bfs/garb/c2134e05ee4224f7aaa152c4edc0dc5b827a49ca.png"
+      },
+      {
+        "key": "西游表情包_嘲笑",
+        "val": "https://i0.hdslb.com/bfs/garb/87382d775a05432855569b32c769913a4acab522.png"
+      },
+      {
+        "key": "西游表情包_无奈",
+        "val": "https://i0.hdslb.com/bfs/garb/6bea5d12b609c8f26ad53449fec6a14ee81a825e.png"
+      },
+      {
+        "key": "西游表情包_炫富",
+        "val": "https://i0.hdslb.com/bfs/garb/2cbcd42e4bc0991233cca5a22e56aed3568d2f73.png"
+      }
+    ]
+  }
+]

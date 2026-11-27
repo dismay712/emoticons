@@ -1,0 +1,24 @@
+[
+  {
+    "name": "沙漠之雕重生版（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_284916531_加班",
+        "val": "https://i0.hdslb.com/bfs/garb/3665dd28f601f9a6afa38097c842f8fcaca96ec0.png"
+      },
+      {
+        "key": "UPOWER_284916531_ok",
+        "val": "https://i0.hdslb.com/bfs/garb/72fc32fbced93dbb420e8c6b890e775c7c6445ad.png"
+      },
+      {
+        "key": "UPOWER_284916531_吃瓜",
+        "val": "https://i0.hdslb.com/bfs/garb/0f852c388916af8a2f6178d26cfa3bfe55272d4f.png"
+      },
+      {
+        "key": "UPOWER_284916531_拜拜",
+        "val": "https://i0.hdslb.com/bfs/garb/06563bb82f9a768aa3f37cdd3ddbef1063a904e3.png"
+      }
+    ]
+  }
+]

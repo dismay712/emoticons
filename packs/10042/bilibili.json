@@ -1,0 +1,44 @@
+[
+  {
+    "name": "FPX福来表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "FPX福来表情包_谢谢",
+        "val": "https://i0.hdslb.com/bfs/garb/b62949afdbdc96b4ec3ff35d6ec7fead5c01dcc3.png"
+      },
+      {
+        "key": "FPX福来表情包_试探",
+        "val": "https://i0.hdslb.com/bfs/garb/f57443e25460536dd2813e968b440fce014e2cfb.png"
+      },
+      {
+        "key": "FPX福来表情包_嘿嘿笑",
+        "val": "https://i0.hdslb.com/bfs/garb/945d31737b8e72fe1c70872698cbf752bd70e3a5.png"
+      },
+      {
+        "key": "FPX福来表情包_溜了",
+        "val": "https://i0.hdslb.com/bfs/garb/ae9e53acb385b98f221a5d8f32e4f897d3a64aba.png"
+      },
+      {
+        "key": "FPX福来表情包_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/999b1505ed04d42e0325c77241431138f23cca49.png"
+      },
+      {
+        "key": "FPX福来表情包_无语",
+        "val": "https://i0.hdslb.com/bfs/garb/c0be27da8684da8e0e684c338781b6274a2b3768.png"
+      },
+      {
+        "key": "FPX福来表情包_不中了",
+        "val": "https://i0.hdslb.com/bfs/garb/0aca3916f9b4ee402053dec542c2c245cb734c03.png"
+      },
+      {
+        "key": "FPX福来表情包_问号",
+        "val": "https://i0.hdslb.com/bfs/garb/615410cddb5296032571c2df7754eed653fa85e2.png"
+      },
+      {
+        "key": "FPX福来表情包_晕倒",
+        "val": "https://i0.hdslb.com/bfs/garb/75ace4a54f3c04a48f192bb92b782b45fdbdae4b.png"
+      }
+    ]
+  }
+]

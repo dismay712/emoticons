@@ -1,0 +1,48 @@
+[
+  {
+    "name": "场景树林动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "场景树林动态表情包_白树林",
+        "val": "https://i0.hdslb.com/bfs/emote/4a4edeb187d5bf881019f7a8c02a4e7f0a5c982e.gif"
+      },
+      {
+        "key": "场景树林动态表情包_粉树林",
+        "val": "https://i0.hdslb.com/bfs/emote/d944d1417377306bc02f81ceb71020ab1bb5c164.gif"
+      },
+      {
+        "key": "场景树林动态表情包_黑树林",
+        "val": "https://i0.hdslb.com/bfs/emote/302685a3ebe1b775252e3ea371102e46de2ed325.gif"
+      },
+      {
+        "key": "场景树林动态表情包_红树林",
+        "val": "https://i0.hdslb.com/bfs/emote/e2adcb07a2463c1ed6874f31619e31542d15d06f.gif"
+      },
+      {
+        "key": "场景树林动态表情包_枯树林",
+        "val": "https://i0.hdslb.com/bfs/emote/90ec4b1dfd65559f106d9666677ba2f0a07ad63a.gif"
+      },
+      {
+        "key": "场景树林动态表情包_蓝绿树林",
+        "val": "https://i0.hdslb.com/bfs/emote/5230ee5000257f625e71b5d16a98786eeec74bbb.gif"
+      },
+      {
+        "key": "场景树林动态表情包_蓝树林",
+        "val": "https://i0.hdslb.com/bfs/emote/3627865f44d34e2924cbd0963db5a8207c310d50.gif"
+      },
+      {
+        "key": "场景树林动态表情包_绿树林",
+        "val": "https://i0.hdslb.com/bfs/emote/93e1e839e649be991ef2aa6576ecbef1a0f569b3.gif"
+      },
+      {
+        "key": "场景树林动态表情包_浅绿树林",
+        "val": "https://i0.hdslb.com/bfs/emote/e2964bafb1cbc7f490eed603c3826d61c93b73f9.gif"
+      },
+      {
+        "key": "场景树林动态表情包_紫树林",
+        "val": "https://i0.hdslb.com/bfs/emote/0f9edb03e6a93e80eebaca61151c9d902d748d29.gif"
+      }
+    ]
+  }
+]

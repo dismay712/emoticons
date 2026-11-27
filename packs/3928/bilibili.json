@@ -1,0 +1,88 @@
+[
+  {
+    "name": "机动战士高达SEED",
+    "type": "image",
+    "items": [
+      {
+        "key": "SEED_思考",
+        "val": "https://i0.hdslb.com/bfs/emote/12b37b4140461c5aad5b52a2610981812b22130f.png"
+      },
+      {
+        "key": "SEED_微笑",
+        "val": "https://i0.hdslb.com/bfs/emote/c1e987cf7a474925ab3a5ae0968f2b76cbb8e3b0.png"
+      },
+      {
+        "key": "SEED_呆住",
+        "val": "https://i0.hdslb.com/bfs/emote/72973a6d75fbd90290173a7aaa9b206a5d94993d.png"
+      },
+      {
+        "key": "SEED_可爱",
+        "val": "https://i0.hdslb.com/bfs/emote/0e3ee7626dccbd1d7c1db7f872fffc1072cfabe4.png"
+      },
+      {
+        "key": "SEED_乖巧",
+        "val": "https://i0.hdslb.com/bfs/emote/4e5979a328ec4dce19416311ec34a595a354587e.png"
+      },
+      {
+        "key": "SEED_来了来了",
+        "val": "https://i0.hdslb.com/bfs/emote/3a6381ecf633c053626a602087aeacf137a2e3bd.png"
+      },
+      {
+        "key": "SEED_悲伤",
+        "val": "https://i0.hdslb.com/bfs/emote/4ce6ea51a88b2137b008741526fc312c71190351.png"
+      },
+      {
+        "key": "SEED_哈_",
+        "val": "https://i0.hdslb.com/bfs/emote/7b533f1754517faf97abb38f46df1eb5f5928956.png"
+      },
+      {
+        "key": "SEED_你是_",
+        "val": "https://i0.hdslb.com/bfs/emote/b525e50a7a6d78be8a13cc2d9cd56542cb28d85c.png"
+      },
+      {
+        "key": "SEED_哈哈哈",
+        "val": "https://i0.hdslb.com/bfs/emote/ca450b7b6b9d6d3b9ea1abcc819f689f3f585adf.png"
+      },
+      {
+        "key": "SEED_好恨",
+        "val": "https://i0.hdslb.com/bfs/emote/4e2518285ed1e34bcc55bd82ab4911dfcb832ebc.png"
+      },
+      {
+        "key": "SEED_爆种",
+        "val": "https://i0.hdslb.com/bfs/emote/f497116c9bdca8837cb9a8afc1944a6f3f90ae2e.png"
+      },
+      {
+        "key": "SEED_认真",
+        "val": "https://i0.hdslb.com/bfs/emote/bb16b76a10490168f858b35fbd2edb93bc2db6b5.png"
+      },
+      {
+        "key": "SEED_阿斯兰",
+        "val": "https://i0.hdslb.com/bfs/emote/1b79744d11d4a639c6182b1c09bd21044b01a5db.png"
+      },
+      {
+        "key": "SEED_基拉_",
+        "val": "https://i0.hdslb.com/bfs/emote/66df615d6d6f990c553271ed0312fedc6069e767.png"
+      },
+      {
+        "key": "SEED_不要啊_",
+        "val": "https://i0.hdslb.com/bfs/emote/28054eef7d2867b85397f5ce1fe1f2e7909da49f.png"
+      },
+      {
+        "key": "SEED_捂脸",
+        "val": "https://i0.hdslb.com/bfs/emote/b38c2d3778c6a3e841eab6f8ddf53a5b777bd86f.png"
+      },
+      {
+        "key": "SEED_登场",
+        "val": "https://i0.hdslb.com/bfs/emote/1b7c9413517a2db4f9f135d472045b2f3f0fb4d9.png"
+      },
+      {
+        "key": "SEED_掩护",
+        "val": "https://i0.hdslb.com/bfs/emote/748b46d86c8b8a1b097e1aeaffb8a6cf419840cc.png"
+      },
+      {
+        "key": "SEED_快跑",
+        "val": "https://i0.hdslb.com/bfs/emote/043a0137d3471e2a44952b316161f1b2c6f21110.png"
+      }
+    ]
+  }
+]

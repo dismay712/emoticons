@@ -1,0 +1,36 @@
+[
+  {
+    "name": "0204测试动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "0204测试动态表情包_a",
+        "val": "https://i0.hdslb.com/bfs/garb/37b57819691d7283069c34bd8323bf713d1d2832.gif"
+      },
+      {
+        "key": "0204测试动态表情包_b",
+        "val": "https://i0.hdslb.com/bfs/garb/5bdcef9e67a06d446702a03e0917138c5d24ad1b.gif"
+      },
+      {
+        "key": "0204测试动态表情包_c",
+        "val": "https://i0.hdslb.com/bfs/garb/68d78310c462da37df836e5a639d8a72599599c3.gif"
+      },
+      {
+        "key": "0204测试动态表情包_d",
+        "val": "https://i0.hdslb.com/bfs/garb/f82735f146bf6402cebe814423341bb3576dc106.gif"
+      },
+      {
+        "key": "0204测试动态表情包_e",
+        "val": "https://i0.hdslb.com/bfs/garb/aca694f2840a5533c1f3921acffed276203b6ef6.gif"
+      },
+      {
+        "key": "0204测试动态表情包_f",
+        "val": "https://i0.hdslb.com/bfs/garb/27f7dede824a921f9ee5a9b82c6a8dc9b21d8d00.gif"
+      },
+      {
+        "key": "0204测试动态表情包_7",
+        "val": "https://i0.hdslb.com/bfs/garb/abdfda88271e0df693cd3e81cbdb3b15e02a8e82.gif"
+      }
+    ]
+  }
+]

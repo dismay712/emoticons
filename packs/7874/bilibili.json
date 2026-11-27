@@ -1,0 +1,32 @@
+[
+  {
+    "name": "游戏33动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "游戏33动态表情包_无语",
+        "val": "https://i0.hdslb.com/bfs/emote/4d97be2fd35a2210d6c36c8da7ff8cc2156d87dd.gif"
+      },
+      {
+        "key": "游戏33动态表情包_竖大拇指",
+        "val": "https://i0.hdslb.com/bfs/emote/da334ba7b8b5fb8e86f51d96b81b411249026262.gif"
+      },
+      {
+        "key": "游戏33动态表情包_开心游戏",
+        "val": "https://i0.hdslb.com/bfs/emote/1a93a6d669d135d4f1cf736d759cb6216b931b29.gif"
+      },
+      {
+        "key": "游戏33动态表情包_不是哥们",
+        "val": "https://i0.hdslb.com/bfs/emote/54857995edcda84a097f9ab9ac39eac2d41eaf78.gif"
+      },
+      {
+        "key": "游戏33动态表情包_摔手柄",
+        "val": "https://i0.hdslb.com/bfs/emote/a8623d19351453bcbca730b8d6ca57df03c3e246.gif"
+      },
+      {
+        "key": "游戏33动态表情包_获胜",
+        "val": "https://i0.hdslb.com/bfs/emote/806b6ded0e77f4cdaf457c3c7425a5ff584c2f68.gif"
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "name": "天气",
+    "type": "image",
+    "items": [
+      {
+        "key": "天气_不想起床",
+        "val": "https://i0.hdslb.com/bfs/emote/1bf116c43b365944f2f71eed89ebb314474a2545.png"
+      },
+      {
+        "key": "天气_吃火锅",
+        "val": "https://i0.hdslb.com/bfs/emote/292deb9a8a1adf0acc847f4b63b74ede448ad2d2.png"
+      },
+      {
+        "key": "天气_冻住",
+        "val": "https://i0.hdslb.com/bfs/emote/d6a13d312dc57789024e193c6d3fa6b46313fbc7.png"
+      },
+      {
+        "key": "天气_堆雪人",
+        "val": "https://i0.hdslb.com/bfs/emote/bf65b5f2b003ea0eba8774e594fd21fd89804dda.png"
+      },
+      {
+        "key": "天气_给你秋裤",
+        "val": "https://i0.hdslb.com/bfs/emote/0e926d554245966c1eafbafe9f8d2216a63f570c.png"
+      },
+      {
+        "key": "天气_滑雪",
+        "val": "https://i0.hdslb.com/bfs/emote/0a67d3d4950ecdc322e1d7d9e79ba24fa8087700.png"
+      },
+      {
+        "key": "天气_奶茶续命",
+        "val": "https://i0.hdslb.com/bfs/emote/c66901177121cab38df35fc7c097c723e5c671f7.png"
+      },
+      {
+        "key": "天气_取暖",
+        "val": "https://i0.hdslb.com/bfs/emote/c42b20518235b0b9af67774261841a6e19526b63.png"
+      },
+      {
+        "key": "天气_晚安",
+        "val": "https://i0.hdslb.com/bfs/emote/e778a1fca5b1fd748c277734137e8e8936860139.png"
+      },
+      {
+        "key": "天气_下雪啦",
+        "val": "https://i0.hdslb.com/bfs/emote/e0c9b6e1aac5521a07aded30ae9b64bbe8948ea9.png"
+      }
+    ]
+  }
+]

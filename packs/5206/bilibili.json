@@ -1,0 +1,44 @@
+[
+  {
+    "name": "鬼刀·众生动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "鬼刀众生动态_事已至此",
+        "val": "https://i0.hdslb.com/bfs/emote/3d400a4e74e3835799580d19f77825b57da128e6.gif"
+      },
+      {
+        "key": "鬼刀众生动态_再说一遍",
+        "val": "https://i0.hdslb.com/bfs/emote/6dabfcbd802b346d5a763ea1b951f307bedd21e1.gif"
+      },
+      {
+        "key": "鬼刀众生动态_精神状态",
+        "val": "https://i0.hdslb.com/bfs/emote/6ce45b03a3b54073cf2098549b2e92079a59a36e.gif"
+      },
+      {
+        "key": "鬼刀众生动态_加载中",
+        "val": "https://i0.hdslb.com/bfs/emote/c2a53008604d4b91026b9c4325d0bcec6e1a708e.gif"
+      },
+      {
+        "key": "鬼刀众生动态_新手上路",
+        "val": "https://i0.hdslb.com/bfs/emote/cb7fea2182c08c8212b527a06d21595ad0a92a3e.gif"
+      },
+      {
+        "key": "鬼刀众生动态_吃瓜群众",
+        "val": "https://i0.hdslb.com/bfs/emote/c2fa68f411da5a26bf77903879420814ead011d4.gif"
+      },
+      {
+        "key": "鬼刀众生动态_墨镜一戴",
+        "val": "https://i0.hdslb.com/bfs/emote/fe29c7f8535f7a382a33dd3fee93944d5349e9ba.gif"
+      },
+      {
+        "key": "鬼刀众生动态_突然出现",
+        "val": "https://i0.hdslb.com/bfs/emote/29aacddc64d36bfb7e6251d86f69b34ee63a9030.gif"
+      },
+      {
+        "key": "鬼刀众生动态_你嗦什么",
+        "val": "https://i0.hdslb.com/bfs/emote/30ee5015671d4c82a270e5311894fff59146f0a4.gif"
+      }
+    ]
+  }
+]

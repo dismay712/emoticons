@@ -1,0 +1,36 @@
+[
+  {
+    "name": "狂战士动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "狂战士动态表情包_登场",
+        "val": "https://i0.hdslb.com/bfs/emote/09e9e718cb261079dbdf94cbcfa2cf5cc2d80a20.gif"
+      },
+      {
+        "key": "狂战士动态表情包_嘲讽",
+        "val": "https://i0.hdslb.com/bfs/emote/bc50a97e81047d15c1e17f356a328f9df6be2b62.gif"
+      },
+      {
+        "key": "狂战士动态表情包_格挡",
+        "val": "https://i0.hdslb.com/bfs/emote/a50d4bae1535bc8cf5fdd3bf980b277f3dc3cbad.gif"
+      },
+      {
+        "key": "狂战士动态表情包_攻击动作",
+        "val": "https://i0.hdslb.com/bfs/emote/cf4b7f39e8b2490c2405190c2eccbf97ef797348.gif"
+      },
+      {
+        "key": "狂战士动态表情包_攻击特效",
+        "val": "https://i0.hdslb.com/bfs/emote/c27f6738add6e3a907adfbf6b8689b8ab783f226.gif"
+      },
+      {
+        "key": "狂战士动态表情包_跑步",
+        "val": "https://i0.hdslb.com/bfs/emote/9062c66974d36ccfd00c9114d65c3aae89a5fb87.gif"
+      },
+      {
+        "key": "狂战士动态表情包_闪避",
+        "val": "https://i0.hdslb.com/bfs/emote/817903ca6ca99cf7b845e2cb70cefbf24347da87.gif"
+      }
+    ]
+  }
+]

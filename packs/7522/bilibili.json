@@ -1,0 +1,48 @@
+[
+  {
+    "name": "猫耳娘22静态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "猫耳娘22_正面",
+        "val": "https://i0.hdslb.com/bfs/emote/22aff4f4541eb908828dff2fcd1ad2b8d5a31c5c.png"
+      },
+      {
+        "key": "猫耳娘22_好冷",
+        "val": "https://i0.hdslb.com/bfs/emote/0960d3e8b8ffec58c2f854c8704e0672f4013e21.png"
+      },
+      {
+        "key": "猫耳娘22_取暖",
+        "val": "https://i0.hdslb.com/bfs/emote/75d56d07cc6fd093338684cf1c3d325716d93c5b.png"
+      },
+      {
+        "key": "猫耳娘22_抱抱",
+        "val": "https://i0.hdslb.com/bfs/emote/635b99f40733a17974f5492106555722bfdb003d.png"
+      },
+      {
+        "key": "猫耳娘22_傻笑",
+        "val": "https://i0.hdslb.com/bfs/emote/5a8cea024cd6979b804d294cf0c0cf241e64552a.png"
+      },
+      {
+        "key": "猫耳娘22_宕机",
+        "val": "https://i0.hdslb.com/bfs/emote/9d4897a797226a4b05f1544654e078d1d93a3da5.png"
+      },
+      {
+        "key": "猫耳娘22_开心",
+        "val": "https://i0.hdslb.com/bfs/emote/dd00d2d69a854abc448a5d4066a2cfc6b3282c50.png"
+      },
+      {
+        "key": "猫耳娘22_哭泣",
+        "val": "https://i0.hdslb.com/bfs/emote/c5a918c7da451c6269a9e01a077e1422adeaa1ec.png"
+      },
+      {
+        "key": "猫耳娘22_福来了",
+        "val": "https://i0.hdslb.com/bfs/emote/78900c2e43b2da315b073ad3ae12ce450663db11.png"
+      },
+      {
+        "key": "猫耳娘22_放鞭炮",
+        "val": "https://i0.hdslb.com/bfs/emote/8be8e76a3a391039cbd570481e36e03793503c6b.png"
+      }
+    ]
+  }
+]

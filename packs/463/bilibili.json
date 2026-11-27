@@ -1,0 +1,68 @@
+[
+  {
+    "name": "BML2022装扮套装",
+    "type": "image",
+    "items": [
+      {
+        "key": "BML2022_oh",
+        "val": "https://i0.hdslb.com/bfs/emote/8a216fa389da202a190efb9f7793d3c70213041a.png"
+      },
+      {
+        "key": "BML2022_啊对对对",
+        "val": "https://i0.hdslb.com/bfs/emote/515821cf97eb25f13cb0978aa1bd9f9beba0c3db.png"
+      },
+      {
+        "key": "BML2022_爱了爱了",
+        "val": "https://i0.hdslb.com/bfs/emote/d60ca65e1aa3c251a31d367483700e7379cb7044.png"
+      },
+      {
+        "key": "BML2022_吃瓜",
+        "val": "https://i0.hdslb.com/bfs/emote/a7c733cea655c26c008fbfe0f598c4e64ea58a1e.png"
+      },
+      {
+        "key": "BML2022_充电",
+        "val": "https://i0.hdslb.com/bfs/emote/ea061e2adff2cc863a2cd918b24ca4d5092e9c4c.png"
+      },
+      {
+        "key": "BML2022_打call",
+        "val": "https://i0.hdslb.com/bfs/emote/dceca461347cd14f9dc838fa30f298d333b76b3e.png"
+      },
+      {
+        "key": "BML2022_点赞",
+        "val": "https://i0.hdslb.com/bfs/emote/0de16500d32e46d64c2d5a829ac9efcfe7dc93f7.png"
+      },
+      {
+        "key": "BML2022_干杯",
+        "val": "https://i0.hdslb.com/bfs/emote/4fc2ca8e8e5b36f0d2bc00ed8a6d2d60141272dd.png"
+      },
+      {
+        "key": "BML2022_好耶",
+        "val": "https://i0.hdslb.com/bfs/emote/892f22d499dc1dd8e5c5289f4967151d51a5e94a.png"
+      },
+      {
+        "key": "BML2022_活捉",
+        "val": "https://i0.hdslb.com/bfs/emote/43648c20920bf5a7243d03fa7bf55fd9ca0e6a95.png"
+      },
+      {
+        "key": "BML2022_麻了",
+        "val": "https://i0.hdslb.com/bfs/emote/3e478d2417371bb23544ac05eed513b491743dcc.png"
+      },
+      {
+        "key": "BML2022_燃起来了",
+        "val": "https://i0.hdslb.com/bfs/emote/ea441ea7d0d9443871d129d716516b8277840f5d.png"
+      },
+      {
+        "key": "BML2022_撒花",
+        "val": "https://i0.hdslb.com/bfs/emote/f2f2a594deffc491916963e8a3c28ffa210ecf53.png"
+      },
+      {
+        "key": "BML2022_双厨狂喜",
+        "val": "https://i0.hdslb.com/bfs/emote/8aea52ea2f93913385480503acc390e822daa43a.png"
+      },
+      {
+        "key": "BML2022_智慧的眼神",
+        "val": "https://i0.hdslb.com/bfs/emote/ed8c1d4cf62ee45b438817426bbe542d2b09f9b1.png"
+      }
+    ]
+  }
+]

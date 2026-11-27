@@ -1,0 +1,48 @@
+[
+  {
+    "name": "魔法学院",
+    "type": "image",
+    "items": [
+      {
+        "key": "魔法学院_bye",
+        "val": "https://i0.hdslb.com/bfs/emote/3334d431d61c0639d6469aa689f19d4496fb2d9a.png"
+      },
+      {
+        "key": "魔法学院_giegie",
+        "val": "https://i0.hdslb.com/bfs/emote/92ae02814999bd8c6ec0e54f04c4cc3a015497d8.png"
+      },
+      {
+        "key": "魔法学院_变猪",
+        "val": "https://i0.hdslb.com/bfs/emote/e6a25ace75324b25e33a124211a5bcce8d7ce434.png"
+      },
+      {
+        "key": "魔法学院_冲",
+        "val": "https://i0.hdslb.com/bfs/emote/3bce0c8cafd52aabf058f696e5bd6d9646b4bab2.png"
+      },
+      {
+        "key": "魔法学院_打咩",
+        "val": "https://i0.hdslb.com/bfs/emote/8ed6123a9ae7d1a81ca045250269aa0e886ce4e4.png"
+      },
+      {
+        "key": "魔法学院_干饭",
+        "val": "https://i0.hdslb.com/bfs/emote/920f30aaabccbfe93d55ef45c18b40d944eca49b.png"
+      },
+      {
+        "key": "魔法学院_好厉害",
+        "val": "https://i0.hdslb.com/bfs/emote/f3ee211eea2e6691c51a55e68dccc0884e6078ae.png"
+      },
+      {
+        "key": "魔法学院_好耶",
+        "val": "https://i0.hdslb.com/bfs/emote/d23c48ab6ab88f74f6c3246567109963883a41b6.png"
+      },
+      {
+        "key": "魔法学院_那我走",
+        "val": "https://i0.hdslb.com/bfs/emote/8bf5b9901d8f63e94ff8a318f2a7a29d5218aa98.png"
+      },
+      {
+        "key": "魔法学院_瘫",
+        "val": "https://i0.hdslb.com/bfs/emote/d5d5734ae657fc82a1ccbc578e36faaedb720466.png"
+      }
+    ]
+  }
+]

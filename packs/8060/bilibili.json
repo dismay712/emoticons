@@ -1,0 +1,88 @@
+[
+  {
+    "name": "魔法萤堡",
+    "type": "image",
+    "items": [
+      {
+        "key": "魔法萤堡_喂我",
+        "val": "https://i0.hdslb.com/bfs/garb/73bdfb2dad38d5ea941fab933f40bee7b49b5b0c.gif"
+      },
+      {
+        "key": "魔法萤堡_困了",
+        "val": "https://i0.hdslb.com/bfs/garb/0c1fa0d89b543d63e48aca9397684410408b617b.gif"
+      },
+      {
+        "key": "魔法萤堡_玩手机",
+        "val": "https://i0.hdslb.com/bfs/garb/9c0ab81c0f19791507d76c28bc60a078e4c122e1.gif"
+      },
+      {
+        "key": "魔法萤堡_吃瓜",
+        "val": "https://i0.hdslb.com/bfs/garb/f7265834422b7e54b9e1e1c63e01045cba1092d1.gif"
+      },
+      {
+        "key": "魔法萤堡_过来",
+        "val": "https://i0.hdslb.com/bfs/garb/80410f8dec2881fa40405cd5faae3ed12ed15f0f.gif"
+      },
+      {
+        "key": "魔法萤堡_无奈",
+        "val": "https://i0.hdslb.com/bfs/garb/9d97969115672a7a1ff85f27c2baa6164d006faa.gif"
+      },
+      {
+        "key": "魔法萤堡_嘘",
+        "val": "https://i0.hdslb.com/bfs/garb/d8cd209492f08cbe4a8a1e002d65acb7bfa7d827.gif"
+      },
+      {
+        "key": "魔法萤堡_对不起",
+        "val": "https://i0.hdslb.com/bfs/garb/b3d798eecc22608a9f1e78a1c8523c4a92fb4021.gif"
+      },
+      {
+        "key": "魔法萤堡_擦玻璃",
+        "val": "https://i0.hdslb.com/bfs/garb/e8e7317fe0529b8f624a53b769cd275dc5807792.gif"
+      },
+      {
+        "key": "魔法萤堡_爱吻",
+        "val": "https://i0.hdslb.com/bfs/garb/28e2ab7c42b4505e580e083b642f544cb1207fe6.gif"
+      },
+      {
+        "key": "魔法萤堡_邦邦两拳",
+        "val": "https://i0.hdslb.com/bfs/garb/32f3eeee2c6e3e2085dde2e4119670e071779238.gif"
+      },
+      {
+        "key": "魔法萤堡_心如止水",
+        "val": "https://i0.hdslb.com/bfs/garb/6c3b3f1bf445292be5e5e0ee3f852a7f9b0b9858.gif"
+      },
+      {
+        "key": "魔法萤堡_power",
+        "val": "https://i0.hdslb.com/bfs/garb/0ed11be1620c76b8f48a08ecab2d6ab7d6e23313.gif"
+      },
+      {
+        "key": "魔法萤堡_拜托拜托",
+        "val": "https://i0.hdslb.com/bfs/garb/cef623e64b94bf1e845a937f933c0c995aefb559.gif"
+      },
+      {
+        "key": "魔法萤堡_运动一下",
+        "val": "https://i0.hdslb.com/bfs/garb/ae4c0920d83b8e6b36cfafaecd351d60954ecf06.gif"
+      },
+      {
+        "key": "魔法萤堡_捏脸",
+        "val": "https://i0.hdslb.com/bfs/garb/75a01cc8dcf4398d51887b5edb9c14ba0188122c.gif"
+      },
+      {
+        "key": "魔法萤堡_respect",
+        "val": "https://i0.hdslb.com/bfs/garb/d15828a9de4f450a6b604362bc48fea9b869b6d7.gif"
+      },
+      {
+        "key": "魔法萤堡_开门",
+        "val": "https://i0.hdslb.com/bfs/garb/42ebec1133d26992188bc8a564c6de68f90fc84f.gif"
+      },
+      {
+        "key": "魔法萤堡_好热",
+        "val": "https://i0.hdslb.com/bfs/garb/6e2631079f06c628b2230a4b4b9ba7684d39c0dc.gif"
+      },
+      {
+        "key": "魔法萤堡_让我听听",
+        "val": "https://i0.hdslb.com/bfs/garb/d0a5a2acd79adf079602047d62a81b489967d5f6.gif"
+      }
+    ]
+  }
+]

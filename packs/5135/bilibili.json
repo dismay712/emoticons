@@ -1,0 +1,20 @@
+[
+  {
+    "name": "动态测试06",
+    "type": "image",
+    "items": [
+      {
+        "key": "123",
+        "val": "https://i0.hdslb.com/bfs/emote/71d7f42d763bc6de9cc026d926fbabfa469f32b0.png"
+      },
+      {
+        "key": "xcz",
+        "val": "https://i0.hdslb.com/bfs/emote/55222406a8e238dee071873eaf1bdd30eab98dfd.png"
+      },
+      {
+        "key": "xcb45",
+        "val": "https://i0.hdslb.com/bfs/emote/2c6c9f32ee8fb5fb2ea73c424e149d892a76f976.png"
+      }
+    ]
+  }
+]

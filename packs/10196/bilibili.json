@@ -1,0 +1,88 @@
+[
+  {
+    "name": "LEV",
+    "type": "image",
+    "items": [
+      {
+        "key": "LEV_LeviatanGO",
+        "val": "https://i0.hdslb.com/bfs/garb/fb4cbde172791a904366c6f0baf51dc5b4de2a80.png"
+      },
+      {
+        "key": "LEV_Lev加油",
+        "val": "https://i0.hdslb.com/bfs/garb/item/24dae6119a454b627c7627af2868dae07c805db4.png"
+      },
+      {
+        "key": "LEV_Strong",
+        "val": "https://i0.hdslb.com/bfs/garb/item/28792441046e803148e01c487370874e48cbd6b6.png"
+      },
+      {
+        "key": "LEV_啊_",
+        "val": "https://i0.hdslb.com/bfs/garb/item/e0a5e2a167322dcb484cd0a90fd9fd0364e5510b.png"
+      },
+      {
+        "key": "LEV_拜拜",
+        "val": "https://i0.hdslb.com/bfs/garb/item/b6eea120bc4d3ddef1f5ea64c8fb1b28c9a00b25.png"
+      },
+      {
+        "key": "LEV_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/item/7d8c7683959a84e0596413766dd0107fd9e03f2b.png"
+      },
+      {
+        "key": "LEV_不可以",
+        "val": "https://i0.hdslb.com/bfs/garb/item/58cfbf01c41eeb6944837a865db52c1848bf04dc.png"
+      },
+      {
+        "key": "LEV_插兜",
+        "val": "https://i0.hdslb.com/bfs/garb/item/668babc5cbb2b1eecf3b811604a1de1fd60b9749.png"
+      },
+      {
+        "key": "LEV_揣手",
+        "val": "https://i0.hdslb.com/bfs/garb/item/92f63cee3ceb4fccd0e1271b086c4385d2ed2f5e.png"
+      },
+      {
+        "key": "LEV_等着",
+        "val": "https://i0.hdslb.com/bfs/garb/item/49d9353f879b6f1d623dd6dcd5022d7e15d75dd1.png"
+      },
+      {
+        "key": "LEV_鼓掌",
+        "val": "https://i0.hdslb.com/bfs/garb/item/41aefdeaf34a7c7f0fd4ace81779ffac215a71bd.png"
+      },
+      {
+        "key": "LEV_好",
+        "val": "https://i0.hdslb.com/bfs/garb/item/29aa43a91095f9f39b98ba823c73ace1cb70cb24.png"
+      },
+      {
+        "key": "LEV_看我",
+        "val": "https://i0.hdslb.com/bfs/garb/item/deb66d97d080bde46c0d28b51dd9c993f107be20.png"
+      },
+      {
+        "key": "LEV_挠头",
+        "val": "https://i0.hdslb.com/bfs/garb/item/558b481820f4827bee3f3c6a19f1b7d10ba254a0.png"
+      },
+      {
+        "key": "LEV_哦不",
+        "val": "https://i0.hdslb.com/bfs/garb/item/6cfde360808a03311fb98f686343c7feb5aefa23.png"
+      },
+      {
+        "key": "LEV_思索",
+        "val": "https://i0.hdslb.com/bfs/garb/item/7cdf0e76f3b0d82fa68dc2993ff511b7eeb18106.png"
+      },
+      {
+        "key": "LEV_听不见",
+        "val": "https://i0.hdslb.com/bfs/garb/item/bfce6f7b9ffbd1b56b9c9946aacf664e24022e25.png"
+      },
+      {
+        "key": "LEV_斜眼看",
+        "val": "https://i0.hdslb.com/bfs/garb/item/c663383370d88e4ab6d9ee1e6638483977b59415.png"
+      },
+      {
+        "key": "LEV_指天",
+        "val": "https://i0.hdslb.com/bfs/garb/item/a5be1321694f6aec202dde3b8d5ca16c2a03b4c8.png"
+      },
+      {
+        "key": "LEV_指责",
+        "val": "https://i0.hdslb.com/bfs/garb/item/09554d3826181d5300935a9ea739cdcafb038a85.png"
+      }
+    ]
+  }
+]

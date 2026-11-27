@@ -1,0 +1,48 @@
+[
+  {
+    "name": "我开动物园那些年",
+    "type": "image",
+    "items": [
+      {
+        "key": "动物园_来了",
+        "val": "https://i0.hdslb.com/bfs/emote/e5152bcb08ca474359c49461501cd846600daee5.png"
+      },
+      {
+        "key": "动物园_傲娇",
+        "val": "https://i0.hdslb.com/bfs/emote/820db019cb4dc557131c3d7dc37f1beb9e0534b8.png"
+      },
+      {
+        "key": "动物园_暴躁",
+        "val": "https://i0.hdslb.com/bfs/emote/b3d31a9c6c2c158eb757387284ead130045009e0.png"
+      },
+      {
+        "key": "动物园_害怕",
+        "val": "https://i0.hdslb.com/bfs/emote/a0912bd9139764f194938fcafa410e078acec222.png"
+      },
+      {
+        "key": "动物园_嘲讽",
+        "val": "https://i0.hdslb.com/bfs/emote/2f31f0763716ac0a37931ac18d6056cd3ca2f31a.png"
+      },
+      {
+        "key": "动物园_哦哟_",
+        "val": "https://i0.hdslb.com/bfs/emote/edf659ad2a2e048c9cf0ff743214890c87ce9a27.png"
+      },
+      {
+        "key": "动物园_冷漠",
+        "val": "https://i0.hdslb.com/bfs/emote/c3d3373ea9b5b854f7fe626913a402728ced4cc3.png"
+      },
+      {
+        "key": "动物园_要饭",
+        "val": "https://i0.hdslb.com/bfs/emote/5668de01ef1094575f96b4e1d10eefcca2d42c69.png"
+      },
+      {
+        "key": "动物园_害羞",
+        "val": "https://i0.hdslb.com/bfs/emote/c8062380c3d066becf909eaf2a09640de8fdc6ae.png"
+      },
+      {
+        "key": "动物园_咦",
+        "val": "https://i0.hdslb.com/bfs/emote/9c70bdf3ecf0662ff7944a3a5df6d0cc0b1b2cb6.png"
+      }
+    ]
+  }
+]

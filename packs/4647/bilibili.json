@@ -1,0 +1,44 @@
+[
+  {
+    "name": "肥衬衫（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_18394790_嗨",
+        "val": "https://i0.hdslb.com/bfs/garb/a47352c6d84773f19b860c053baeffc72a37c7e1.png"
+      },
+      {
+        "key": "UPOWER_18394790_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/b9f63c53c59a9e5a65f3a156130743f77bb1861e.png"
+      },
+      {
+        "key": "UPOWER_18394790_OK",
+        "val": "https://i0.hdslb.com/bfs/garb/e160f89f4f50e3b07956ccaea6ac74398b9f6325.png"
+      },
+      {
+        "key": "UPOWER_18394790_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/2303b0da82b1668126abd683381268a8eed70208.png"
+      },
+      {
+        "key": "UPOWER_18394790_哭泣",
+        "val": "https://i0.hdslb.com/bfs/garb/f5c38791bd06b9fcac46f0921d1dbbab144a7237.png"
+      },
+      {
+        "key": "UPOWER_18394790_啊吧",
+        "val": "https://i0.hdslb.com/bfs/garb/68a83a7f5112c59821102ae101a6ceb8b422c048.png"
+      },
+      {
+        "key": "UPOWER_18394790_无语",
+        "val": "https://i0.hdslb.com/bfs/garb/003479811d582fe7b31c7176424e8afeda46d049.png"
+      },
+      {
+        "key": "UPOWER_18394790_晚安",
+        "val": "https://i0.hdslb.com/bfs/garb/da976f63bb3646ca9ae790f332722e778b1ab942.png"
+      },
+      {
+        "key": "UPOWER_18394790_过来",
+        "val": "https://i0.hdslb.com/bfs/garb/007ca2ef55b78fc89b677b5589bc35ec118d54a0.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "name": "无限实验室表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "无限实验室_ok",
+        "val": "https://i0.hdslb.com/bfs/emote/a2ae6c6bde93cc4e8662245a09fce472a9c07b7f.png"
+      },
+      {
+        "key": "无限实验室_打call",
+        "val": "https://i0.hdslb.com/bfs/emote/547004683ece0feb9f00df345725f966793dc704.png"
+      },
+      {
+        "key": "无限实验室_盯",
+        "val": "https://i0.hdslb.com/bfs/emote/816c8d0bd3aa70692dd025269929547182350407.png"
+      },
+      {
+        "key": "无限实验室_哼",
+        "val": "https://i0.hdslb.com/bfs/emote/ca135110adc69bfaba0ef7e5979c90dc2fe01db1.png"
+      },
+      {
+        "key": "无限实验室_慌乱",
+        "val": "https://i0.hdslb.com/bfs/emote/a3acba6ffc473ffbcac8a89133688f98e948d819.png"
+      },
+      {
+        "key": "无限实验室_开心",
+        "val": "https://i0.hdslb.com/bfs/emote/9a1afac22fafaee4f6fb098444a05687da7c0bde.png"
+      },
+      {
+        "key": "无限实验室_哭哭",
+        "val": "https://i0.hdslb.com/bfs/emote/b3c892eb070111e3850263efcc935c1f32660baa.png"
+      },
+      {
+        "key": "无限实验室_灵魂出窍",
+        "val": "https://i0.hdslb.com/bfs/emote/c590ba3fefd083789938d51823047c0320bf4e43.png"
+      },
+      {
+        "key": "无限实验室_瞄准",
+        "val": "https://i0.hdslb.com/bfs/emote/689eae155887ba3b81eb336a132bc2bac5d67366.png"
+      },
+      {
+        "key": "无限实验室_受打击",
+        "val": "https://i0.hdslb.com/bfs/emote/f1753f376554d599e7915049c1bdfcb3647e4b7a.png"
+      },
+      {
+        "key": "无限实验室_叹气",
+        "val": "https://i0.hdslb.com/bfs/emote/1a86a4fbf7a31ef37fe9cc9e6d8c6335a5df1003.png"
+      },
+      {
+        "key": "无限实验室_我枯了",
+        "val": "https://i0.hdslb.com/bfs/emote/66652fa2a2aeb16c0bdbe03f9937053c7c3ecf34.png"
+      },
+      {
+        "key": "无限实验室_无语",
+        "val": "https://i0.hdslb.com/bfs/emote/8237c18f5a76e717e227b8d16536f77c8ef5e76b.png"
+      },
+      {
+        "key": "无限实验室_许愿",
+        "val": "https://i0.hdslb.com/bfs/emote/ae8011fb7467575cc2d07769fb1e2bf29a521695.png"
+      },
+      {
+        "key": "无限实验室_疑惑",
+        "val": "https://i0.hdslb.com/bfs/emote/1f1315b4a7fee421a3505f1c58655663d755bb1c.png"
+      },
+      {
+        "key": "无限实验室_自闭",
+        "val": "https://i0.hdslb.com/bfs/emote/f074ce2c636ab2f93576aa2fc585af4f768a1078.png"
+      }
+    ]
+  }
+]

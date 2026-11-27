@@ -1,0 +1,32 @@
+[
+  {
+    "name": "马耳小姐姐动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "马耳小姐姐动态表情包_点赞",
+        "val": "https://i0.hdslb.com/bfs/emote/44123958a5149d4ee47852d6faacb6f060d6edbc.gif"
+      },
+      {
+        "key": "马耳小姐姐动态表情包_晚安",
+        "val": "https://i0.hdslb.com/bfs/emote/218b172454c0c6e7594d072fa63dd2a535f9e655.gif"
+      },
+      {
+        "key": "马耳小姐姐动态表情包_雀跃",
+        "val": "https://i0.hdslb.com/bfs/emote/2b4ba57ffde2b2890baa26419b8ef5e95deb13df.gif"
+      },
+      {
+        "key": "马耳小姐姐动态表情包_盯",
+        "val": "https://i0.hdslb.com/bfs/emote/670541b4faf35ad14e87d9e3224da33e00abb215.gif"
+      },
+      {
+        "key": "马耳小姐姐动态表情包_喜欢",
+        "val": "https://i0.hdslb.com/bfs/emote/d94f35539055f8025149772ebddd1c26f4fb5aaf.gif"
+      },
+      {
+        "key": "马耳小姐姐动态表情包_庆祝",
+        "val": "https://i0.hdslb.com/bfs/emote/0212c6812a144c90ad159aaa191c3fe9c27706ec.gif"
+      }
+    ]
+  }
+]

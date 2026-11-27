@@ -1,0 +1,48 @@
+[
+  {
+    "name": "侏罗纪公园",
+    "type": "image",
+    "items": [
+      {
+        "key": "侏罗纪公园_BLUE",
+        "val": "https://i0.hdslb.com/bfs/emote/36e69403a308e45198eb2785f5902ffbb655be44.png"
+      },
+      {
+        "key": "侏罗纪公园_BABY_BLUE",
+        "val": "https://i0.hdslb.com/bfs/emote/ab2e45cb991f4341d32b078f566383076c5548ae.png"
+      },
+      {
+        "key": "侏罗纪公园_MOSASAURUS",
+        "val": "https://i0.hdslb.com/bfs/emote/66a00506916b452f7d24532f56085bd3cba67ac7.png"
+      },
+      {
+        "key": "侏罗纪公园_INDORAPTOR",
+        "val": "https://i0.hdslb.com/bfs/emote/a8bafbae6915d1061eb4cd1b83bd15d9f0489875.png"
+      },
+      {
+        "key": "侏罗纪公园_CARNOTAURUS",
+        "val": "https://i0.hdslb.com/bfs/emote/0a0b4d1f9513d9c25b7db709d0223bde5f206b89.png"
+      },
+      {
+        "key": "侏罗纪公园_STYGIMOLOCH",
+        "val": "https://i0.hdslb.com/bfs/emote/5dff350ad709e82fc87a8090191000f54b2501c9.png"
+      },
+      {
+        "key": "侏罗纪公园_STEGOSAURUS",
+        "val": "https://i0.hdslb.com/bfs/emote/37b2380e8b85895da4d0f13a9e2e9f207eec203f.png"
+      },
+      {
+        "key": "侏罗纪公园_T_REX",
+        "val": "https://i0.hdslb.com/bfs/emote/e41e47d74709254b0b7f41c1c043fca294ae304d.png"
+      },
+      {
+        "key": "侏罗纪公园_PTERANODON",
+        "val": "https://i0.hdslb.com/bfs/emote/0e080acd83434bfdc703fd3ac152ff8c45139560.png"
+      },
+      {
+        "key": "侏罗纪公园_BARYONYX",
+        "val": "https://i0.hdslb.com/bfs/emote/2a5bdfbb71424289549e3861e1450688b8e61548.png"
+      }
+    ]
+  }
+]

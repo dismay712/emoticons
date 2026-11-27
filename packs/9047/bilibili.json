@@ -1,0 +1,32 @@
+[
+  {
+    "name": "滑雪小姐姐动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "滑雪小姐姐动态表情包_出发",
+        "val": "https://i0.hdslb.com/bfs/emote/79f2f2289e4afa4940d8c39ff509dd7f60e5b9a8.gif"
+      },
+      {
+        "key": "滑雪小姐姐动态表情包_摔了",
+        "val": "https://i0.hdslb.com/bfs/emote/92308ed7c8179c14b173b238936b8c95eb59e5a7.gif"
+      },
+      {
+        "key": "滑雪小姐姐动态表情包_冷啊",
+        "val": "https://i0.hdslb.com/bfs/emote/43a8a108df21fd1d317f8f19cba731181f1ef665.gif"
+      },
+      {
+        "key": "滑雪小姐姐动态表情包_得意",
+        "val": "https://i0.hdslb.com/bfs/emote/98308cfea721ebe242689cc0a0bb848fb723c5a6.gif"
+      },
+      {
+        "key": "滑雪小姐姐动态表情包_盯_",
+        "val": "https://i0.hdslb.com/bfs/emote/a0cebbd1d5da3a640df89bbf65c7541325a626cc.gif"
+      },
+      {
+        "key": "滑雪小姐姐动态表情包_收工",
+        "val": "https://i0.hdslb.com/bfs/emote/0576942e9198566870b39e2ee9f8d90b068dafdb.gif"
+      }
+    ]
+  }
+]

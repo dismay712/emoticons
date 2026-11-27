@@ -1,0 +1,68 @@
+[
+  {
+    "name": "萌猫捏捏乐",
+    "type": "image",
+    "items": [
+      {
+        "key": "萌猫捏捏乐_真棒",
+        "val": "https://i0.hdslb.com/bfs/garb/155ea3bc2e41eb61759c4196a86f238337e2ba70.png"
+      },
+      {
+        "key": "萌猫捏捏乐_亲亲",
+        "val": "https://i0.hdslb.com/bfs/garb/316c8895ce06ba5e7d636492be9845992c07c066.png"
+      },
+      {
+        "key": "萌猫捏捏乐_爱你",
+        "val": "https://i0.hdslb.com/bfs/garb/98c5e7ab0c3c6ee7dbc9aae1c402cb98ffc13c22.png"
+      },
+      {
+        "key": "萌猫捏捏乐_舔一舔",
+        "val": "https://i0.hdslb.com/bfs/garb/b88cd0cf72f923aa4d297e6e74798f9284326eb6.png"
+      },
+      {
+        "key": "萌猫捏捏乐_懵了",
+        "val": "https://i0.hdslb.com/bfs/garb/caf704691685cdd87b57d8f6e0a93a71ba031456.png"
+      },
+      {
+        "key": "萌猫捏捏乐_盯一一",
+        "val": "https://i0.hdslb.com/bfs/garb/e58c10c0ec32fa76f4568fb584c09f552b3efcaa.png"
+      },
+      {
+        "key": "萌猫捏捏乐_微笑",
+        "val": "https://i0.hdslb.com/bfs/garb/65ba95644faaa0b5482c8cdcc8ff6d48bd659608.png"
+      },
+      {
+        "key": "萌猫捏捏乐_摸摸",
+        "val": "https://i0.hdslb.com/bfs/garb/17eeb376b4b6e27c420d950ca1215a70364e699e.png"
+      },
+      {
+        "key": "萌猫捏捏乐_灵光炸线",
+        "val": "https://i0.hdslb.com/bfs/garb/cecbdeb412cd7ee09cd519d26154fc2b2f668d70.png"
+      },
+      {
+        "key": "萌猫捏捏乐_哭哭",
+        "val": "https://i0.hdslb.com/bfs/garb/c44502899f71c1aa9dd95ab309cf5d7c49942387.png"
+      },
+      {
+        "key": "萌猫捏捏乐_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/f1a2f898002e164f3733fcacd810cb6ceb3285ef.png"
+      },
+      {
+        "key": "萌猫捏捏乐_不理你了",
+        "val": "https://i0.hdslb.com/bfs/garb/d6764f218ec92eb3fe9ce6164c6c0884350664f8.png"
+      },
+      {
+        "key": "萌猫捏捏乐_全错",
+        "val": "https://i0.hdslb.com/bfs/garb/6331843ab137018a97df4096adf3328e7809ba56.png"
+      },
+      {
+        "key": "萌猫捏捏乐_全对",
+        "val": "https://i0.hdslb.com/bfs/garb/f49599094f651fd7493d4133fce1e27489e88e66.png"
+      },
+      {
+        "key": "萌猫捏捏乐_坏笑",
+        "val": "https://i0.hdslb.com/bfs/garb/e1fdd4d170367420eead5d5b868461d560f8c6e0.png"
+      }
+    ]
+  }
+]

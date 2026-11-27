@@ -1,0 +1,48 @@
+[
+  {
+    "name": "森林精灵表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "森林精灵表情包_正面",
+        "val": "https://i0.hdslb.com/bfs/emote/dbd4b4d8d5db4f3520c69973ec0059278b380796.png"
+      },
+      {
+        "key": "森林精灵表情包_飞翔",
+        "val": "https://i0.hdslb.com/bfs/emote/751e2801c876102745adc9be30de23340bcbf0af.png"
+      },
+      {
+        "key": "森林精灵表情包_嘻嘻",
+        "val": "https://i0.hdslb.com/bfs/emote/d702e813c7510b8a057cd9733eeb2bd6be8555bf.png"
+      },
+      {
+        "key": "森林精灵表情包_难过",
+        "val": "https://i0.hdslb.com/bfs/emote/d45d7a1473692628a54e5b8b7f7d319514609ad9.png"
+      },
+      {
+        "key": "森林精灵表情包_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/a9d70ea1a76e4fafb2cb267f3e4a947c8f7b1b33.png"
+      },
+      {
+        "key": "森林精灵表情包_变魔法",
+        "val": "https://i0.hdslb.com/bfs/emote/0d40771bec44f89f7af5aa1a1659928cb28996e0.png"
+      },
+      {
+        "key": "森林精灵表情包_跳舞",
+        "val": "https://i0.hdslb.com/bfs/emote/cd0730c15d28bb8cbaab776a913635188fbf39b5.png"
+      },
+      {
+        "key": "森林精灵表情包_开花",
+        "val": "https://i0.hdslb.com/bfs/emote/b37e1068058dbc79d5d99fce41356fcf638ff78f.png"
+      },
+      {
+        "key": "森林精灵表情包_好运up",
+        "val": "https://i0.hdslb.com/bfs/emote/86959a1a92b44018acc430bba77258a1b820ef9e.png"
+      },
+      {
+        "key": "森林精灵表情包_庆祝",
+        "val": "https://i0.hdslb.com/bfs/emote/ee3c7bbd2433899645d5064786e1a46bfd98f6b4.png"
+      }
+    ]
+  }
+]

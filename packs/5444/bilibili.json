@@ -1,0 +1,44 @@
+[
+  {
+    "name": "建筑动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "建筑动态表情包_白城堡",
+        "val": "https://i0.hdslb.com/bfs/emote/83e0d48242059572c6de76d873a3bb51f1357075.gif"
+      },
+      {
+        "key": "建筑动态表情包_黄城堡",
+        "val": "https://i0.hdslb.com/bfs/emote/e8e5ecc7c986229ff90cb831891ad8df7ffb6461.gif"
+      },
+      {
+        "key": "建筑动态表情包_紫城堡",
+        "val": "https://i0.hdslb.com/bfs/emote/d389a93091bfb0f2488b2111d3fca8b2ef687855.gif"
+      },
+      {
+        "key": "建筑动态表情包_暗教堂",
+        "val": "https://i0.hdslb.com/bfs/emote/0cbe4299c862e57f0da4dbe253be6a5c03b64a2e.gif"
+      },
+      {
+        "key": "建筑动态表情包_白教堂",
+        "val": "https://i0.hdslb.com/bfs/emote/751f0eb85de90d31a54c78bf46b37317de86270e.gif"
+      },
+      {
+        "key": "建筑动态表情包_光教堂",
+        "val": "https://i0.hdslb.com/bfs/emote/2f44c47a20cb54f2ac8f8c75f7c5443073774421.gif"
+      },
+      {
+        "key": "建筑动态表情包_粉民宅",
+        "val": "https://i0.hdslb.com/bfs/emote/b48bd0648662c3b9989bd3e7e640b01ed69136dc.gif"
+      },
+      {
+        "key": "建筑动态表情包_黄民宅",
+        "val": "https://i0.hdslb.com/bfs/emote/a56dd642caf5829fc074f1a6c52474ead414c973.gif"
+      },
+      {
+        "key": "建筑动态表情包_蓝民宅",
+        "val": "https://i0.hdslb.com/bfs/emote/f0538c8e39c0ab6701a12059e1444babfa21a743.gif"
+      }
+    ]
+  }
+]

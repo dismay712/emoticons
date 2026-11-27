@@ -1,0 +1,32 @@
+[
+  {
+    "name": "海边小姐姐动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "海边小姐姐动态表情包_就是你",
+        "val": "https://i0.hdslb.com/bfs/emote/bed37419ea2e0b16e8f5f81ef163107f0ad9cb01.gif"
+      },
+      {
+        "key": "海边小姐姐动态表情包_日光浴",
+        "val": "https://i0.hdslb.com/bfs/emote/cfc1a6050e6980b6bc084035d9df3825eb23dae1.gif"
+      },
+      {
+        "key": "海边小姐姐动态表情包_打排球",
+        "val": "https://i0.hdslb.com/bfs/emote/d6acca36ddf8e082266e4e6d1deefc5e72d7fe14.gif"
+      },
+      {
+        "key": "海边小姐姐动态表情包_滋你",
+        "val": "https://i0.hdslb.com/bfs/emote/f2714602dc780338c1f8a8f5f0bb4c89717374d5.gif"
+      },
+      {
+        "key": "海边小姐姐动态表情包_热化了",
+        "val": "https://i0.hdslb.com/bfs/emote/57528d3bea76ab8e1cea0860cda297331708f167.gif"
+      },
+      {
+        "key": "海边小姐姐动态表情包_吃雪糕",
+        "val": "https://i0.hdslb.com/bfs/emote/06ac9b7c80f9f893c77eb1bdff50b49e3276da5f.gif"
+      }
+    ]
+  }
+]

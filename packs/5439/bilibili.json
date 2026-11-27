@@ -1,0 +1,36 @@
+[
+  {
+    "name": "女法师动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "女法师动态表情包_输出",
+        "val": "https://i0.hdslb.com/bfs/emote/7ec82f8b4fbe0d4fd683412d066f79f941f821a8.gif"
+      },
+      {
+        "key": "女法师动态表情包_嘲讽",
+        "val": "https://i0.hdslb.com/bfs/emote/df0c033b38779fc2e408521036075c7bda84d809.gif"
+      },
+      {
+        "key": "女法师动态表情包_攻击动作",
+        "val": "https://i0.hdslb.com/bfs/emote/411f525e6ee0953dec95424a2aed86c46f2013e7.gif"
+      },
+      {
+        "key": "女法师动态表情包_攻击特效",
+        "val": "https://i0.hdslb.com/bfs/emote/2a8fb82b629a99224f60f0a72004d04a979e6c5f.gif"
+      },
+      {
+        "key": "女法师动态表情包_护盾",
+        "val": "https://i0.hdslb.com/bfs/emote/e70f7dba7aa51f88011f610525c1ce19a2b1a3bd.gif"
+      },
+      {
+        "key": "女法师动态表情包_跑步",
+        "val": "https://i0.hdslb.com/bfs/emote/93ab84b759284f5a85d2ebc219aa955e8e92be61.gif"
+      },
+      {
+        "key": "女法师动态表情包_闪烁",
+        "val": "https://i0.hdslb.com/bfs/emote/a76dcd43fe76ff406dd175d34f2867378cd24390.gif"
+      }
+    ]
+  }
+]

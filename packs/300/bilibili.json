@@ -1,0 +1,68 @@
+[
+  {
+    "name": "坎公骑冠剑",
+    "type": "image",
+    "items": [
+      {
+        "key": "坎公骑冠剑_YYDS",
+        "val": "https://i0.hdslb.com/bfs/emote/207ad2f10f32e138c29761fd3526877e2210c2e2.png"
+      },
+      {
+        "key": "坎公骑冠剑_唱歌",
+        "val": "https://i0.hdslb.com/bfs/emote/46dbf43a57841ae840e21e8678b7daa58935a26e.png"
+      },
+      {
+        "key": "坎公骑冠剑_吃鸡腿",
+        "val": "https://i0.hdslb.com/bfs/emote/db344ad0fd23621beecb7db3abb7567156bfb8f4.png"
+      },
+      {
+        "key": "坎公骑冠剑_出来玩",
+        "val": "https://i0.hdslb.com/bfs/emote/485be2a946e954ba886b50b8ba1033accb056071.png"
+      },
+      {
+        "key": "坎公骑冠剑_干杯",
+        "val": "https://i0.hdslb.com/bfs/emote/25cab88e656ea009152ad6364df1b42065d1ffda.png"
+      },
+      {
+        "key": "坎公骑冠剑_乖巧",
+        "val": "https://i0.hdslb.com/bfs/emote/c9468c3a6dd02389b2e1364fba39f51efea9f247.png"
+      },
+      {
+        "key": "坎公骑冠剑_惊叹",
+        "val": "https://i0.hdslb.com/bfs/emote/30ed9cd688e17cc6c54f7b969b6e89b74580a5db.png"
+      },
+      {
+        "key": "坎公骑冠剑_嗯_",
+        "val": "https://i0.hdslb.com/bfs/emote/9d7f7dff618d4fbcb99cfef30141e37105179044.png"
+      },
+      {
+        "key": "坎公骑冠剑_你还好吗",
+        "val": "https://i0.hdslb.com/bfs/emote/d48c0e8ef71bc2af28d25ac390c67a9f08533517.png"
+      },
+      {
+        "key": "坎公骑冠剑_你在干嘛",
+        "val": "https://i0.hdslb.com/bfs/emote/4521901b073665c42f76a50b07acb19a2d3459bf.png"
+      },
+      {
+        "key": "坎公骑冠剑_欧气传输",
+        "val": "https://i0.hdslb.com/bfs/emote/e8f1308e982c818a6d7a6b4ff3ef5d92c24f4fe0.png"
+      },
+      {
+        "key": "坎公骑冠剑_送花",
+        "val": "https://i0.hdslb.com/bfs/emote/9fb76616e1cdf524bc254f2b8873b83d43e03b87.png"
+      },
+      {
+        "key": "坎公骑冠剑_哇",
+        "val": "https://i0.hdslb.com/bfs/emote/a737de02e1952f2841916cff82e73009f9946dec.png"
+      },
+      {
+        "key": "坎公骑冠剑_晚安",
+        "val": "https://i0.hdslb.com/bfs/emote/c223ba1967dd328307f74e2b58f815acb3232cf9.png"
+      },
+      {
+        "key": "坎公骑冠剑_妖妖灵",
+        "val": "https://i0.hdslb.com/bfs/emote/2c8eee463117bec38f38d6cf6873d333aa9660a5.png"
+      }
+    ]
+  }
+]

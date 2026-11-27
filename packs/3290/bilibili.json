@@ -1,0 +1,80 @@
+[
+  {
+    "name": "装扮小姐姐专属",
+    "type": "image",
+    "items": [
+      {
+        "key": "装扮小姐姐专属_传送门",
+        "val": "https://i0.hdslb.com/bfs/garb/item/44c4d328821beab91471be1c595c75fdcc794bbb.png"
+      },
+      {
+        "key": "装扮小姐姐专属_欧",
+        "val": "https://i0.hdslb.com/bfs/garb/item/e3944f3f1a8f51eca3cdbb6b323669b4a39bf947.png"
+      },
+      {
+        "key": "装扮小姐姐专属_上线",
+        "val": "https://i0.hdslb.com/bfs/garb/item/7271d69d70f902c8267ea4e76f4e7cd1f0381a25.png"
+      },
+      {
+        "key": "装扮小姐姐专属_抽奖名单",
+        "val": "https://i0.hdslb.com/bfs/garb/item/73f24c0fb713c473374109ee6ae6fb6553d1c8a5.png"
+      },
+      {
+        "key": "装扮小姐姐专属__发射爱心",
+        "val": "https://i0.hdslb.com/bfs/garb/item/9240375cfb30e022dfe5ebed831a36bbfcbfa666.png"
+      },
+      {
+        "key": "装扮小姐姐专属_小聪明蛋",
+        "val": "https://i0.hdslb.com/bfs/garb/item/7b6d26d0510fdc48c23db1469e7762d33c989094.png"
+      },
+      {
+        "key": "装扮小姐姐专属_爱心",
+        "val": "https://i0.hdslb.com/bfs/garb/item/66f8e0615112f26e66ee1a830ec94704abf54117.png"
+      },
+      {
+        "key": "装扮小姐姐专属_开售",
+        "val": "https://i0.hdslb.com/bfs/garb/item/3b9b18c3e8517ddf11162066a635a3258309e045.png"
+      },
+      {
+        "key": "装扮小姐姐专属__尊嘟假嘟",
+        "val": "https://i0.hdslb.com/bfs/garb/item/917b8700cfa3b6fb0c33545bfcee6b939ef6cd0f.png"
+      },
+      {
+        "key": "装扮小姐姐专属__小剧场",
+        "val": "https://i0.hdslb.com/bfs/garb/item/f88d2322980c0be347cb1861ec3e1f1a918143ec.png"
+      },
+      {
+        "key": "装扮小姐姐专属__评论",
+        "val": "https://i0.hdslb.com/bfs/garb/item/0e720ba4d7a73d5ba9bfb2888406c7274c0dd066.png"
+      },
+      {
+        "key": "装扮小姐姐专属__打call",
+        "val": "https://i0.hdslb.com/bfs/garb/item/76ff116d01cdc6405c629884b9c35c6b2898add7.png"
+      },
+      {
+        "key": "装扮小姐姐专属__抽奖",
+        "val": "https://i0.hdslb.com/bfs/garb/item/b15c583c7a878065932187b93f0cab78a1c687fb.png"
+      },
+      {
+        "key": "装扮小姐姐专属__关注",
+        "val": "https://i0.hdslb.com/bfs/garb/item/2be10b339da734d9a032dfa1e65d16c86a882d46.png"
+      },
+      {
+        "key": "装扮小姐姐专属_转发",
+        "val": "https://i0.hdslb.com/bfs/garb/item/9070d182448315f5b25140f274363659ed28b463.png"
+      },
+      {
+        "key": "装扮小姐姐专属__星星眼",
+        "val": "https://i0.hdslb.com/bfs/garb/item/93e7102876b43640c468805fd19d112d7c545a80.png"
+      },
+      {
+        "key": "装扮小姐姐专属__福利",
+        "val": "https://i0.hdslb.com/bfs/garb/item/7482bcee0060b3ea0d1d99b82703c91d429af051.png"
+      },
+      {
+        "key": "装扮小姐姐专属_新年快乐",
+        "val": "https://i0.hdslb.com/bfs/emote/d4d500bc4b1ee93caa5a5fd0fd19731229c55845.png"
+      }
+    ]
+  }
+]

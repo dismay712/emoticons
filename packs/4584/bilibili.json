@@ -1,0 +1,68 @@
+[
+  {
+    "name": "粉粉",
+    "type": "image",
+    "items": [
+      {
+        "key": "粉粉_爱你",
+        "val": "https://i0.hdslb.com/bfs/garb/a1e7065964b8b339eb59937972a2b24b16227935.png"
+      },
+      {
+        "key": "粉粉_三连",
+        "val": "https://i0.hdslb.com/bfs/garb/d58f19e838bccb4776147ed1e9195c2951c611f0.png"
+      },
+      {
+        "key": "粉粉_愤怒",
+        "val": "https://i0.hdslb.com/bfs/garb/73a89c79a3fb8e8b944628d72ba2334045376f2d.png"
+      },
+      {
+        "key": "粉粉_哭",
+        "val": "https://i0.hdslb.com/bfs/garb/e3a13d250ccd34a9cbc3b3f38f872b4b4e8a4f8a.png"
+      },
+      {
+        "key": "粉粉_悠闲",
+        "val": "https://i0.hdslb.com/bfs/garb/aedf6f4455b64748ebcf6d839821b7ca908728af.png"
+      },
+      {
+        "key": "粉粉_溜了",
+        "val": "https://i0.hdslb.com/bfs/garb/dc6c87189adf9170f5d6fcea30cda154cd1977e3.png"
+      },
+      {
+        "key": "粉粉_盯",
+        "val": "https://i0.hdslb.com/bfs/garb/195e77ada378841d99e446b91c034e3f60d1c41f.png"
+      },
+      {
+        "key": "粉粉_揉脸",
+        "val": "https://i0.hdslb.com/bfs/garb/2289d63e3d04e85278a03f3887629ab4ef2a5a02.png"
+      },
+      {
+        "key": "粉粉_EMO",
+        "val": "https://i0.hdslb.com/bfs/garb/276e0cd8cb03902438ae578651f70cc37558a31d.png"
+      },
+      {
+        "key": "粉粉_开心",
+        "val": "https://i0.hdslb.com/bfs/garb/dc33a9afa79b76b4ca62dda0bb326c14ea61feba.png"
+      },
+      {
+        "key": "粉粉_震惊",
+        "val": "https://i0.hdslb.com/bfs/garb/73afd66a7bcbe7e27424ffc3dfa2b27a3a73dd14.png"
+      },
+      {
+        "key": "粉粉_OK",
+        "val": "https://i0.hdslb.com/bfs/garb/528a6592330519bb5790a1cb4a5ba28a7730b63d.png"
+      },
+      {
+        "key": "粉粉_收到",
+        "val": "https://i0.hdslb.com/bfs/garb/d684fc4b3fd34a380a1aebb9495c533210c2b57f.png"
+      },
+      {
+        "key": "粉粉_酸了",
+        "val": "https://i0.hdslb.com/bfs/garb/e44e1f67dd9651195746a9a19eae1146c8f79d1c.png"
+      },
+      {
+        "key": "粉粉_吃瓜",
+        "val": "https://i0.hdslb.com/bfs/garb/f28d7e8d900bf54e87ef305cee1267cc780a4cb1.png"
+      }
+    ]
+  }
+]

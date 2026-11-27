@@ -1,0 +1,48 @@
+[
+  {
+    "name": "装扮小姐姐·偶像舞台",
+    "type": "image",
+    "items": [
+      {
+        "key": "装扮小姐姐_偶像舞台_wink",
+        "val": "https://i0.hdslb.com/bfs/emote/e3d8bcc9686a3e3ddb29340ca49b9e4cb9a01eee.png"
+      },
+      {
+        "key": "装扮小姐姐_偶像舞台_努力营业",
+        "val": "https://i0.hdslb.com/bfs/emote/ef554052731275467281659e1bb1405cc14052e8.png"
+      },
+      {
+        "key": "装扮小姐姐_偶像舞台_单推",
+        "val": "https://i0.hdslb.com/bfs/emote/116f453debced2928ad99495f01af4ae68209684.png"
+      },
+      {
+        "key": "装扮小姐姐_偶像舞台_唯一的姐",
+        "val": "https://i0.hdslb.com/bfs/emote/14eabe477aa7ee886b5a57a6e4e61a1b2c7a401b.png"
+      },
+      {
+        "key": "装扮小姐姐_偶像舞台_大声唱",
+        "val": "https://i0.hdslb.com/bfs/emote/47802bfd6cd990b6b9b4431b4e3212980dd85a95.png"
+      },
+      {
+        "key": "装扮小姐姐_偶像舞台_pose",
+        "val": "https://i0.hdslb.com/bfs/emote/94f8281d5d6eeb53deba94a836b37c62850ad452.png"
+      },
+      {
+        "key": "装扮小姐姐_偶像舞台_showtime",
+        "val": "https://i0.hdslb.com/bfs/emote/642a93e9537cf7f7c590b622260713378c5f44ac.png"
+      },
+      {
+        "key": "装扮小姐姐_偶像舞台_打call",
+        "val": "https://i0.hdslb.com/bfs/emote/6a89f526f8636b8581d224c5226fc479d73cac63.png"
+      },
+      {
+        "key": "装扮小姐姐_偶像舞台_美女登场",
+        "val": "https://i0.hdslb.com/bfs/emote/2a12fbc52f46887d717f8923e60b3643b0181adb.png"
+      },
+      {
+        "key": "装扮小姐姐_偶像舞台_难忘今宵",
+        "val": "https://i0.hdslb.com/bfs/emote/2e484d600a4038a5142d29629dc76e82642bc004.png"
+      }
+    ]
+  }
+]

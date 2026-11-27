@@ -1,0 +1,48 @@
+[
+  {
+    "name": "喜迎2023",
+    "type": "image",
+    "items": [
+      {
+        "key": "喜迎2023_power",
+        "val": "https://i0.hdslb.com/bfs/emote/71c91f8a4ae11326a5cb5763e14d5a68a7257728.png"
+      },
+      {
+        "key": "喜迎2023_大桔大利",
+        "val": "https://i0.hdslb.com/bfs/emote/3665e54e33cf74a2131c8c6bb6288186cb8db10d.png"
+      },
+      {
+        "key": "喜迎2023_倒计时",
+        "val": "https://i0.hdslb.com/bfs/emote/08fc79e6f9452a68ae69c3fc8c7c4e1a2ac0d97c.png"
+      },
+      {
+        "key": "喜迎2023_好运来",
+        "val": "https://i0.hdslb.com/bfs/emote/5d69c16f4380995e6bd70c32f1957fa795b5eeaa.png"
+      },
+      {
+        "key": "喜迎2023_红包拿来",
+        "val": "https://i0.hdslb.com/bfs/emote/e3f76b6a7b376b43fad4b7832ef33a563c20143a.png"
+      },
+      {
+        "key": "喜迎2023_你好2023",
+        "val": "https://i0.hdslb.com/bfs/emote/5f3f33496a7a4cd94a767990c58d98826c04083d.png"
+      },
+      {
+        "key": "喜迎2023_年年有鱼",
+        "val": "https://i0.hdslb.com/bfs/emote/eb7051f941f48257738a00e7de0525e570cc2030.png"
+      },
+      {
+        "key": "喜迎2023_新年快乐",
+        "val": "https://i0.hdslb.com/bfs/emote/418cd724cae066c80f946fd8d2a7da0bc4e7b3f9.png"
+      },
+      {
+        "key": "喜迎2023_烟花",
+        "val": "https://i0.hdslb.com/bfs/emote/d5d8d6ea66df84ed692e1836edfee5c507d76805.png"
+      },
+      {
+        "key": "喜迎2023_再见2022",
+        "val": "https://i0.hdslb.com/bfs/emote/6bda0769042c972cb1fae243d05020430c7ded3a.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "动物动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "动物动态表情包_小黑狼",
+        "val": "https://i0.hdslb.com/bfs/emote/1b77187eae1eae3d7cf4f31171a684331af53f47.gif"
+      },
+      {
+        "key": "动物动态表情包_小黄狼",
+        "val": "https://i0.hdslb.com/bfs/emote/bf8f9941b2c296a90de45f69a54a5e59901877dd.gif"
+      },
+      {
+        "key": "动物动态表情包_小灰狼",
+        "val": "https://i0.hdslb.com/bfs/emote/76b7b8dfa5f769feef037a995697fbc063b6e115.gif"
+      },
+      {
+        "key": "动物动态表情包_小蓝狼",
+        "val": "https://i0.hdslb.com/bfs/emote/0c9ac47620057910abeb4f7739bcdbe27c1656cf.gif"
+      },
+      {
+        "key": "动物动态表情包_小紫狼",
+        "val": "https://i0.hdslb.com/bfs/emote/ee19c418e189f9f62a6a233ffb59ae6cc471b28e.gif"
+      },
+      {
+        "key": "动物动态表情包_小黑龙",
+        "val": "https://i0.hdslb.com/bfs/emote/20091ab3a4c08e9f693aa26a124335874b66ca45.gif"
+      },
+      {
+        "key": "动物动态表情包_小红龙",
+        "val": "https://i0.hdslb.com/bfs/emote/d861cbd11ee301afc7f1e1654a2d8bf290fa39d8.gif"
+      },
+      {
+        "key": "动物动态表情包_小黄龙",
+        "val": "https://i0.hdslb.com/bfs/emote/8dc905a7ca9ffaff738d60fead0529dbb8a9b92e.gif"
+      },
+      {
+        "key": "动物动态表情包_小蓝龙",
+        "val": "https://i0.hdslb.com/bfs/emote/263b789fa5a963095a36c378b118e725c55616a8.gif"
+      },
+      {
+        "key": "动物动态表情包_小紫龙",
+        "val": "https://i0.hdslb.com/bfs/emote/5b4beb8da6ad4a7e342a2a6d4817bf636c7f79b9.gif"
+      },
+      {
+        "key": "动物动态表情包_小粉鸟",
+        "val": "https://i0.hdslb.com/bfs/emote/8fffce3439aaf9f2762d736c4431ac31b41cf054.gif"
+      },
+      {
+        "key": "动物动态表情包_小黄鸟",
+        "val": "https://i0.hdslb.com/bfs/emote/bedff3a20329f6e99e148c6ff5b03c21b5e19ead.gif"
+      },
+      {
+        "key": "动物动态表情包_小蓝鸟",
+        "val": "https://i0.hdslb.com/bfs/emote/be0ff115844fe7b96d251a6250d731ba18e2c6d4.gif"
+      },
+      {
+        "key": "动物动态表情包_小绿鸟",
+        "val": "https://i0.hdslb.com/bfs/emote/0103fca6a357c5d818111775c990bf597d183cf5.gif"
+      },
+      {
+        "key": "动物动态表情包_小棕鸟",
+        "val": "https://i0.hdslb.com/bfs/emote/3c06f6766124dd42e27bd13bf0669430d69a12d8.gif"
+      }
+    ]
+  }
+]

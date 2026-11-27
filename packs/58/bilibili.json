@@ -1,0 +1,68 @@
+[
+  {
+    "name": "hello咕咕",
+    "type": "image",
+    "items": [
+      {
+        "key": "咕咕_吃饱了",
+        "val": "https://i0.hdslb.com/bfs/emote/36399554e61413ca22e621fc9e5286e972fd30f6.png"
+      },
+      {
+        "key": "咕咕_出门了",
+        "val": "https://i0.hdslb.com/bfs/emote/a6a7746ff007bba6a468dada58989eda553e1144.png"
+      },
+      {
+        "key": "咕咕_沉默",
+        "val": "https://i0.hdslb.com/bfs/emote/5159d4ffbadd10700c04d8a870a539d2a5bdf34b.png"
+      },
+      {
+        "key": "咕咕_剪视频",
+        "val": "https://i0.hdslb.com/bfs/emote/d645c723d43814193a288384fc28c3a4ccc8f590.png"
+      },
+      {
+        "key": "咕咕_惊吓",
+        "val": "https://i0.hdslb.com/bfs/emote/38ac7bdbf97f184465935e8422efa6f689719fdb.png"
+      },
+      {
+        "key": "咕咕_冷静一下",
+        "val": "https://i0.hdslb.com/bfs/emote/17ba5f117e577d098f77edbcef4257e036486531.png"
+      },
+      {
+        "key": "咕咕_嚯奶茶",
+        "val": "https://i0.hdslb.com/bfs/emote/57d10f6305497cb26b556b57f4acb46c00bd72a5.png"
+      },
+      {
+        "key": "咕咕_命运扼脖",
+        "val": "https://i0.hdslb.com/bfs/emote/ba20f47357c85abf40401ddf254a8fa6d0aded6d.png"
+      },
+      {
+        "key": "咕咕_头秃",
+        "val": "https://i0.hdslb.com/bfs/emote/7c170c19f294f808859cbb44075aa1545773c342.png"
+      },
+      {
+        "key": "咕咕_灵魂出窍",
+        "val": "https://i0.hdslb.com/bfs/emote/91dd0d739357e5444809bfd0a33e2da59cf18cd4.png"
+      },
+      {
+        "key": "咕咕_流泪",
+        "val": "https://i0.hdslb.com/bfs/emote/5f0749809460d03c2716ca5295657de5d2af7ec3.png"
+      },
+      {
+        "key": "咕咕_睡了",
+        "val": "https://i0.hdslb.com/bfs/emote/643dc70f2386fb67513fac31c3811ee6eb1333ed.png"
+      },
+      {
+        "key": "咕咕_自闭了",
+        "val": "https://i0.hdslb.com/bfs/emote/10a6bf65a7bdcea2a681edce48a6385495e8aaf3.png"
+      },
+      {
+        "key": "咕咕_转笔",
+        "val": "https://i0.hdslb.com/bfs/emote/3cd8ae4266a397f20eb2e5e4a77d439690a4aa08.png"
+      },
+      {
+        "key": "咕咕_宅",
+        "val": "https://i0.hdslb.com/bfs/emote/45bba8dd4bdd2ed715a3a27f65b464c316cc73b0.png"
+      }
+    ]
+  }
+]

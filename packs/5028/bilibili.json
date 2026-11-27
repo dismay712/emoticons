@@ -1,0 +1,68 @@
+[
+  {
+    "name": "粉兔小恶魔",
+    "type": "image",
+    "items": [
+      {
+        "key": "粉兔小恶魔_ok",
+        "val": "https://i0.hdslb.com/bfs/garb/156a3ef488ef883b28d66d829936f3fd08ed615b.png"
+      },
+      {
+        "key": "粉兔小恶魔_偷笑",
+        "val": "https://i0.hdslb.com/bfs/garb/f09c967d3a69e02557e550efd06147b70e37af78.png"
+      },
+      {
+        "key": "粉兔小恶魔_哈哈",
+        "val": "https://i0.hdslb.com/bfs/garb/5d6632c883ae1da0efaf512bdb90393f85e7aa66.png"
+      },
+      {
+        "key": "粉兔小恶魔_唱歌",
+        "val": "https://i0.hdslb.com/bfs/garb/7b9df4ff5fc6472c00d2575c226529a71e179de3.png"
+      },
+      {
+        "key": "粉兔小恶魔_wink",
+        "val": "https://i0.hdslb.com/bfs/garb/d741d0e6852d69ff666e3260137bce44d8c25bbd.png"
+      },
+      {
+        "key": "粉兔小恶魔_哭哭",
+        "val": "https://i0.hdslb.com/bfs/garb/954b195913ab03072f094ed3bce272ad8a56c2c6.png"
+      },
+      {
+        "key": "粉兔小恶魔_困",
+        "val": "https://i0.hdslb.com/bfs/garb/57228488b76d978397158a314700be57e4113877.png"
+      },
+      {
+        "key": "粉兔小恶魔_学习",
+        "val": "https://i0.hdslb.com/bfs/garb/8685a427e927584536b3c8b19dc878f472abb7ba.png"
+      },
+      {
+        "key": "粉兔小恶魔_气气",
+        "val": "https://i0.hdslb.com/bfs/garb/493b634f36fe66028e9f2bdbbffdf096e954b5d7.png"
+      },
+      {
+        "key": "粉兔小恶魔_开饭",
+        "val": "https://i0.hdslb.com/bfs/garb/0acb9c5b2326ff773832bb9411534d178a4838d0.png"
+      },
+      {
+        "key": "粉兔小恶魔_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/24cdc8aa7785209ffddb2ea76b328356c5b7c92b.png"
+      },
+      {
+        "key": "粉兔小恶魔_害羞",
+        "val": "https://i0.hdslb.com/bfs/garb/a9444fb874a134d77f8735192a990ea08126cc3a.png"
+      },
+      {
+        "key": "粉兔小恶魔_好棒",
+        "val": "https://i0.hdslb.com/bfs/garb/32d7008fc8c80f94316c0c1d94bf2f05a8223ef8.png"
+      },
+      {
+        "key": "粉兔小恶魔_加油",
+        "val": "https://i0.hdslb.com/bfs/garb/8e70e04e8aa040507eb3c876df2e4f857334a949.png"
+      },
+      {
+        "key": "粉兔小恶魔_无语",
+        "val": "https://i0.hdslb.com/bfs/garb/3648158edaa6396b00550ca594979a604b051029.png"
+      }
+    ]
+  }
+]

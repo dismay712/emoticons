@@ -1,0 +1,32 @@
+[
+  {
+    "name": "机动小跟班",
+    "type": "image",
+    "items": [
+      {
+        "key": "机动小跟班_加载",
+        "val": "https://i0.hdslb.com/bfs/emote/f922ffc140bc19e0f8fbb7f7cf78b6038f7d1675.gif"
+      },
+      {
+        "key": "机动小跟班_死机",
+        "val": "https://i0.hdslb.com/bfs/emote/3389458a687a6ad9d5b63517ff0d87ed35b0b409.gif"
+      },
+      {
+        "key": "机动小跟班_遵命",
+        "val": "https://i0.hdslb.com/bfs/emote/d1d6a1318af870a4933f6da2221fefe513dc9de1.gif"
+      },
+      {
+        "key": "机动小跟班_皱眉",
+        "val": "https://i0.hdslb.com/bfs/emote/23c04ceb6f5475a4d44d2e509dfcd40a6a15b8b0.gif"
+      },
+      {
+        "key": "机动小跟班_调皮",
+        "val": "https://i0.hdslb.com/bfs/emote/ce64fdac82e3fb356580d02541cbb45c3eb10976.gif"
+      },
+      {
+        "key": "机动小跟班_救命",
+        "val": "https://i0.hdslb.com/bfs/emote/2729308c68d1a449368569a5cbe852511e6f95af.gif"
+      }
+    ]
+  }
+]

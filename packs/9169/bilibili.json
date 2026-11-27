@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Phigros动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "Phigros动态表情包_救命",
+        "val": "https://i0.hdslb.com/bfs/garb/9920336b0dd8988fb5e4e135a834515197031a33.gif"
+      },
+      {
+        "key": "Phigros动态表情包_斯密马赛",
+        "val": "https://i0.hdslb.com/bfs/garb/de6c511da48eb59b701bca499187058ca8fa6499.gif"
+      },
+      {
+        "key": "Phigros动态表情包_加载中",
+        "val": "https://i0.hdslb.com/bfs/garb/877eef355824871eb95bc8bb0a4688b8c358795f.gif"
+      },
+      {
+        "key": "Phigros动态表情包_诶嘿",
+        "val": "https://i0.hdslb.com/bfs/garb/bc40b804d1c0b43ca5292a0eaf762e2484082543.gif"
+      },
+      {
+        "key": "Phigros动态表情包_你线蓝了",
+        "val": "https://i0.hdslb.com/bfs/garb/b309732b7c76d44f6c5006c4f723207c03332608.gif"
+      },
+      {
+        "key": "Phigros动态表情包_鸽了",
+        "val": "https://i0.hdslb.com/bfs/garb/004b45ed47fb45c46f05a50f1171353b4decd467.gif"
+      },
+      {
+        "key": "Phigros动态表情包_嘿嘿",
+        "val": "https://i0.hdslb.com/bfs/garb/7ea2b46d8bc09ba242db2ffbfd11609585650eb4.gif"
+      },
+      {
+        "key": "Phigros动态表情包_early",
+        "val": "https://i0.hdslb.com/bfs/garb/84497d555bb5cbf50a5f75eadc416ae3c6c5554d.gif"
+      },
+      {
+        "key": "Phigros动态表情包_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/5f21c8f8b46219c9d82007e54932674c409a49dc.gif"
+      },
+      {
+        "key": "Phigros动态表情包_点赞",
+        "val": "https://i0.hdslb.com/bfs/garb/9cd5e9f07c6d04002d9766a3ba1d9c6bd28203db.gif"
+      },
+      {
+        "key": "Phigros动态表情包_V",
+        "val": "https://i0.hdslb.com/bfs/garb/af8d897f95c4d9cfebb8b25ef2d3b8274898e13d.gif"
+      },
+      {
+        "key": "Phigros动态表情包_音乐",
+        "val": "https://i0.hdslb.com/bfs/garb/daa5cef6199b0018704c2eefb581e26edb56b6f1.gif"
+      },
+      {
+        "key": "Phigros动态表情包_喝茶",
+        "val": "https://i0.hdslb.com/bfs/garb/736791f25839d1304735db25029d9f5774663345.gif"
+      },
+      {
+        "key": "Phigros动态表情包_刀",
+        "val": "https://i0.hdslb.com/bfs/garb/ba17a5cbfe787b65bcb232aa03d9ede8c77158e3.gif"
+      },
+      {
+        "key": "Phigros动态表情包_哈哈",
+        "val": "https://i0.hdslb.com/bfs/garb/29b0c5858cd3c719254e2ccac79c66f110c7ec6a.gif"
+      },
+      {
+        "key": "Phigros动态表情包_惊",
+        "val": "https://i0.hdslb.com/bfs/garb/7e65bc552df7d2c74f897b1508fe97b2889a11b0.gif"
+      },
+      {
+        "key": "Phigros动态表情包_叹气",
+        "val": "https://i0.hdslb.com/bfs/garb/075af7b5b15a7f954d2954f7300d8309d0f0fd66.gif"
+      },
+      {
+        "key": "Phigros动态表情包_miss",
+        "val": "https://i0.hdslb.com/bfs/garb/f8ad28962c06b2a15e1d2fe2a2708d4130fc355c.gif"
+      },
+      {
+        "key": "Phigros动态表情包_失落",
+        "val": "https://i0.hdslb.com/bfs/garb/a1075c022dceb62e59f32fa9b245159dbcb3909e.gif"
+      },
+      {
+        "key": "Phigros动态表情包_耶",
+        "val": "https://i0.hdslb.com/bfs/garb/5d033df270e883d745fa6c64e22442834ac9058c.gif"
+      }
+    ]
+  }
+]

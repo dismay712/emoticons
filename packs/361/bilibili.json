@@ -1,0 +1,68 @@
+[
+  {
+    "name": "KAITO",
+    "type": "image",
+    "items": [
+      {
+        "key": "KAITO_打call",
+        "val": "https://i0.hdslb.com/bfs/emote/ae3a57ea6fc1f9c766ae7a2520559efb9f888d41.png"
+      },
+      {
+        "key": "KAITO_唱歌",
+        "val": "https://i0.hdslb.com/bfs/emote/5d90c88e2ab07a449522f114205d5ce119200a07.png"
+      },
+      {
+        "key": "KAITO_吃糕群众",
+        "val": "https://i0.hdslb.com/bfs/emote/e7a3ad849122851aafefcb273b86484b2f234a95.png"
+      },
+      {
+        "key": "KAITO_冻住",
+        "val": "https://i0.hdslb.com/bfs/emote/349e827fd95e28ca0461807b9961b2d95aa63169.png"
+      },
+      {
+        "key": "KAITO_鼓掌",
+        "val": "https://i0.hdslb.com/bfs/emote/80962814ca1da2305f4f1464e1fef3ff983202e7.png"
+      },
+      {
+        "key": "KAITO_嗨",
+        "val": "https://i0.hdslb.com/bfs/emote/348d09e099ebf44e586d0aa5991df2d6ee8fe5ec.png"
+      },
+      {
+        "key": "KAITO_害羞",
+        "val": "https://i0.hdslb.com/bfs/emote/ad8c453d40199c8e8409df232f16e7f820b47f81.png"
+      },
+      {
+        "key": "KAITO_看看",
+        "val": "https://i0.hdslb.com/bfs/emote/8d9c98db02b1989e4955c5a5074820ab3fb3b257.png"
+      },
+      {
+        "key": "KAITO_聆听",
+        "val": "https://i0.hdslb.com/bfs/emote/4855866af3ffa4d2cea1e3c9941de07cb228d9cf.png"
+      },
+      {
+        "key": "KAITO_抹泪",
+        "val": "https://i0.hdslb.com/bfs/emote/424693c523e684fb05af3fe45597c9507bece609.png"
+      },
+      {
+        "key": "KAITO_哦吼",
+        "val": "https://i0.hdslb.com/bfs/emote/5f00b541d0f49a55551d566d17089620c21779ec.png"
+      },
+      {
+        "key": "KAITO_期待",
+        "val": "https://i0.hdslb.com/bfs/emote/ba7df559205d79dac130fc482ad0803b2a7e54bb.png"
+      },
+      {
+        "key": "KAITO_叹气",
+        "val": "https://i0.hdslb.com/bfs/emote/12c6532b6d174d1bd2351f6aea38ca7caba9f12c.png"
+      },
+      {
+        "key": "KAITO_心心",
+        "val": "https://i0.hdslb.com/bfs/emote/99e2cb6856df93573f6a0c10e1243abff781be26.png"
+      },
+      {
+        "key": "KAITO_抱抱",
+        "val": "https://i0.hdslb.com/bfs/emote/e297a45f13126389c2f3112c11e48b31814605d9.png"
+      }
+    ]
+  }
+]

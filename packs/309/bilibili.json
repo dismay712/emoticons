@@ -1,0 +1,68 @@
+[
+  {
+    "name": "萌宠小熊",
+    "type": "image",
+    "items": [
+      {
+        "key": "萌宠小熊_抱抱",
+        "val": "https://i0.hdslb.com/bfs/emote/9815cc3e50a389a9a64c3d5dcad3ec27e0a21eac.png"
+      },
+      {
+        "key": "萌宠小熊_吃了你",
+        "val": "https://i0.hdslb.com/bfs/emote/66262065f0f94dce75b6aca833347d65d72b8a75.png"
+      },
+      {
+        "key": "萌宠小熊_吃甜食",
+        "val": "https://i0.hdslb.com/bfs/emote/91b49502b66d979314bcbeaabd5599ac6a9a4ab7.png"
+      },
+      {
+        "key": "萌宠小熊_冲",
+        "val": "https://i0.hdslb.com/bfs/emote/5debfb470421a1521462321c5328144eb67dbe5e.png"
+      },
+      {
+        "key": "萌宠小熊_打瞌睡",
+        "val": "https://i0.hdslb.com/bfs/emote/e38387094fd02d0090d9e535ffd8f911f041d1ff.png"
+      },
+      {
+        "key": "萌宠小熊_脸红",
+        "val": "https://i0.hdslb.com/bfs/emote/f1bb667bacf6e6c1b2bf7f21486c201ab9c1e6fc.png"
+      },
+      {
+        "key": "萌宠小熊_摔",
+        "val": "https://i0.hdslb.com/bfs/emote/ab273c6bdd26739ceaaeb3e83b56b8a4d5af474f.png"
+      },
+      {
+        "key": "萌宠小熊_跳舞",
+        "val": "https://i0.hdslb.com/bfs/emote/fed07e39524fc8d174b56c6569a1fac5192ca37f.png"
+      },
+      {
+        "key": "萌宠小熊_贴贴",
+        "val": "https://i0.hdslb.com/bfs/emote/c7b4acdd1c758c98e94ec45ea5c30ed50b2662b7.png"
+      },
+      {
+        "key": "萌宠小熊_委屈屈",
+        "val": "https://i0.hdslb.com/bfs/emote/dd6520c1a4d8382f85ff2e0d347f2301eb2f1f56.png"
+      },
+      {
+        "key": "萌宠小熊_我酸了",
+        "val": "https://i0.hdslb.com/bfs/emote/5a5642761b746f68882fcf63e8b77d031f774bf6.png"
+      },
+      {
+        "key": "萌宠小熊_小熊无语",
+        "val": "https://i0.hdslb.com/bfs/emote/c089e9c677cce50f47b6e48c839020aadd0976c6.png"
+      },
+      {
+        "key": "萌宠小熊_一熊抗所有",
+        "val": "https://i0.hdslb.com/bfs/emote/80683d738b53a7f44904350547e14eb0a5d16237.png"
+      },
+      {
+        "key": "萌宠小熊_又胖了",
+        "val": "https://i0.hdslb.com/bfs/emote/65cde6ffff52fbe1599287f47ec49488d12e9ec8.png"
+      },
+      {
+        "key": "萌宠小熊_又瘦了",
+        "val": "https://i0.hdslb.com/bfs/emote/1d4950c8836788cb1f8e03655732f6b2486caed7.png"
+      }
+    ]
+  }
+]

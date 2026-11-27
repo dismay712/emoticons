@@ -1,0 +1,68 @@
+[
+  {
+    "name": "心情日记",
+    "type": "image",
+    "items": [
+      {
+        "key": "心情日记_温柔",
+        "val": "https://i0.hdslb.com/bfs/garb/6a6aa2318ff14588fbdfc8f30270cac3d5ccbb94.png"
+      },
+      {
+        "key": "心情日记_开心",
+        "val": "https://i0.hdslb.com/bfs/garb/a51a2abc55cb76ae337edcff47385c1d4c4cf016.png"
+      },
+      {
+        "key": "心情日记_伤心",
+        "val": "https://i0.hdslb.com/bfs/garb/f9fdefc71aa7d51581171d5bdce7581a1427a9d7.png"
+      },
+      {
+        "key": "心情日记_相机",
+        "val": "https://i0.hdslb.com/bfs/garb/259a0edebd771a93a2d4ca801d56d6e7ebe36b1a.png"
+      },
+      {
+        "key": "心情日记_猫咪",
+        "val": "https://i0.hdslb.com/bfs/garb/2fb070868f5ce23297ac5a4706a72a7b609f8d0d.png"
+      },
+      {
+        "key": "心情日记_心情转阴",
+        "val": "https://i0.hdslb.com/bfs/garb/caed0c32ab2d40defb1c581b4ed900a625c4116e.png"
+      },
+      {
+        "key": "心情日记_我想想",
+        "val": "https://i0.hdslb.com/bfs/garb/70ea851e338266d1f9d81f5a099823f23b344acf.png"
+      },
+      {
+        "key": "心情日记_放空",
+        "val": "https://i0.hdslb.com/bfs/garb/b0b90e63fb652bb0e04e955271db4fcbc152b716.png"
+      },
+      {
+        "key": "心情日记_美好一天",
+        "val": "https://i0.hdslb.com/bfs/garb/72495cc81d86a51099641b5e7d889f44692dff4b.png"
+      },
+      {
+        "key": "心情日记_等你",
+        "val": "https://i0.hdslb.com/bfs/garb/c5535c17a5de327728787177f6302e834c4f48d8.png"
+      },
+      {
+        "key": "心情日记_旅行",
+        "val": "https://i0.hdslb.com/bfs/garb/c1b91b06c6ae28a1a7f8bc2c405935690e687dd3.png"
+      },
+      {
+        "key": "心情日记_独处",
+        "val": "https://i0.hdslb.com/bfs/garb/aaf503c3bfdca3ecd7a0ed24940271778bc3d10b.png"
+      },
+      {
+        "key": "心情日记_打起精神",
+        "val": "https://i0.hdslb.com/bfs/garb/1ebf01b60d294e3bf7daee77f7e0a77d3e02a384.png"
+      },
+      {
+        "key": "心情日记_迷茫",
+        "val": "https://i0.hdslb.com/bfs/garb/198d48785f0f46a461b1852572564a74e89fb414.png"
+      },
+      {
+        "key": "心情日记_记事本",
+        "val": "https://i0.hdslb.com/bfs/garb/d90eb601f49dd1e98c0f51c4a3ddd0a3047a14ca.png"
+      }
+    ]
+  }
+]

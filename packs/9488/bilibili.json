@@ -1,0 +1,68 @@
+[
+  {
+    "name": "曙光",
+    "type": "image",
+    "items": [
+      {
+        "key": "曙光_搞怪",
+        "val": "https://i0.hdslb.com/bfs/garb/620f9e0d4e993aa8ea5fa9c9a2cc684cbbf5cdbb.png"
+      },
+      {
+        "key": "曙光_耶",
+        "val": "https://i0.hdslb.com/bfs/garb/324c8efdc71e16018c2a742d9e4994e055049450.png"
+      },
+      {
+        "key": "曙光_期待",
+        "val": "https://i0.hdslb.com/bfs/garb/691eca6647d219b933494f0c3191673a72603ff6.png"
+      },
+      {
+        "key": "曙光_过载",
+        "val": "https://i0.hdslb.com/bfs/garb/ab0c46e542127ba8d0f35edf89fae6055b26d267.png"
+      },
+      {
+        "key": "曙光_叉腰",
+        "val": "https://i0.hdslb.com/bfs/garb/afd4494be446a5992b3f5bf00ed10218cb7e9d6f.png"
+      },
+      {
+        "key": "曙光_真棒",
+        "val": "https://i0.hdslb.com/bfs/garb/f33477fa44ea250eb314f3aa267e4ea478f0f64e.png"
+      },
+      {
+        "key": "曙光_苦恼",
+        "val": "https://i0.hdslb.com/bfs/garb/ef66b11cb4c585fbd73322012399dd8b2bea39a2.png"
+      },
+      {
+        "key": "曙光_赞成",
+        "val": "https://i0.hdslb.com/bfs/garb/1cbcf62204cc35a989e2c45df8eae3a83828f8eb.png"
+      },
+      {
+        "key": "曙光_满意",
+        "val": "https://i0.hdslb.com/bfs/garb/0f2dac54d95425814304b4023e6315b92aff74d5.png"
+      },
+      {
+        "key": "曙光_打招呼",
+        "val": "https://i0.hdslb.com/bfs/garb/ebdcee3cea91c745bc3802274e2c2de6731455bb.png"
+      },
+      {
+        "key": "曙光_害羞",
+        "val": "https://i0.hdslb.com/bfs/garb/eb648fcc0c244e56da0544b9652a5ff822a1eb97.png"
+      },
+      {
+        "key": "曙光_紧张",
+        "val": "https://i0.hdslb.com/bfs/garb/f06e55c769c5a21209373c536e81cd1cf7fa5f25.png"
+      },
+      {
+        "key": "曙光_没眼看",
+        "val": "https://i0.hdslb.com/bfs/garb/9c7ebbbaaa55c358150cb55c5d97fef78d6ef55b.png"
+      },
+      {
+        "key": "曙光_摊手",
+        "val": "https://i0.hdslb.com/bfs/garb/520940b47b90ee1a246f4b22d32ae6613f527dce.png"
+      },
+      {
+        "key": "曙光_不解",
+        "val": "https://i0.hdslb.com/bfs/garb/5eb855634ce0af3960e741730482cd661580a09c.png"
+      }
+    ]
+  }
+]

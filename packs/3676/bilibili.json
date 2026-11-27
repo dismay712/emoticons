@@ -1,0 +1,88 @@
+[
+  {
+    "name": "打印鸡",
+    "type": "image",
+    "items": [
+      {
+        "key": "打印鸡_出汗",
+        "val": "https://i0.hdslb.com/bfs/garb/fe1d6c4cba4d407c928d05517c85842906773495.png"
+      },
+      {
+        "key": "打印鸡_口哨",
+        "val": "https://i0.hdslb.com/bfs/garb/e6646c0322a4a3ef0b93e9641c2bfddd66cf3569.png"
+      },
+      {
+        "key": "打印鸡_加载",
+        "val": "https://i0.hdslb.com/bfs/garb/28f67652bf08b16651ee969a74cceb7a33f2dc9b.png"
+      },
+      {
+        "key": "打印鸡_问号",
+        "val": "https://i0.hdslb.com/bfs/garb/54955b638e460ebd26ae0e641b866b7f3084b321.png"
+      },
+      {
+        "key": "打印鸡_感叹号",
+        "val": "https://i0.hdslb.com/bfs/garb/2721d3f02949829f492ebd4e49cf05f41965ea1b.png"
+      },
+      {
+        "key": "打印鸡_流汗",
+        "val": "https://i0.hdslb.com/bfs/garb/75c00d61b3186e0a9f173dbb6ce6c4a77071789e.png"
+      },
+      {
+        "key": "打印鸡_拇指",
+        "val": "https://i0.hdslb.com/bfs/garb/ae5bbc213f297d980fbb2f2139cbd14efb34d81c.png"
+      },
+      {
+        "key": "打印鸡_欢呼",
+        "val": "https://i0.hdslb.com/bfs/garb/e6d68b0825debc883663cb758f75f952bfbb2e06.png"
+      },
+      {
+        "key": "打印鸡_肌肉",
+        "val": "https://i0.hdslb.com/bfs/garb/7b7e0c54af6ca84556521d7ab8cd8cc37ab4f2b4.png"
+      },
+      {
+        "key": "打印鸡_疑问",
+        "val": "https://i0.hdslb.com/bfs/garb/49b6345b269bea64e2e2244ae96beb7dbb4f8345.png"
+      },
+      {
+        "key": "打印鸡_星星",
+        "val": "https://i0.hdslb.com/bfs/garb/a728d549289355d0c0efe3900cc21d225061fe22.png"
+      },
+      {
+        "key": "打印鸡_树枝",
+        "val": "https://i0.hdslb.com/bfs/garb/9770ad5056b4e104256ddfc83d69a5e3f5401fc1.png"
+      },
+      {
+        "key": "打印鸡_流泪",
+        "val": "https://i0.hdslb.com/bfs/garb/0e3b40d855fc9d42abf2c4a1577f382706e437e6.png"
+      },
+      {
+        "key": "打印鸡_泳圈",
+        "val": "https://i0.hdslb.com/bfs/garb/c4075ced5d736f56329fb51e5870b9830d1776c8.png"
+      },
+      {
+        "key": "打印鸡_残念",
+        "val": "https://i0.hdslb.com/bfs/garb/ef0af6af15d681fdf36574059b3185763ce2071e.png"
+      },
+      {
+        "key": "打印鸡_宇宙",
+        "val": "https://i0.hdslb.com/bfs/garb/33fc0ab9125a34c0d83d7eec7b296d40120d614d.png"
+      },
+      {
+        "key": "打印鸡_天使",
+        "val": "https://i0.hdslb.com/bfs/garb/d0b0671f31a0d9dfdd9d60f3238796e94a889dbd.png"
+      },
+      {
+        "key": "打印鸡_闪亮",
+        "val": "https://i0.hdslb.com/bfs/garb/beaf468df67b7398d347c5de1343a792b46c2f43.png"
+      },
+      {
+        "key": "打印鸡_瞪眼",
+        "val": "https://i0.hdslb.com/bfs/garb/0f83d6040e58399074f50a3c30a2562e8caf7405.png"
+      },
+      {
+        "key": "打印鸡_心心",
+        "val": "https://i0.hdslb.com/bfs/garb/e974cb636f72b6b9800c0a769d2ef421d85e218a.jpg"
+      }
+    ]
+  }
+]

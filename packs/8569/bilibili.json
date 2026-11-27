@@ -1,0 +1,44 @@
+[
+  {
+    "name": "CHIIKAWA来了动态表情",
+    "type": "image",
+    "items": [
+      {
+        "key": "CHIIKAWA来了动态表情_汗",
+        "val": "https://i0.hdslb.com/bfs/garb/31e29e089685187d18b51be8041b2409ba6cfd11.gif"
+      },
+      {
+        "key": "CHIIKAWA来了动态表情_开心",
+        "val": "https://i0.hdslb.com/bfs/garb/943b3f39ed86a0dfc0080ca52a5a3fdc3008e021.gif"
+      },
+      {
+        "key": "CHIIKAWA来了动态表情_兜风",
+        "val": "https://i0.hdslb.com/bfs/garb/695c6e167812aa86b378d792eb66b2da6f5073cb.gif"
+      },
+      {
+        "key": "CHIIKAWA来了动态表情_打卡",
+        "val": "https://i0.hdslb.com/bfs/garb/8bae82ca6d382d6932f6327ceae2fbb12941874c.gif"
+      },
+      {
+        "key": "CHIIKAWA来了动态表情_冲啊",
+        "val": "https://i0.hdslb.com/bfs/garb/622e27f6b2c960dc2c31a400225fa17ba5870b5b.gif"
+      },
+      {
+        "key": "CHIIKAWA来了动态表情_什么",
+        "val": "https://i0.hdslb.com/bfs/garb/448d594e9c12a59cf679d42bde293093411b1b18.gif"
+      },
+      {
+        "key": "CHIIKAWA来了动态表情_哭闹",
+        "val": "https://i0.hdslb.com/bfs/garb/f887a4c22921d4897517275bdd7e55204c390c1c.gif"
+      },
+      {
+        "key": "CHIIKAWA来了动态表情_起飞",
+        "val": "https://i0.hdslb.com/bfs/garb/3f5668f7fd135828cb3f3d4671cbad3ac5e88900.gif"
+      },
+      {
+        "key": "CHIIKAWA来了动态表情_干活",
+        "val": "https://i0.hdslb.com/bfs/garb/79d6ce0351abca1a9c0c318784df3d21b1931a55.gif"
+      }
+    ]
+  }
+]

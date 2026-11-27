@@ -1,0 +1,68 @@
+[
+  {
+    "name": "柠檬小黑猫",
+    "type": "image",
+    "items": [
+      {
+        "key": "柠檬小黑猫_柠檬猫",
+        "val": "https://i0.hdslb.com/bfs/garb/8a0695347fe266b189d6b9e6cf2253a54034a25e.png"
+      },
+      {
+        "key": "柠檬小黑猫_漂浮",
+        "val": "https://i0.hdslb.com/bfs/garb/e21829fd3dfd14be86f8011eeff849422cc66f5f.png"
+      },
+      {
+        "key": "柠檬小黑猫_冰块小黑",
+        "val": "https://i0.hdslb.com/bfs/garb/5e090ca6c102719ef78b68ddaaedd37f781fbbab.png"
+      },
+      {
+        "key": "柠檬小黑猫_冰块小白",
+        "val": "https://i0.hdslb.com/bfs/garb/3d7783232d92edb3ba8c6394b0f6923c97bbd26a.png"
+      },
+      {
+        "key": "柠檬小黑猫_晒太阳",
+        "val": "https://i0.hdslb.com/bfs/garb/e46d3370997988edc964c93d402d7242ebc6f9ca.png"
+      },
+      {
+        "key": "柠檬小黑猫_酸了",
+        "val": "https://i0.hdslb.com/bfs/garb/e4014930148930500b6c58cb1bac27525e1c5bd8.png"
+      },
+      {
+        "key": "柠檬小黑猫_水枪",
+        "val": "https://i0.hdslb.com/bfs/garb/b406851b6ef027d34ef352140d57964ee45dd53d.png"
+      },
+      {
+        "key": "柠檬小黑猫_开心",
+        "val": "https://i0.hdslb.com/bfs/garb/b17fff2f8c32257fda30fdc0f8a899b51b44ecbc.png"
+      },
+      {
+        "key": "柠檬小黑猫_热",
+        "val": "https://i0.hdslb.com/bfs/garb/ce7fc58091c070b3c5c4ada13a16c117ba5ad490.png"
+      },
+      {
+        "key": "柠檬小黑猫_上饮料",
+        "val": "https://i0.hdslb.com/bfs/garb/576aa518bab73a7f3b3c349139f64ac98c1d5c6b.png"
+      },
+      {
+        "key": "柠檬小黑猫_太阳花镜",
+        "val": "https://i0.hdslb.com/bfs/garb/d7e3618d0fe11dc1ab005565946f08c92370d6d2.png"
+      },
+      {
+        "key": "柠檬小黑猫_吃冰激凌",
+        "val": "https://i0.hdslb.com/bfs/garb/90f933b6baca7b1dcdf04c02234af6f2e0555354.png"
+      },
+      {
+        "key": "柠檬小黑猫_游泳圈",
+        "val": "https://i0.hdslb.com/bfs/garb/a848097ab850f12611ef114d39a3eeb4d0f8ff1a.png"
+      },
+      {
+        "key": "柠檬小黑猫_震惊",
+        "val": "https://i0.hdslb.com/bfs/garb/65f9b5872fbb65a642ad358fb67097eb2dfecb62.png"
+      },
+      {
+        "key": "柠檬小黑猫_加冰",
+        "val": "https://i0.hdslb.com/bfs/garb/b1e320575050ce49c40d5bde4e3d8434a0d20874.png"
+      }
+    ]
+  }
+]

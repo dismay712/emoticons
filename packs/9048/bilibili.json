@@ -1,0 +1,32 @@
+[
+  {
+    "name": "冬日22动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "冬日22动态表情包_堆雪人",
+        "val": "https://i0.hdslb.com/bfs/emote/8d24ad802ece10460312f8f9ab93abee64a01700.gif"
+      },
+      {
+        "key": "冬日22动态表情包_扔雪球",
+        "val": "https://i0.hdslb.com/bfs/emote/38f3d580716b1898b0274aec77e4b12b8ce32d20.gif"
+      },
+      {
+        "key": "冬日22动态表情包_看招",
+        "val": "https://i0.hdslb.com/bfs/emote/bc2b463312b1d11baa70829b3b9ed8f7e83806eb.gif"
+      },
+      {
+        "key": "冬日22动态表情包_瘫了",
+        "val": "https://i0.hdslb.com/bfs/emote/12e15177654bf50542e2604c263cd72dcab58881.gif"
+      },
+      {
+        "key": "冬日22动态表情包_中弹",
+        "val": "https://i0.hdslb.com/bfs/emote/30f146d6950d6b9d8555bd38d4397321b1b91c04.gif"
+      },
+      {
+        "key": "冬日22动态表情包_暗中观察",
+        "val": "https://i0.hdslb.com/bfs/emote/29a5fce8bb3967e42789eb75caa52495a53146d6.gif"
+      }
+    ]
+  }
+]

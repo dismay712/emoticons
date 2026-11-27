@@ -1,0 +1,168 @@
+[
+  {
+    "name": "BanG Dream！",
+    "type": "image",
+    "items": [
+      {
+        "key": "BanGDream_香澄-期待",
+        "val": "https://i0.hdslb.com/bfs/emote/91f14be1fa89383f69085a524c7c4d29b4ffb77e.png"
+      },
+      {
+        "key": "BanGDream_多惠-震惊",
+        "val": "https://i0.hdslb.com/bfs/emote/a74233152fc20912974e00992de60e108d85096a.png"
+      },
+      {
+        "key": "BanGDream_里美-害羞",
+        "val": "https://i0.hdslb.com/bfs/emote/7d1ade9dd51723c02a7ada962a27abea697794db.png"
+      },
+      {
+        "key": "BanGDream_沙绫-没问题",
+        "val": "https://i0.hdslb.com/bfs/emote/5ad1ffa30dcbab7d599e3d1b2c9ffeddf0f8ab46.png"
+      },
+      {
+        "key": "BanGDream_有咲-汗",
+        "val": "https://i0.hdslb.com/bfs/emote/3c05cc834f4a40af6ae329518aeacb75a09ee9fd.png"
+      },
+      {
+        "key": "BanGDream_兰-嫌弃",
+        "val": "https://i0.hdslb.com/bfs/emote/f1959d6a83b6e9a5eb0f6f6b5a55ab71ec67a326.png"
+      },
+      {
+        "key": "BanGDream_摩卡-满足",
+        "val": "https://i0.hdslb.com/bfs/emote/186d561d45978cb41b4259ddec78adb7d8139307.png"
+      },
+      {
+        "key": "BanGDream_绯玛丽-宠溺",
+        "val": "https://i0.hdslb.com/bfs/emote/d64dec428aa973641eed8d4a8d70de6266091c57.png"
+      },
+      {
+        "key": "BanGDream_巴-尴尬",
+        "val": "https://i0.hdslb.com/bfs/emote/f2aba9f3beec002e30bde9b5693ac6c4d15318e4.png"
+      },
+      {
+        "key": "BanGDream_鸫-讨厌",
+        "val": "https://i0.hdslb.com/bfs/emote/885fc719d85d3d254283d105df2afbd2f48a745a.png"
+      },
+      {
+        "key": "BanGDream_心-好耶",
+        "val": "https://i0.hdslb.com/bfs/emote/9b6f548d6605eaafe1320d7e8a7766434038e309.png"
+      },
+      {
+        "key": "BanGDream_薰-送花",
+        "val": "https://i0.hdslb.com/bfs/emote/a48c149e516a55b6c9666298893102bae395536e.png"
+      },
+      {
+        "key": "BanGDream_育美-高兴",
+        "val": "https://i0.hdslb.com/bfs/emote/c61fb1d5827ac4e42de6d0797bcc466a49f2bce6.png"
+      },
+      {
+        "key": "BanGDream_花音-害怕",
+        "val": "https://i0.hdslb.com/bfs/emote/9c0a24685aa8a10305e50998aa7a420849074d5e.png"
+      },
+      {
+        "key": "BanGDream_米歇尔-DJ",
+        "val": "https://i0.hdslb.com/bfs/emote/127b76cca86c4e8e12fd463884df62b2b093d66a.png"
+      },
+      {
+        "key": "BanGDream_彩-躲藏",
+        "val": "https://i0.hdslb.com/bfs/emote/a86ae8d00ed7b5f8f4a4b30229ceb09a8ddd87bb.png"
+      },
+      {
+        "key": "BanGDream_日菜-挽留",
+        "val": "https://i0.hdslb.com/bfs/emote/f95e2862de621b104f09d0f824105a090f72c149.png"
+      },
+      {
+        "key": "BanGDream_千圣-暗中观察",
+        "val": "https://i0.hdslb.com/bfs/emote/dbb327bd0954e4c87e5f7164cbdb84dfaaa0806f.png"
+      },
+      {
+        "key": "BanGDream_麻弥-紧张",
+        "val": "https://i0.hdslb.com/bfs/emote/85857ff88c5687390f7350b221ca32f78917de79.png"
+      },
+      {
+        "key": "BanGDream_伊芙-比心",
+        "val": "https://i0.hdslb.com/bfs/emote/bfea91d64260933820c158c9a5598449ce7e496e.png"
+      },
+      {
+        "key": "BanGDream_友希那-满足",
+        "val": "https://i0.hdslb.com/bfs/emote/b99bb3e96666128fd0416aed0322b56605cdbefb.png"
+      },
+      {
+        "key": "BanGDream_纱夜-不高兴",
+        "val": "https://i0.hdslb.com/bfs/emote/6313763434108cfa5363ff69ec55ea9bc6d4207c.png"
+      },
+      {
+        "key": "BanGDream_莉莎-点赞",
+        "val": "https://i0.hdslb.com/bfs/emote/a6877df95cfca266e31780f55bb46f004e4eca7d.png"
+      },
+      {
+        "key": "BanGDream_亚子-打call",
+        "val": "https://i0.hdslb.com/bfs/emote/ef457457f2dafbc94eb8ea32ff2fd14fb4293578.png"
+      },
+      {
+        "key": "BanGDream_燐子-懵",
+        "val": "https://i0.hdslb.com/bfs/emote/7cce70e44d127525979e22be61c42f166855ba19.png"
+      },
+      {
+        "key": "BanGDream_真白-惊慌",
+        "val": "https://i0.hdslb.com/bfs/emote/f08685ca026b4d7ee5ff870302bfe5f031822904.png"
+      },
+      {
+        "key": "BanGDream_透子-心虚",
+        "val": "https://i0.hdslb.com/bfs/emote/35f956e72e56fd471d9ae67fd44a6004afad6984.png"
+      },
+      {
+        "key": "BanGDream_七深-安详",
+        "val": "https://i0.hdslb.com/bfs/emote/50155f97e0b1eb6fa6c357754d3aba6d7e68983b.png"
+      },
+      {
+        "key": "BanGDream_筑紫-不满",
+        "val": "https://i0.hdslb.com/bfs/emote/5bbbe6b3aea2817a1a0b9e5980d2c40fe77f09cf.png"
+      },
+      {
+        "key": "BanGDream_瑠唯-优雅",
+        "val": "https://i0.hdslb.com/bfs/emote/23329f2e167eaffd66c7fab8247e92894b7be5d2.png"
+      },
+      {
+        "key": "BanGDream_LAYER-拽",
+        "val": "https://i0.hdslb.com/bfs/emote/68cf48d15c5cbc53ed35fa162b618800d4e8dc14.png"
+      },
+      {
+        "key": "BanGDream_LOCK-不可以",
+        "val": "https://i0.hdslb.com/bfs/emote/87e548c76890323ac14e1a01fe32992537dc9dc9.png"
+      },
+      {
+        "key": "BanGDream_MASKING-来了",
+        "val": "https://i0.hdslb.com/bfs/emote/25eed3a3b88b3f41a851552e76c87f0efff2ad3a.png"
+      },
+      {
+        "key": "BanGDream_PAREO-太好了",
+        "val": "https://i0.hdslb.com/bfs/emote/747cf06251cdbf295c96c47363cc20d62beeab5e.png"
+      },
+      {
+        "key": "BanGDream_CHU²-阴谋",
+        "val": "https://i0.hdslb.com/bfs/emote/33d795916a36eeee01d6e274f8031d6dcb37799f.png"
+      },
+      {
+        "key": "BanGDream_灯-放松",
+        "val": "https://i0.hdslb.com/bfs/emote/93069611e85fddaca3d94ff730406d4cc69ca8df.png"
+      },
+      {
+        "key": "BanGDream_爱音-不解",
+        "val": "https://i0.hdslb.com/bfs/emote/90c79667d501c0f17e39ddf0bb31a86c73b5123b.png"
+      },
+      {
+        "key": "BanGDream_乐奈-困",
+        "val": "https://i0.hdslb.com/bfs/emote/e72fd308d3266c591f5373b6f89131810a5802c6.png"
+      },
+      {
+        "key": "BanGDream_爽世-微笑",
+        "val": "https://i0.hdslb.com/bfs/emote/232ae96ff8d95a48af34e6260634fb7bc607c48d.png"
+      },
+      {
+        "key": "BanGDream_立希-怒",
+        "val": "https://i0.hdslb.com/bfs/emote/8581ba27e9a4a0947741b8b0be6c07336f6a0ec9.png"
+      }
+    ]
+  }
+]

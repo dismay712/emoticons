@@ -1,0 +1,88 @@
+[
+  {
+    "name": "装扮小姐姐King表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "装扮小姐姐K_ok",
+        "val": "https://i0.hdslb.com/bfs/emote/53ad044496f1fd0f79f2524d109166c07101c984.png"
+      },
+      {
+        "key": "装扮小姐姐K_yeah",
+        "val": "https://i0.hdslb.com/bfs/emote/b2de92cf66355ae7807ef82eea95b2439d0be6aa.png"
+      },
+      {
+        "key": "装扮小姐姐K_哎嘿",
+        "val": "https://i0.hdslb.com/bfs/emote/b9a283a72aeb9fbd4d8365e4a82b18d55185eb65.png"
+      },
+      {
+        "key": "装扮小姐姐K_安静",
+        "val": "https://i0.hdslb.com/bfs/emote/b0ce3fc6c20a1c9d4dbd606858ca46d79e5de7d3.png"
+      },
+      {
+        "key": "装扮小姐姐K_比心",
+        "val": "https://i0.hdslb.com/bfs/emote/7b8f235e8d5571605042f0a365a66626e650e691.png"
+      },
+      {
+        "key": "装扮小姐姐K_沉思",
+        "val": "https://i0.hdslb.com/bfs/emote/5395bb2f1697fb315e0055e17f537dc0c9bd206e.png"
+      },
+      {
+        "key": "装扮小姐姐K_从容不迫",
+        "val": "https://i0.hdslb.com/bfs/emote/6f399bcac3e2ec027c2090dad89ddde4e4dc2da9.png"
+      },
+      {
+        "key": "装扮小姐姐K_呵呵",
+        "val": "https://i0.hdslb.com/bfs/emote/6c34b093b74539e71646b1474242f986b326ed7e.png"
+      },
+      {
+        "key": "装扮小姐姐K_慌张",
+        "val": "https://i0.hdslb.com/bfs/emote/1b09182e0e1857559a6f6b18041a64bc1de158fa.png"
+      },
+      {
+        "key": "装扮小姐姐K_将死",
+        "val": "https://i0.hdslb.com/bfs/emote/b10cd0cb20b1cd94687d8eac0ee41429c266ffe7.png"
+      },
+      {
+        "key": "装扮小姐姐K_哭哭",
+        "val": "https://i0.hdslb.com/bfs/emote/cb4867fd32dec1215daf5c4a5410e67b6b50f57c.png"
+      },
+      {
+        "key": "装扮小姐姐K_来一局",
+        "val": "https://i0.hdslb.com/bfs/emote/301f5923f42d5eba59310f89eee4f7b711843a23.png"
+      },
+      {
+        "key": "装扮小姐姐K_期待",
+        "val": "https://i0.hdslb.com/bfs/emote/13c1ab9d999c3a8a32163188ceb5ef18261b0b0f.png"
+      },
+      {
+        "key": "装扮小姐姐K_撒牌",
+        "val": "https://i0.hdslb.com/bfs/emote/862c849665ab4ab6b49fff578720ef8d943159be.png"
+      },
+      {
+        "key": "装扮小姐姐K_晚安",
+        "val": "https://i0.hdslb.com/bfs/emote/9ca6c9001744c6281dcc4a92e8aaea10e1a2600d.png"
+      },
+      {
+        "key": "装扮小姐姐K_无聊",
+        "val": "https://i0.hdslb.com/bfs/emote/d90f85ea19869b184f69eac0a8e29016424cb9ae.png"
+      },
+      {
+        "key": "装扮小姐姐K_无语",
+        "val": "https://i0.hdslb.com/bfs/emote/45f8924aae904344238b7d14ad63750a9f17e48a.png"
+      },
+      {
+        "key": "装扮小姐姐K_潇洒",
+        "val": "https://i0.hdslb.com/bfs/emote/49850903b727f3386c08e55f17d5c39c9dd1cf8e.png"
+      },
+      {
+        "key": "装扮小姐姐K_一手好牌",
+        "val": "https://i0.hdslb.com/bfs/emote/d0e3249098e28e31d14a7ca0f3bfc34a2b87a6e4.png"
+      },
+      {
+        "key": "装扮小姐姐K_再说一次",
+        "val": "https://i0.hdslb.com/bfs/emote/37e6bd65e5d7dc0634ac83507c6a4b8abde231c0.png"
+      }
+    ]
+  }
+]

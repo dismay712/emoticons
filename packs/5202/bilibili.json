@@ -1,0 +1,44 @@
+[
+  {
+    "name": "相遇天使动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "相遇天使动态_永远",
+        "val": "https://i0.hdslb.com/bfs/emote/a015eb95a2a0f820ed77e13a0dae7367f10538b0.gif"
+      },
+      {
+        "key": "相遇天使动态_爱你",
+        "val": "https://i0.hdslb.com/bfs/emote/7f1169bded1dd4416aaa5063c7e4164545a099b6.gif"
+      },
+      {
+        "key": "相遇天使动态_点赞",
+        "val": "https://i0.hdslb.com/bfs/emote/a121e6db0940d4e4aa69a259b8432b3424822b52.gif"
+      },
+      {
+        "key": "相遇天使动态_好",
+        "val": "https://i0.hdslb.com/bfs/emote/eb1e36c589da9e2a6f62a6eacf1190ef02f988a9.gif"
+      },
+      {
+        "key": "相遇天使动态_抱歉",
+        "val": "https://i0.hdslb.com/bfs/emote/b83ff5459a28e60eb92ff94857de2be9964b8b27.gif"
+      },
+      {
+        "key": "相遇天使动态_永远爱你",
+        "val": "https://i0.hdslb.com/bfs/emote/de133e4479989708562f17225db1a9dbd196436f.gif"
+      },
+      {
+        "key": "相遇天使动态_关我屁事",
+        "val": "https://i0.hdslb.com/bfs/emote/80bc2940f737685d5121151f8774461380678f0e.gif"
+      },
+      {
+        "key": "相遇天使动态_嘤嘤",
+        "val": "https://i0.hdslb.com/bfs/emote/fece24ab559e4b23ad40d0d0d72d969892f41be4.gif"
+      },
+      {
+        "key": "相遇天使动态_太强了",
+        "val": "https://i0.hdslb.com/bfs/emote/82d2973b3516ef9dbda0ad8a79352994571ce176.gif"
+      }
+    ]
+  }
+]

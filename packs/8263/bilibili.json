@@ -1,0 +1,68 @@
+[
+  {
+    "name": "魔女动态表情",
+    "type": "image",
+    "items": [
+      {
+        "key": "魔女动态表情_call",
+        "val": "https://i0.hdslb.com/bfs/garb/602ab75e6b39690f9a6c5e642f47170cd5faad91.gif"
+      },
+      {
+        "key": "魔女动态表情_happy",
+        "val": "https://i0.hdslb.com/bfs/garb/cbdf32070401c64be4b471b428ebb995a055d662.gif"
+      },
+      {
+        "key": "魔女动态表情_委屈",
+        "val": "https://i0.hdslb.com/bfs/garb/0f67bca6a15c6f83edaf6053a9addd89751b9687.gif"
+      },
+      {
+        "key": "魔女动态表情_prpr",
+        "val": "https://i0.hdslb.com/bfs/garb/732c895526d90e927130842e4b346f417c874575.gif"
+      },
+      {
+        "key": "魔女动态表情_mua",
+        "val": "https://i0.hdslb.com/bfs/garb/545677e21e086d922aac2073c15f61da4f7d297d.gif"
+      },
+      {
+        "key": "魔女动态表情_加载",
+        "val": "https://i0.hdslb.com/bfs/garb/932bb6093f051c116b2233d24a3fe72409c8f609.gif"
+      },
+      {
+        "key": "魔女动态表情_嘻嘻",
+        "val": "https://i0.hdslb.com/bfs/garb/128d399aa8108d2fb6332f2fbddafbdeb27ed158.gif"
+      },
+      {
+        "key": "魔女动态表情_牛波一",
+        "val": "https://i0.hdslb.com/bfs/garb/aeef3d1bb4b04445d24532bc7303a5e8354167f6.gif"
+      },
+      {
+        "key": "魔女动态表情_心虚",
+        "val": "https://i0.hdslb.com/bfs/garb/deea283c59efb4c3cbe3f38b703516220208723b.gif"
+      },
+      {
+        "key": "魔女动态表情_给你一拳",
+        "val": "https://i0.hdslb.com/bfs/garb/4d9e2252784662214341e737094986ff0c197e27.gif"
+      },
+      {
+        "key": "魔女动态表情_爱你",
+        "val": "https://i0.hdslb.com/bfs/garb/8beaebc62e318eb39e311c0f0efb011380a5c303.gif"
+      },
+      {
+        "key": "魔女动态表情_拷走",
+        "val": "https://i0.hdslb.com/bfs/garb/37dbcac1d02d786104b90f5d89967e3d415aa3d4.gif"
+      },
+      {
+        "key": "魔女动态表情_晕",
+        "val": "https://i0.hdslb.com/bfs/garb/1448288fabf005656c73b2289cd3b63170dbfa57.gif"
+      },
+      {
+        "key": "魔女动态表情_流汗",
+        "val": "https://i0.hdslb.com/bfs/garb/1692aaebff90948a16aceb45b7df5965bc4f8e34.gif"
+      },
+      {
+        "key": "魔女动态表情_睡觉",
+        "val": "https://i0.hdslb.com/bfs/garb/dbdfb38832e6a4747f976995666e57ac872fbe76.gif"
+      }
+    ]
+  }
+]

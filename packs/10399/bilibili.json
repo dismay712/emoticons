@@ -1,0 +1,32 @@
+[
+  {
+    "name": "毛豆猫补饭版（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_324583689_不吃这套",
+        "val": "https://i0.hdslb.com/bfs/garb/22e85fe1d6206830c384ff8dc670067007750e10.png"
+      },
+      {
+        "key": "UPOWER_324583689_暗中观察",
+        "val": "https://i0.hdslb.com/bfs/garb/8869faa7ff57dee47983e9ea8a365b1f1d3d604d.png"
+      },
+      {
+        "key": "UPOWER_324583689_打你",
+        "val": "https://i0.hdslb.com/bfs/garb/049e65a3a33c22c05970628e8628bd956100bbe3.png"
+      },
+      {
+        "key": "UPOWER_324583689_偷抹眼泪",
+        "val": "https://i0.hdslb.com/bfs/garb/01d5bd6764ce710e890d21a189a5eb0c0eef1d2c.png"
+      },
+      {
+        "key": "UPOWER_324583689_哭",
+        "val": "https://i0.hdslb.com/bfs/garb/3ae835e3bfea6583382f904eb8049d3c9fb898cf.png"
+      },
+      {
+        "key": "UPOWER_324583689_混蛋",
+        "val": "https://i0.hdslb.com/bfs/garb/db507fe2b18cdfa0aff408e4f192c73d8f33cb61.png"
+      }
+    ]
+  }
+]

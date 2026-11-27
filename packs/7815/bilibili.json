@@ -1,0 +1,68 @@
+[
+  {
+    "name": "米塔动态",
+    "type": "image",
+    "items": [
+      {
+        "key": "米塔动态_敲黑板",
+        "val": "https://i0.hdslb.com/bfs/garb/1712f8e8ccb4dc8940339d5b7ff05d8685ffb7cf.gif"
+      },
+      {
+        "key": "米塔动态_抱熊",
+        "val": "https://i0.hdslb.com/bfs/garb/1038f9b9c99355dc5430d66fa0d5af1217b6bfa6.gif"
+      },
+      {
+        "key": "米塔动态_愤怒",
+        "val": "https://i0.hdslb.com/bfs/garb/5d8e7d801e7bc3811947f90ffcfb80b93f062506.gif"
+      },
+      {
+        "key": "米塔动态_响指",
+        "val": "https://i0.hdslb.com/bfs/garb/b2bcac4a0d6c3ef0919750894e8ab077cc6db601.gif"
+      },
+      {
+        "key": "米塔动态_钻电视",
+        "val": "https://i0.hdslb.com/bfs/garb/feda1483cc64a4fff4b62f7434ef46dc538859f9.gif"
+      },
+      {
+        "key": "米塔动态_拔刀",
+        "val": "https://i0.hdslb.com/bfs/garb/a890fddd79a33a109213e3aeb0eecc383f6b54a2.gif"
+      },
+      {
+        "key": "米塔动态_游戏",
+        "val": "https://i0.hdslb.com/bfs/garb/c11f4d741dbdcf5e12d5c62977ccf613d0357a9c.gif"
+      },
+      {
+        "key": "米塔动态_拽",
+        "val": "https://i0.hdslb.com/bfs/garb/899c8fa3dc654cbc361be85966118623f97e7694.gif"
+      },
+      {
+        "key": "米塔动态_红眼",
+        "val": "https://i0.hdslb.com/bfs/garb/efd674874eae46fa6aae760d0c7ae272d2db870f.gif"
+      },
+      {
+        "key": "米塔动态_爱心",
+        "val": "https://i0.hdslb.com/bfs/garb/b52f88e08fd8f80b1256746b20dae942d6394d9c.gif"
+      },
+      {
+        "key": "米塔动态_抓",
+        "val": "https://i0.hdslb.com/bfs/garb/5aae87ed84edef5030f3773c0164d695f7b99563.gif"
+      },
+      {
+        "key": "米塔动态_嘘",
+        "val": "https://i0.hdslb.com/bfs/garb/efe59a1c9af1e19b01f04007217d15cbda43d536.gif"
+      },
+      {
+        "key": "米塔动态_呆",
+        "val": "https://i0.hdslb.com/bfs/garb/f6d045dc6f898d17c5ebd7f787bb3ec2b1065063.gif"
+      },
+      {
+        "key": "米塔动态_睡",
+        "val": "https://i0.hdslb.com/bfs/garb/0579928bd67219c0e52b9e69fc94d84d07a894bb.gif"
+      },
+      {
+        "key": "米塔动态_挥手",
+        "val": "https://i0.hdslb.com/bfs/garb/7ed45fb7792c5e1f6ac56bed1611031e5ee9e734.gif"
+      }
+    ]
+  }
+]

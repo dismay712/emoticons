@@ -1,0 +1,88 @@
+[
+  {
+    "name": "灯果·专属表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "灯果_专属表情包_宕机",
+        "val": "https://i0.hdslb.com/bfs/garb/cdff83f796109885f4df27911147305b821cd024.png"
+      },
+      {
+        "key": "灯果_专属表情包_啊这_",
+        "val": "https://i0.hdslb.com/bfs/garb/3578654dfdba49f5c2dd0d6362047d901a07aa17.png"
+      },
+      {
+        "key": "灯果_专属表情包_看穿一切",
+        "val": "https://i0.hdslb.com/bfs/garb/f3774b2eb4ce7a9ab8985a122320c03d768d7d21.png"
+      },
+      {
+        "key": "灯果_专属表情包_喜欢",
+        "val": "https://i0.hdslb.com/bfs/garb/d02803360591f0fefb19e0b20dac9cadb0278f82.png"
+      },
+      {
+        "key": "灯果_专属表情包_赞",
+        "val": "https://i0.hdslb.com/bfs/garb/87fe6c4bdf6a42c2e01ba16d01a4af7af3b7479b.png"
+      },
+      {
+        "key": "灯果_专属表情包_拜托",
+        "val": "https://i0.hdslb.com/bfs/garb/aeeb5f8f3f4df9739715a635dab747da91534aad.png"
+      },
+      {
+        "key": "灯果_专属表情包_emmm",
+        "val": "https://i0.hdslb.com/bfs/garb/d82cb57725784f0c396889a4cb4d54d81a409dd6.png"
+      },
+      {
+        "key": "灯果_专属表情包_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/e0467f2b11c400d27624fd337b0943344dbb2710.png"
+      },
+      {
+        "key": "灯果_专属表情包_哼哼_",
+        "val": "https://i0.hdslb.com/bfs/garb/1c8fa8c13156b0e31dcc007773d6f69d84026150.png"
+      },
+      {
+        "key": "灯果_专属表情包_诶嘿",
+        "val": "https://i0.hdslb.com/bfs/garb/3cef469fb71c645d040b3977b15bbc5b465a3717.png"
+      },
+      {
+        "key": "灯果_专属表情包_翻脸",
+        "val": "https://i0.hdslb.com/bfs/garb/0a52f4db1101cca9e9ba4303406f5f3f85ba1470.png"
+      },
+      {
+        "key": "灯果_专属表情包_kiss",
+        "val": "https://i0.hdslb.com/bfs/garb/732c6712b4e6c796b7f4616a7f39f1baf5560891.png"
+      },
+      {
+        "key": "灯果_专属表情包_power",
+        "val": "https://i0.hdslb.com/bfs/garb/c90e82c9af01830c72540838b21bc50fa12f29c0.png"
+      },
+      {
+        "key": "灯果_专属表情包_ok",
+        "val": "https://i0.hdslb.com/bfs/garb/d07d2a0c8f2303038083525fa7b9cf35f5e50384.png"
+      },
+      {
+        "key": "灯果_专属表情包__",
+        "val": "https://i0.hdslb.com/bfs/garb/fd96830cca7ef9bae26b31de6f7dece6d0232bc2.png"
+      },
+      {
+        "key": "灯果_专属表情包_收到",
+        "val": "https://i0.hdslb.com/bfs/garb/b8e14dba44e2cc01aa81c6908c97298fc0707a65.png"
+      },
+      {
+        "key": "灯果_专属表情包_呜呜",
+        "val": "https://i0.hdslb.com/bfs/garb/d3de2961ef5f86bae524aa6e307bb918ce19faea.png"
+      },
+      {
+        "key": "灯果_专属表情包_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/b20862c23803a4da1c6ae3cff676feac768c6e95.png"
+      },
+      {
+        "key": "灯果_专属表情包_干杯",
+        "val": "https://i0.hdslb.com/bfs/garb/c0526324d64cd2d72f170876ec86e85c2410cbee.png"
+      },
+      {
+        "key": "灯果_专属表情包_暗中观察",
+        "val": "https://i0.hdslb.com/bfs/garb/46bdb4c74e9a74e6e1334314a11d5032ef46408f.png"
+      }
+    ]
+  }
+]

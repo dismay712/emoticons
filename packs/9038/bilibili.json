@@ -1,0 +1,56 @@
+[
+  {
+    "name": "美味花蘑菇（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_14327878_猫猫菇",
+        "val": "https://i0.hdslb.com/bfs/garb/5e426469bff5876f305fe004085ded5b83d668ed.png"
+      },
+      {
+        "key": "UPOWER_14327878_心虚菇",
+        "val": "https://i0.hdslb.com/bfs/garb/58f934b99146ccefd2cdd291a265916423d2adc6.png"
+      },
+      {
+        "key": "UPOWER_14327878_困困菇",
+        "val": "https://i0.hdslb.com/bfs/garb/f3d28ea1692cc6182616d1e6a5e55b75fb91f912.png"
+      },
+      {
+        "key": "UPOWER_14327878_开心菇",
+        "val": "https://i0.hdslb.com/bfs/garb/bdd4022a981cd39675eaf7d6a1a23e60f8878e6c.png"
+      },
+      {
+        "key": "UPOWER_14327878_礼物菇",
+        "val": "https://i0.hdslb.com/bfs/garb/0d43ebc63c148bd3cfea1d8e991dca1ab7b20d9f.png"
+      },
+      {
+        "key": "UPOWER_14327878_yes",
+        "val": "https://i0.hdslb.com/bfs/garb/c82055544c648f701bf4ab0cd777de0836a1cd3d.png"
+      },
+      {
+        "key": "UPOWER_14327878_no",
+        "val": "https://i0.hdslb.com/bfs/garb/2d3463e20a3f8da7f2d19b12c9834a878984c8dc.png"
+      },
+      {
+        "key": "UPOWER_14327878_我要闹了",
+        "val": "https://i0.hdslb.com/bfs/garb/5c6e8a1fdc1bd497adae3329bc6022380d8cc583.png"
+      },
+      {
+        "key": "UPOWER_14327878_坏笑",
+        "val": "https://i0.hdslb.com/bfs/garb/207e3182e433417aeebf6c2af05ba963eb6faea8.png"
+      },
+      {
+        "key": "UPOWER_14327878_红包来了",
+        "val": "https://i0.hdslb.com/bfs/garb/79c4e981551bd0ba6959bef6f38161fcb77ce439.png"
+      },
+      {
+        "key": "UPOWER_14327878_芝士球",
+        "val": "https://i0.hdslb.com/bfs/garb/e8dfa88f64eb2f3eff390f2ff32abe5314212639.png"
+      },
+      {
+        "key": "UPOWER_14327878_良子菇",
+        "val": "https://i0.hdslb.com/bfs/garb/b50f41f46de5399893bc2a829bbb10184e631860.png"
+      }
+    ]
+  }
+]

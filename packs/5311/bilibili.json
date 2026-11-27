@@ -1,0 +1,44 @@
+[
+  {
+    "name": "生之如舟_（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_12999007_爆",
+        "val": "https://i0.hdslb.com/bfs/garb/302a76f62be8911f9cd5868f3dfd88dbe2c79da4.png"
+      },
+      {
+        "key": "UPOWER_12999007_给我",
+        "val": "https://i0.hdslb.com/bfs/garb/0715f1d0d288be6f36ffb5f6919799fc2ffc5c7d.png"
+      },
+      {
+        "key": "UPOWER_12999007_好耶",
+        "val": "https://i0.hdslb.com/bfs/garb/f72bad15568dad4028e6323d0aff867135deccf5.png"
+      },
+      {
+        "key": "UPOWER_12999007_流汗",
+        "val": "https://i0.hdslb.com/bfs/garb/25ae5be739229cff2eca8671b1f44f4b8341ed64.png"
+      },
+      {
+        "key": "UPOWER_12999007_顶瓜瓜",
+        "val": "https://i0.hdslb.com/bfs/garb/45683d67a1086cc8ba60a2396a97f0009b9db7ca.png"
+      },
+      {
+        "key": "UPOWER_12999007_喜报",
+        "val": "https://i0.hdslb.com/bfs/garb/d83791babfa3bf6726e2e3c249d25aff4417669c.png"
+      },
+      {
+        "key": "UPOWER_12999007_震撼",
+        "val": "https://i0.hdslb.com/bfs/garb/e0ab7c04e61886b3b222f40cdecad330113294ba.png"
+      },
+      {
+        "key": "UPOWER_12999007_致敬",
+        "val": "https://i0.hdslb.com/bfs/garb/f5f1887644cd49a0952125d160d00604fd046e6d.png"
+      },
+      {
+        "key": "UPOWER_12999007_装机",
+        "val": "https://i0.hdslb.com/bfs/garb/769a3fd1c1675be3c8b403769e922153a89879d8.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "name": "2233木偶",
+    "type": "image",
+    "items": [
+      {
+        "key": "2233木偶_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/df2577f0b8789f578870bced646b81c1dc759735.png"
+      },
+      {
+        "key": "2233木偶_问号",
+        "val": "https://i0.hdslb.com/bfs/emote/1702825b87eb8ef93c202921163106dac79040db.png"
+      },
+      {
+        "key": "2233木偶_阴险",
+        "val": "https://i0.hdslb.com/bfs/emote/c1c29f666f5faf3940de1e431bdbbe276406a88f.png"
+      },
+      {
+        "key": "2233木偶_诶嘿",
+        "val": "https://i0.hdslb.com/bfs/emote/b44f017a23440169646991282c6274527cfde3bf.png"
+      },
+      {
+        "key": "2233木偶_展示",
+        "val": "https://i0.hdslb.com/bfs/emote/3df41927152f0969d955190e42a7de639f768af5.png"
+      },
+      {
+        "key": "2233木偶_抱住",
+        "val": "https://i0.hdslb.com/bfs/emote/42fdbc554afbad54de06be176d4de32e07ddccea.png"
+      },
+      {
+        "key": "2233木偶_你好",
+        "val": "https://i0.hdslb.com/bfs/emote/ea3d5cbd7f6a31f66901cc977b054d2e94269d76.png"
+      },
+      {
+        "key": "2233木偶_打哈欠",
+        "val": "https://i0.hdslb.com/bfs/emote/b8a3a98211f4d79142a0d287193aa6f6188db77b.png"
+      },
+      {
+        "key": "2233木偶_呜",
+        "val": "https://i0.hdslb.com/bfs/emote/227d7784cdc24bca964233808cab1d560872df7e.png"
+      },
+      {
+        "key": "2233木偶_惊讶",
+        "val": "https://i0.hdslb.com/bfs/emote/82cbd6708b8023f6836fdee18679fddfae997939.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "豆泥餐厅动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "豆泥餐厅动态表情包_吃面",
+        "val": "https://i0.hdslb.com/bfs/emote/b0a7158e45a424d21bee52e116cc2485b1d55c3d.gif"
+      },
+      {
+        "key": "豆泥餐厅动态表情包_洗地",
+        "val": "https://i0.hdslb.com/bfs/emote/74ff1647e26dd9719c16c6e3623875f803f75f5f.gif"
+      },
+      {
+        "key": "豆泥餐厅动态表情包_饿",
+        "val": "https://i0.hdslb.com/bfs/emote/f2625d8cb2b129f597154e42aab001505abe9b1c.gif"
+      },
+      {
+        "key": "豆泥餐厅动态表情包_灵光一闪",
+        "val": "https://i0.hdslb.com/bfs/emote/3737b7ac4a16aa2a08e4085886663ced470c0781.gif"
+      },
+      {
+        "key": "豆泥餐厅动态表情包_花花",
+        "val": "https://i0.hdslb.com/bfs/emote/8f4524122f7662099cade5baaf2ac6cc7fbbcfc1.gif"
+      },
+      {
+        "key": "豆泥餐厅动态表情包_嘬嘬",
+        "val": "https://i0.hdslb.com/bfs/emote/2e1633dff90f574dc296be0043ebf1eef029b77a.gif"
+      },
+      {
+        "key": "豆泥餐厅动态表情包_偷薯条",
+        "val": "https://i0.hdslb.com/bfs/emote/68b6e6cb792eba60a8301ab17e199b1c89c0af26.gif"
+      },
+      {
+        "key": "豆泥餐厅动态表情包_爱你",
+        "val": "https://i0.hdslb.com/bfs/emote/ab12a0aa10a9de4eeac78eab75f2ebb289e8b7b8.gif"
+      },
+      {
+        "key": "豆泥餐厅动态表情包_给泥币",
+        "val": "https://i0.hdslb.com/bfs/emote/679fc9ca16c76575d2656128b3e7cabafe524aa3.gif"
+      }
+    ]
+  }
+]

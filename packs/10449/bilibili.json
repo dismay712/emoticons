@@ -1,0 +1,32 @@
+[
+  {
+    "name": "南瓜33表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "南瓜33表情包_捣蛋",
+        "val": "https://i0.hdslb.com/bfs/garb/a8116fbaa49a434e9174f3ea06cbfe23097e22d1.png"
+      },
+      {
+        "key": "南瓜33表情包_要糖",
+        "val": "https://i0.hdslb.com/bfs/garb/edb810406f0c718c4ab39bd24be861e2ed00b297.png"
+      },
+      {
+        "key": "南瓜33表情包_哼",
+        "val": "https://i0.hdslb.com/bfs/garb/7273a10f68a9ccb2b8b41e2a84b4fbf282c906c8.png"
+      },
+      {
+        "key": "南瓜33表情包_困了",
+        "val": "https://i0.hdslb.com/bfs/garb/63bf77e047276e58e293e07cd70d272992a9ba96.png"
+      },
+      {
+        "key": "南瓜33表情包_飞走啦",
+        "val": "https://i0.hdslb.com/bfs/garb/da3f3d1da9e150c2653d1e21778d3b8a46c812e3.png"
+      },
+      {
+        "key": "南瓜33表情包_么么",
+        "val": "https://i0.hdslb.com/bfs/garb/87566bb65707f38d25e3e855c2d5771b422db43b.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "烯神动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "烯神动态表情包_打call",
+        "val": "https://i0.hdslb.com/bfs/garb/item/0bc8a4684ca5cf5d67f5a049c7343b359e4c4718.gif"
+      },
+      {
+        "key": "烯神动态表情包_我爱你",
+        "val": "https://i0.hdslb.com/bfs/garb/item/2c6b838199cb8411165e5b6762ccf5eb38bc5b2a.gif"
+      },
+      {
+        "key": "烯神动态表情包_哼",
+        "val": "https://i0.hdslb.com/bfs/garb/item/37fe779f386a6dba5aee43c8210aac09eefa10d2.gif"
+      },
+      {
+        "key": "烯神动态表情包_摸摸头",
+        "val": "https://i0.hdslb.com/bfs/garb/item/4efdbcae7983ea99726cb42b6cb776337632ed55.gif"
+      },
+      {
+        "key": "烯神动态表情包_捏捏",
+        "val": "https://i0.hdslb.com/bfs/garb/item/11e2d2ece7797ffaf8c8f52d0a1c58f31a6af353.gif"
+      },
+      {
+        "key": "烯神动态表情包_臭臭的",
+        "val": "https://i0.hdslb.com/bfs/garb/item/5c0642f87f9be78cbf87f349e083c1db93da78e0.gif"
+      },
+      {
+        "key": "烯神动态表情包_闻闻",
+        "val": "https://i0.hdslb.com/bfs/garb/item/1004128b57341359593572fa61a17672c846e577.gif"
+      },
+      {
+        "key": "烯神动态表情包_打电动",
+        "val": "https://i0.hdslb.com/bfs/garb/item/c80bde922ded20f58c7edb733179b08afef2dba1.gif"
+      },
+      {
+        "key": "烯神动态表情包_赶ddl",
+        "val": "https://i0.hdslb.com/bfs/garb/item/427d90d6b8b467a4d44adcd322286ed958c2367f.gif"
+      }
+    ]
+  }
+]

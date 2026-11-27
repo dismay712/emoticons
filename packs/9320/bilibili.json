@@ -1,0 +1,68 @@
+[
+  {
+    "name": "蛋糕甜心",
+    "type": "image",
+    "items": [
+      {
+        "key": "蛋糕甜心_疑惑",
+        "val": "https://i0.hdslb.com/bfs/garb/434bdc8e5464f5b97603e8df333a6a83da9a68c2.png"
+      },
+      {
+        "key": "蛋糕甜心_哭哭",
+        "val": "https://i0.hdslb.com/bfs/garb/1eaa8e3a77817b5e3132e3ba10c2bd2c0751bed1.png"
+      },
+      {
+        "key": "蛋糕甜心_泪",
+        "val": "https://i0.hdslb.com/bfs/garb/2537a9e7f3fedece224003104159d55cfc8ac298.png"
+      },
+      {
+        "key": "蛋糕甜心_害羞",
+        "val": "https://i0.hdslb.com/bfs/garb/97aa8d5baf4e94af2cd142d49094c86d08d52fd6.png"
+      },
+      {
+        "key": "蛋糕甜心_问号",
+        "val": "https://i0.hdslb.com/bfs/garb/7cd931565ddfdd81af16dd6cebcdc817a70d6f4e.png"
+      },
+      {
+        "key": "蛋糕甜心_惊讶",
+        "val": "https://i0.hdslb.com/bfs/garb/5512eb3d8c24954485070a42d65afd68795adb35.png"
+      },
+      {
+        "key": "蛋糕甜心_点赞",
+        "val": "https://i0.hdslb.com/bfs/garb/ca5243611f80afc8182820afd28cd443b818ae4a.png"
+      },
+      {
+        "key": "蛋糕甜心_收藏",
+        "val": "https://i0.hdslb.com/bfs/garb/fef365742414996607c9fb3d2e7e4a279aefbdf3.png"
+      },
+      {
+        "key": "蛋糕甜心_投币",
+        "val": "https://i0.hdslb.com/bfs/garb/8b5db978c72632efe764bf102362a116eaeeefa4.png"
+      },
+      {
+        "key": "蛋糕甜心_心虚",
+        "val": "https://i0.hdslb.com/bfs/garb/d464244d97aea3116fc356a87416b17731683794.png"
+      },
+      {
+        "key": "蛋糕甜心_庆祝",
+        "val": "https://i0.hdslb.com/bfs/garb/27e1d717374a6dd798a682198f9dfc91d7ac3089.png"
+      },
+      {
+        "key": "蛋糕甜心_悲伤",
+        "val": "https://i0.hdslb.com/bfs/garb/e3b57b1a1a928a7af30885ef34919632526bce8e.png"
+      },
+      {
+        "key": "蛋糕甜心_困",
+        "val": "https://i0.hdslb.com/bfs/garb/af3a86794cd115d56933d74ec4a6f3eb6386b066.png"
+      },
+      {
+        "key": "蛋糕甜心_贴贴",
+        "val": "https://i0.hdslb.com/bfs/garb/bba1b3d3e7a77be732e1a2b9ef66fb0e438d5ccd.png"
+      },
+      {
+        "key": "蛋糕甜心_好耶",
+        "val": "https://i0.hdslb.com/bfs/garb/b046831a6a303b933e56b0e35be14a3f922fa23e.png"
+      }
+    ]
+  }
+]

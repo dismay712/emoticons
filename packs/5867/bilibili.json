@@ -1,0 +1,36 @@
+[
+  {
+    "name": "寒冰战士动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "寒冰战士_正面",
+        "val": "https://i0.hdslb.com/bfs/emote/0afc68045f5fb12ac9606033dca21d6314c711ee.gif"
+      },
+      {
+        "key": "寒冰战士_战斗准备",
+        "val": "https://i0.hdslb.com/bfs/emote/be22a104e528b80f73888b76c96dab7a51622368.gif"
+      },
+      {
+        "key": "寒冰战士_激光发射",
+        "val": "https://i0.hdslb.com/bfs/emote/5ce1eba70d1d371c153edb5a4e3396e21c30d700.gif"
+      },
+      {
+        "key": "寒冰战士_战术思考",
+        "val": "https://i0.hdslb.com/bfs/emote/b8b6428c115f951ad085f8c9125e13c33b89d6ad.gif"
+      },
+      {
+        "key": "寒冰战士_紧急撤退",
+        "val": "https://i0.hdslb.com/bfs/emote/37057557555dee573474215e29d4119fe11aaf98.gif"
+      },
+      {
+        "key": "寒冰战士_冷静指挥",
+        "val": "https://i0.hdslb.com/bfs/emote/5ee0bb87c6f2b178bd1707248dcb7fd8d5bcc457.gif"
+      },
+      {
+        "key": "寒冰战士_胜利欢呼",
+        "val": "https://i0.hdslb.com/bfs/emote/45630ba9ba74692a21377a21b27c32e7b7e5f982.gif"
+      }
+    ]
+  }
+]

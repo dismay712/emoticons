@@ -1,0 +1,68 @@
+[
+  {
+    "name": "天气小象 小巴",
+    "type": "image",
+    "items": [
+      {
+        "key": "天气小象_小巴_晴",
+        "val": "https://i0.hdslb.com/bfs/garb/569ef22dc4ad7b4049bd9b3fae9c166f55fd28ad.png"
+      },
+      {
+        "key": "天气小象_小巴_夜",
+        "val": "https://i0.hdslb.com/bfs/garb/b1bf2df2c4b1869fd69654dd9cd583c51134c7cc.png"
+      },
+      {
+        "key": "天气小象_小巴_阴",
+        "val": "https://i0.hdslb.com/bfs/garb/9d89ffa113157b63715b9c437b95f500eb28f835.png"
+      },
+      {
+        "key": "天气小象_小巴_多云",
+        "val": "https://i0.hdslb.com/bfs/garb/a5007e02efc77e69e227eb5fe70fedf59296ec8c.png"
+      },
+      {
+        "key": "天气小象_小巴_雷雨",
+        "val": "https://i0.hdslb.com/bfs/garb/0603e1915961eccb56d4e282fbc1342f5ff081ca.png"
+      },
+      {
+        "key": "天气小象_小巴_雨",
+        "val": "https://i0.hdslb.com/bfs/garb/22e9fbc31fee36d00bbf091235e6762c77fa4875.png"
+      },
+      {
+        "key": "天气小象_小巴_晴夜",
+        "val": "https://i0.hdslb.com/bfs/garb/cc070668946e1a64378182af346a12bcee9599e9.png"
+      },
+      {
+        "key": "天气小象_小巴_彩虹",
+        "val": "https://i0.hdslb.com/bfs/garb/9fdd664228dc93ff35d54ce39bf3d658105b8b21.png"
+      },
+      {
+        "key": "天气小象_小巴_sad",
+        "val": "https://i0.hdslb.com/bfs/garb/c53360293261604ee58158c42dd7670d6923c210.png"
+      },
+      {
+        "key": "天气小象_小巴_堆雪人",
+        "val": "https://i0.hdslb.com/bfs/garb/5b44f898470202c687def65b335faf5ffabe4065.png"
+      },
+      {
+        "key": "天气小象_小巴_大风",
+        "val": "https://i0.hdslb.com/bfs/garb/57cb575f2ddab801e00a7576ce9f5bd8c41b42b0.png"
+      },
+      {
+        "key": "天气小象_小巴_踩水",
+        "val": "https://i0.hdslb.com/bfs/garb/c877341c77a15c3a971242d6c05a1bb5018b976a.png"
+      },
+      {
+        "key": "天气小象_小巴_晒太阳",
+        "val": "https://i0.hdslb.com/bfs/garb/6e9e74254aa66fd09aad52f7a9ded14c5a1d95a7.png"
+      },
+      {
+        "key": "天气小象_小巴_遮雨",
+        "val": "https://i0.hdslb.com/bfs/garb/a8aac61306b6daa9832326c58f75bdd3a2e3b2df.png"
+      },
+      {
+        "key": "天气小象_小巴_流星",
+        "val": "https://i0.hdslb.com/bfs/garb/340bf53c73f5fe87e6c68f82d1eedafc9491c542.png"
+      }
+    ]
+  }
+]

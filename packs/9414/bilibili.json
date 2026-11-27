@@ -1,0 +1,68 @@
+[
+  {
+    "name": "晴雨伞小猫",
+    "type": "image",
+    "items": [
+      {
+        "key": "晴雨伞小猫_喜欢",
+        "val": "https://i0.hdslb.com/bfs/garb/55feab47c1416f0d57ed878b973a9068569ce17e.png"
+      },
+      {
+        "key": "晴雨伞小猫_可怜",
+        "val": "https://i0.hdslb.com/bfs/garb/ee7587ca906bcae5324d666e512c8e540e02d264.png"
+      },
+      {
+        "key": "晴雨伞小猫_叼花",
+        "val": "https://i0.hdslb.com/bfs/garb/c16c1b56eaf5747994357d5c69f53e4266915df4.png"
+      },
+      {
+        "key": "晴雨伞小猫_汗",
+        "val": "https://i0.hdslb.com/bfs/garb/eea7b7feebd8b96feebb684dce5f53547849180d.png"
+      },
+      {
+        "key": "晴雨伞小猫_太阳",
+        "val": "https://i0.hdslb.com/bfs/garb/a0d61a38d52173a319d52499908f392a3bb2e679.png"
+      },
+      {
+        "key": "晴雨伞小猫_宕机",
+        "val": "https://i0.hdslb.com/bfs/garb/ccfb7b03cd521b2bb5a9f7f081c77ab08f0b8e59.png"
+      },
+      {
+        "key": "晴雨伞小猫_震惊",
+        "val": "https://i0.hdslb.com/bfs/garb/6a17fb278e0cadf4ed1b219f7b2b1f0c75bf53b3.png"
+      },
+      {
+        "key": "晴雨伞小猫_哭泣",
+        "val": "https://i0.hdslb.com/bfs/garb/0fa54119b2eedfe829a092f47de1bfd398d03c43.png"
+      },
+      {
+        "key": "晴雨伞小猫_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/1df58fef24f56a877942c0bb8d614e91246caf3b.png"
+      },
+      {
+        "key": "晴雨伞小猫_下雨",
+        "val": "https://i0.hdslb.com/bfs/garb/54063b9106dca0a9a46ba471916d9140a3639cd7.png"
+      },
+      {
+        "key": "晴雨伞小猫_探头",
+        "val": "https://i0.hdslb.com/bfs/garb/83759bc1f1c7b0e5a9e32a68f78c9416f1289a6c.png"
+      },
+      {
+        "key": "晴雨伞小猫_趴地板",
+        "val": "https://i0.hdslb.com/bfs/garb/b7974c7b641d986aed53d3731e5128dc6ad922bd.png"
+      },
+      {
+        "key": "晴雨伞小猫_贴贴",
+        "val": "https://i0.hdslb.com/bfs/garb/b33580c296c99cb3ed50a4241c32f7702a72ca76.png"
+      },
+      {
+        "key": "晴雨伞小猫_晾干",
+        "val": "https://i0.hdslb.com/bfs/garb/e5a9714d9d8eae624ce972749e9454792a170331.png"
+      },
+      {
+        "key": "晴雨伞小猫_晴雨伞",
+        "val": "https://i0.hdslb.com/bfs/garb/6e44b50e698309cca582aa3d6c6aaca26ad2a970.png"
+      }
+    ]
+  }
+]

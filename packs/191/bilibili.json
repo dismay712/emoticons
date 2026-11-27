@@ -1,0 +1,68 @@
+[
+  {
+    "name": "希萝Hiiro",
+    "type": "image",
+    "items": [
+      {
+        "key": "Hiiro_Hii皮笑脸",
+        "val": "https://i0.hdslb.com/bfs/emote/5c6276afd4df1a02af0c95ad4f807c497dbb8595.png"
+      },
+      {
+        "key": "Hiiro_wink",
+        "val": "https://i0.hdslb.com/bfs/emote/100b6f3429dffbea01d041647e07a8746ec45bf5.png"
+      },
+      {
+        "key": "Hiiro_傲娇",
+        "val": "https://i0.hdslb.com/bfs/emote/8fa7e6ffc5595c42a09f5f28536da176a55e3dcd.png"
+      },
+      {
+        "key": "Hiiro_饿了",
+        "val": "https://i0.hdslb.com/bfs/emote/d6190a4d3278d8cb0400e4017572ca17dc95ac55.png"
+      },
+      {
+        "key": "Hiiro_感谢",
+        "val": "https://i0.hdslb.com/bfs/emote/5c8a0a1ce152ad4de9b091efc8a6cb9fb498e4f8.png"
+      },
+      {
+        "key": "Hiiro_害羞",
+        "val": "https://i0.hdslb.com/bfs/emote/7f304fe4c781a2da1dc35d7d1b031f14b8b8631b.png"
+      },
+      {
+        "key": "Hiiro_可爱",
+        "val": "https://i0.hdslb.com/bfs/emote/3fb98917c30d878e96b077079a29c57c406110a4.png"
+      },
+      {
+        "key": "Hiiro_哭笑不得",
+        "val": "https://i0.hdslb.com/bfs/emote/f3ee8f1092c2322786b7a777da5fd7ed77c5af58.png"
+      },
+      {
+        "key": "Hiiro_泪目",
+        "val": "https://i0.hdslb.com/bfs/emote/4a604ac0ae729b6ce540327a7121f095e42d0b54.png"
+      },
+      {
+        "key": "Hiiro_亲亲",
+        "val": "https://i0.hdslb.com/bfs/emote/0b54433d978f51a7031a965f2981832129eb8ef5.png"
+      },
+      {
+        "key": "Hiiro_烧开水",
+        "val": "https://i0.hdslb.com/bfs/emote/53c29d3ce7fb7c0f98e040667e47adb57155cc3d.png"
+      },
+      {
+        "key": "Hiiro_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/17e4595799ba8952f12ed8f4b290813dfd4ae67a.png"
+      },
+      {
+        "key": "Hiiro_王牛奶",
+        "val": "https://i0.hdslb.com/bfs/emote/5fdeb7de9be166a7bc4ed43cca33e98e8cfd1698.png"
+      },
+      {
+        "key": "Hiiro_王酸奶",
+        "val": "https://i0.hdslb.com/bfs/emote/e220c868856ea2b036fa9751b8de12985f968814.png"
+      },
+      {
+        "key": "Hiiro_装酷",
+        "val": "https://i0.hdslb.com/bfs/emote/14193deff0390a77423a51523bb4bb5e54db3a2d.png"
+      }
+    ]
+  }
+]

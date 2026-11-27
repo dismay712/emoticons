@@ -1,0 +1,48 @@
+[
+  {
+    "name": "游艇",
+    "type": "image",
+    "items": [
+      {
+        "key": "游艇_挥手",
+        "val": "https://i0.hdslb.com/bfs/garb/item/5ba7c33290b3c8a2ca97a44e4139aee8ec617ef7.png"
+      },
+      {
+        "key": "游艇_冲浪",
+        "val": "https://i0.hdslb.com/bfs/garb/item/3404eff232010557646cc3b1fd7adb3866cadbf1.png"
+      },
+      {
+        "key": "游艇_走好不送",
+        "val": "https://i0.hdslb.com/bfs/garb/item/4cebf2faac97b9a109ed9e575dde23834866bd77.png"
+      },
+      {
+        "key": "游艇_睡着了",
+        "val": "https://i0.hdslb.com/bfs/garb/item/549a7f85ad354db6c3293968e36fcf5e963f6d34.png"
+      },
+      {
+        "key": "游艇_沮丧",
+        "val": "https://i0.hdslb.com/bfs/garb/item/776177dc490515f72a9832e7311955b549867883.png"
+      },
+      {
+        "key": "游艇_启航",
+        "val": "https://i0.hdslb.com/bfs/garb/item/048fe4449ad5765bbc5418662ea5fdae3b29fc1d.png"
+      },
+      {
+        "key": "游艇_歪瑞古德",
+        "val": "https://i0.hdslb.com/bfs/garb/item/74970b512eb6b666c80e649727753bdbad72a954.png"
+      },
+      {
+        "key": "游艇_咻",
+        "val": "https://i0.hdslb.com/bfs/garb/item/6812b76e0d9dc16ef91ecefa512708e6df6d4e8d.png"
+      },
+      {
+        "key": "游艇_度假",
+        "val": "https://i0.hdslb.com/bfs/garb/item/13bb6fa8325d7b0d25123436ca0cb8ca28efffd3.png"
+      },
+      {
+        "key": "游艇_委屈",
+        "val": "https://i0.hdslb.com/bfs/garb/item/f436b1bc35b7b22fcbc1c6ada88348f3b7df76c4.png"
+      }
+    ]
+  }
+]

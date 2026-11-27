@@ -1,0 +1,32 @@
+[
+  {
+    "name": "秋游33动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "秋游33动态表情包_荡秋千",
+        "val": "https://i0.hdslb.com/bfs/emote/004d0e4a9f7a1f64aeeaadc55ed159f6f46463b4.gif"
+      },
+      {
+        "key": "秋游33动态表情包_吃柿子",
+        "val": "https://i0.hdslb.com/bfs/emote/6f900b49a1cfa40f4d172b0bd2ff6dd20ba03650.gif"
+      },
+      {
+        "key": "秋游33动态表情包_赏红叶",
+        "val": "https://i0.hdslb.com/bfs/emote/3a406545dd89e54f52b69146d1e071b1041fab06.gif"
+      },
+      {
+        "key": "秋游33动态表情包_寒冷",
+        "val": "https://i0.hdslb.com/bfs/emote/471668115c4a9d496adaf17ed21406befef99a00.gif"
+      },
+      {
+        "key": "秋游33动态表情包_睡觉",
+        "val": "https://i0.hdslb.com/bfs/emote/44ac4a9287a2928a12da82b3e06d463edb59f68e.gif"
+      },
+      {
+        "key": "秋游33动态表情包_拾栗",
+        "val": "https://i0.hdslb.com/bfs/emote/057f0e4d634090843ff52cf591fa1350aa7ef4bb.gif"
+      }
+    ]
+  }
+]

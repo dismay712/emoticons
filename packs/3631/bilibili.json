@@ -1,0 +1,68 @@
+[
+  {
+    "name": "星座指示-白羊座",
+    "type": "image",
+    "items": [
+      {
+        "key": "星座指示-白羊座_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/9abcb2ae2175643c70271384ad272c211a76e452.png"
+      },
+      {
+        "key": "星座指示-白羊座_紧张",
+        "val": "https://i0.hdslb.com/bfs/garb/1fc59ef5a9effdc752c1dff5efc78adde69d64f1.png"
+      },
+      {
+        "key": "星座指示-白羊座_冲啊",
+        "val": "https://i0.hdslb.com/bfs/garb/3a31f38cdc378fcd6849f3c79687c62aade001ce.png"
+      },
+      {
+        "key": "星座指示-白羊座_昏噜",
+        "val": "https://i0.hdslb.com/bfs/garb/475481930d9c8ca3510d01d865755dee78d67d7e.png"
+      },
+      {
+        "key": "星座指示-白羊座_我撞_",
+        "val": "https://i0.hdslb.com/bfs/garb/81581d7e9ee543f66f6e63ccc175c5da75cc2604.png"
+      },
+      {
+        "key": "星座指示-白羊座_下落",
+        "val": "https://i0.hdslb.com/bfs/garb/a7ece108da3eecd8a6fe2f7b4bba7eaf5d0a45d6.png"
+      },
+      {
+        "key": "星座指示-白羊座_疑惑",
+        "val": "https://i0.hdslb.com/bfs/garb/a0145e54c7c4ec284cc4fb0a930759f1918ef9ba.png"
+      },
+      {
+        "key": "星座指示-白羊座_亲一口",
+        "val": "https://i0.hdslb.com/bfs/garb/63ca8c255b86350856583b20914b9316d790b761.png"
+      },
+      {
+        "key": "星座指示-白羊座_想象",
+        "val": "https://i0.hdslb.com/bfs/garb/698b2270003f39906421c4f5178c153c559fecd2.png"
+      },
+      {
+        "key": "星座指示-白羊座_震惊",
+        "val": "https://i0.hdslb.com/bfs/garb/ba69dae510d4b086323b48263070a20d9898fcf2.png"
+      },
+      {
+        "key": "星座指示-白羊座_接住",
+        "val": "https://i0.hdslb.com/bfs/garb/483160629f1539685e3792b10f7d240721c62c11.png"
+      },
+      {
+        "key": "星座指示-白羊座_啊_",
+        "val": "https://i0.hdslb.com/bfs/garb/e7bad876954f77517a0b19a2b9dd6a2918e239b4.png"
+      },
+      {
+        "key": "星座指示-白羊座_停_",
+        "val": "https://i0.hdslb.com/bfs/garb/067886bc5987b575bd302ed110c2ac6970917a25.png"
+      },
+      {
+        "key": "星座指示-白羊座_想到",
+        "val": "https://i0.hdslb.com/bfs/garb/423055a18e1d482ad9929288d48c65d23b67333e.png"
+      },
+      {
+        "key": "星座指示-白羊座_好哦",
+        "val": "https://i0.hdslb.com/bfs/garb/c3d5664e95ffb98444c8f3100cae11f9959bb1c6.png"
+      }
+    ]
+  }
+]

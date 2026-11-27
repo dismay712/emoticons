@@ -1,0 +1,32 @@
+[
+  {
+    "name": "骏马迎春表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "骏马迎春表情包_出发",
+        "val": "https://i0.hdslb.com/bfs/emote/d143fe7c463c93b3b033ce9dbf9bbfd5f1faa628.png"
+      },
+      {
+        "key": "骏马迎春表情包_牛逼",
+        "val": "https://i0.hdslb.com/bfs/emote/6a0e473336d37605138d573332c02cdd95c1e85f.png"
+      },
+      {
+        "key": "骏马迎春表情包_马上观察",
+        "val": "https://i0.hdslb.com/bfs/emote/196954c6dd24b0cf9879e82c9a5000e613c76540.png"
+      },
+      {
+        "key": "骏马迎春表情包_耍帅",
+        "val": "https://i0.hdslb.com/bfs/emote/db52137ed8b657319d71a7640855830e16ad2c63.png"
+      },
+      {
+        "key": "骏马迎春表情包_干杯",
+        "val": "https://i0.hdslb.com/bfs/emote/e68f68bbc1d61538565f93e96ef1c63dcf3e9cd9.png"
+      },
+      {
+        "key": "骏马迎春表情包_握蹄",
+        "val": "https://i0.hdslb.com/bfs/emote/64a7c981febaa82720d7eb88a409878a0c5505fc.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "小兔草莓巧克力",
+    "type": "image",
+    "items": [
+      {
+        "key": "小兔草莓巧克力_开心",
+        "val": "https://i0.hdslb.com/bfs/garb/aa2d9a0f95d900cce53090a9301b7bf479886eb4.png"
+      },
+      {
+        "key": "小兔草莓巧克力_惊讶",
+        "val": "https://i0.hdslb.com/bfs/garb/7ab6d8523af62bb67aaf3f745b4a600565b3c8d1.png"
+      },
+      {
+        "key": "小兔草莓巧克力_难过",
+        "val": "https://i0.hdslb.com/bfs/garb/2360eb2e7bb171ff14543c578e06f3614bbc42bf.png"
+      },
+      {
+        "key": "小兔草莓巧克力_惹有所思",
+        "val": "https://i0.hdslb.com/bfs/garb/422568b8283fc8a1ab9b0e1b515f783ccc199874.png"
+      },
+      {
+        "key": "小兔草莓巧克力_问号",
+        "val": "https://i0.hdslb.com/bfs/garb/4baea8e767039a8df6e4067cbe57e7f78ba2d6f2.png"
+      },
+      {
+        "key": "小兔草莓巧克力_暴怒",
+        "val": "https://i0.hdslb.com/bfs/garb/1557db1447790d62c3a79fb00cce41cc0935bcae.png"
+      },
+      {
+        "key": "小兔草莓巧克力_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/b50c67933a0260185d78c4c008f484fa5aa3166c.png"
+      },
+      {
+        "key": "小兔草莓巧克力_晕",
+        "val": "https://i0.hdslb.com/bfs/garb/424368042616f5023036bbb0a7fcd933483eb107.png"
+      },
+      {
+        "key": "小兔草莓巧克力_呕",
+        "val": "https://i0.hdslb.com/bfs/garb/c9bd3eecb045e7922e7ed032c51478d75d941516.png"
+      },
+      {
+        "key": "小兔草莓巧克力_泪目",
+        "val": "https://i0.hdslb.com/bfs/garb/000225b542f71e80ade3bb83a566f52ca9cd88bd.png"
+      },
+      {
+        "key": "小兔草莓巧克力_心动",
+        "val": "https://i0.hdslb.com/bfs/garb/97fda1e96f5f0e0da6a42e057c6ee682af80390b.png"
+      },
+      {
+        "key": "小兔草莓巧克力_扮懵",
+        "val": "https://i0.hdslb.com/bfs/garb/8df17af023f6098d3ec1d6ce117120ed5695dbbd.png"
+      },
+      {
+        "key": "小兔草莓巧克力_睡着",
+        "val": "https://i0.hdslb.com/bfs/garb/59f3b837b7bbcc916282be27cb0c61e57da0250f.png"
+      },
+      {
+        "key": "小兔草莓巧克力__",
+        "val": "https://i0.hdslb.com/bfs/garb/a655939688bec3b38b3f50a1ee5d723c0a59c790.png"
+      },
+      {
+        "key": "小兔草莓巧克力_害差",
+        "val": "https://i0.hdslb.com/bfs/garb/7296f98766e922a6db333be5f5845223a024551c.png"
+      }
+    ]
+  }
+]

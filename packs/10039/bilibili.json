@@ -1,0 +1,68 @@
+[
+  {
+    "name": "甜夏绮梦 表情",
+    "type": "image",
+    "items": [
+      {
+        "key": "甜夏绮梦_表情_开心",
+        "val": "https://i0.hdslb.com/bfs/garb/a3088c37ab3ea9422e0122726f9166a351c666e2.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_伤心",
+        "val": "https://i0.hdslb.com/bfs/garb/ef20782b6ccc4cdf8dbbab992f116c3bac59599c.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_宝宝",
+        "val": "https://i0.hdslb.com/bfs/garb/6b7f77564a02b54e45478b836449494dcd782de9.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_瞪眼",
+        "val": "https://i0.hdslb.com/bfs/garb/15078edc4938bf8e68c5305091f4e66cbba3cc2b.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_大菠萝",
+        "val": "https://i0.hdslb.com/bfs/garb/536264bd73933060524c7c02a38f404106d9c989.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_别逗",
+        "val": "https://i0.hdslb.com/bfs/garb/bbd7b36629d00b697008209f5ff95a00fa1100b6.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_不行",
+        "val": "https://i0.hdslb.com/bfs/garb/c5f6bf73e6ba52280f5acaa3ea95affaee0fdd80.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_吃瓜",
+        "val": "https://i0.hdslb.com/bfs/garb/993d07985f7042eff8b52266effa8c52557e665b.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_hi",
+        "val": "https://i0.hdslb.com/bfs/garb/baa572d1035e2fac064a076634593d3d704edfae.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_画画",
+        "val": "https://i0.hdslb.com/bfs/garb/81eb3a9777a80745f383f280a332f07120ab64c6.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_哇_",
+        "val": "https://i0.hdslb.com/bfs/garb/7e6df5b7c92b0e8ce4b22bfa2e17908ddefd9182.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_啊啊啊",
+        "val": "https://i0.hdslb.com/bfs/garb/7bcf81b99620a9b3be574f918cf7bc4e6afdf151.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_干饭",
+        "val": "https://i0.hdslb.com/bfs/garb/ec1811137f69325390093df974216dc16b9249db.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_点赞",
+        "val": "https://i0.hdslb.com/bfs/garb/2313679b21ed97b330965e4470327fde71270fc6.png"
+      },
+      {
+        "key": "甜夏绮梦_表情_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/128d19115f5610e09a75449e34604c06d42e63aa.png"
+      }
+    ]
+  }
+]

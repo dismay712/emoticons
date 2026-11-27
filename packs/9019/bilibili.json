@@ -1,0 +1,108 @@
+[
+  {
+    "name": "执事秘谍表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "执事秘谍表情包_准备战斗",
+        "val": "https://i0.hdslb.com/bfs/emote/2f6ce54c6b084397af2cb3a85059a9a79a66bcc5.png"
+      },
+      {
+        "key": "执事秘谍表情包_欢呼胜利",
+        "val": "https://i0.hdslb.com/bfs/emote/44e937120fca3b27782846318b91c6b878c27b42.png"
+      },
+      {
+        "key": "执事秘谍表情包_冲_",
+        "val": "https://i0.hdslb.com/bfs/emote/a45b53d76b806c9b3ed50dcb3b910080928c3fdd.png"
+      },
+      {
+        "key": "执事秘谍表情包_棒_",
+        "val": "https://i0.hdslb.com/bfs/emote/4165c9c50d6cc42ec52603c63854ea7410fec78b.png"
+      },
+      {
+        "key": "执事秘谍表情包_唉",
+        "val": "https://i0.hdslb.com/bfs/emote/e10f7d58fe5705ca02a7ee85637a8f0c83e442a6.png"
+      },
+      {
+        "key": "执事秘谍表情包_寄",
+        "val": "https://i0.hdslb.com/bfs/emote/3fb5a7d53e78e9259d8e52f2d174e2f5e613adc5.png"
+      },
+      {
+        "key": "执事秘谍表情包_受伤",
+        "val": "https://i0.hdslb.com/bfs/emote/65192d81d17343b648147127081ff096175a5db7.png"
+      },
+      {
+        "key": "执事秘谍表情包_凌乱",
+        "val": "https://i0.hdslb.com/bfs/emote/ebbaa25e14142c5e364c2eebe04f852ded730f7e.png"
+      },
+      {
+        "key": "执事秘谍表情包_投降",
+        "val": "https://i0.hdslb.com/bfs/emote/9d47642bd4bc62da6f4c74047f46c62cb4b66527.png"
+      },
+      {
+        "key": "执事秘谍表情包_不听不听",
+        "val": "https://i0.hdslb.com/bfs/emote/cdf86a62c16c72a1202b2a0e50495f8ed7462b28.png"
+      },
+      {
+        "key": "执事秘谍表情包__",
+        "val": "https://i0.hdslb.com/bfs/emote/595383654e475a5ae5e0f818874c8a5bb3d7ed99.png"
+      },
+      {
+        "key": "执事秘谍表情包_我说停停",
+        "val": "https://i0.hdslb.com/bfs/emote/94ccd8c99da52077c6551a7e4495eca8dcc2be76.png"
+      },
+      {
+        "key": "执事秘谍表情包_Team",
+        "val": "https://i0.hdslb.com/bfs/emote/911fe5fe9056573c693fbdbd3104cb0059aca20b.png"
+      },
+      {
+        "key": "执事秘谍表情包_Bang_",
+        "val": "https://i0.hdslb.com/bfs/emote/8ea40d012c03e9596cd04354d9cf2d305ed01094.png"
+      },
+      {
+        "key": "执事秘谍表情包_蒙混过关",
+        "val": "https://i0.hdslb.com/bfs/emote/3e137c18e853a95fc9b1449c16ad07559d1a936f.png"
+      },
+      {
+        "key": "执事秘谍表情包_哦嗨哟",
+        "val": "https://i0.hdslb.com/bfs/emote/06db4c601fff64657fd9a454bfcef0932c573d81.png"
+      },
+      {
+        "key": "执事秘谍表情包_异议",
+        "val": "https://i0.hdslb.com/bfs/emote/1395e884449c936076952be0c5a23fcfc62e5b8f.png"
+      },
+      {
+        "key": "执事秘谍表情包_石化",
+        "val": "https://i0.hdslb.com/bfs/emote/b0cdb7293d3fb701c4920ed8ad735a0d87cf76c7.png"
+      },
+      {
+        "key": "执事秘谍表情包_汗",
+        "val": "https://i0.hdslb.com/bfs/emote/d8d25b32c3d5414707884efa9ec19f0fa35f097b.png"
+      },
+      {
+        "key": "执事秘谍表情包_报告",
+        "val": "https://i0.hdslb.com/bfs/emote/9e5d0ceb16b4389232336057a50fd7c099deacc8.png"
+      },
+      {
+        "key": "执事秘谍表情包_OK",
+        "val": "https://i0.hdslb.com/bfs/emote/161d213e73d8ee6344779e757bfa1afe61327e6a.png"
+      },
+      {
+        "key": "执事秘谍表情包_盯",
+        "val": "https://i0.hdslb.com/bfs/emote/a5b30859646605a3961d9c134a3ae4b8cc33261a.png"
+      },
+      {
+        "key": "执事秘谍表情包_NO",
+        "val": "https://i0.hdslb.com/bfs/emote/14e043ed20356d09fca159979d375c48f6e06823.png"
+      },
+      {
+        "key": "执事秘谍表情包_震惊",
+        "val": "https://i0.hdslb.com/bfs/emote/2f4e58b9c4ffa7e9bb08f9cc133a7bedfb6553e5.png"
+      },
+      {
+        "key": "执事秘谍表情包_偷笑",
+        "val": "https://i0.hdslb.com/bfs/emote/69a03c4c7ab4da4501fd7c14fb08a5101bf822c9.png"
+      }
+    ]
+  }
+]

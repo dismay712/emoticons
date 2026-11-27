@@ -1,0 +1,56 @@
+[
+  {
+    "name": "黄衣Hastur（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_80827077_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/c049119bc9e251ed5408a4ddd486bf991d69a5db.png"
+      },
+      {
+        "key": "UPOWER_80827077_假笑",
+        "val": "https://i0.hdslb.com/bfs/garb/cabe88101777b54da3e664b3dfc82b37a0153b85.png"
+      },
+      {
+        "key": "UPOWER_80827077_诶嘿",
+        "val": "https://i0.hdslb.com/bfs/garb/9f975f1586f22cb5190b0758fcc4b55be65322b8.png"
+      },
+      {
+        "key": "UPOWER_80827077_哭泣",
+        "val": "https://i0.hdslb.com/bfs/garb/9ecedc4e95f8ff9d7dc2315f71382fdb1d02822e.png"
+      },
+      {
+        "key": "UPOWER_80827077_惊讶",
+        "val": "https://i0.hdslb.com/bfs/garb/02f75c5c03e3609bc470a8d1b11ac5f194b91e29.png"
+      },
+      {
+        "key": "UPOWER_80827077_问号",
+        "val": "https://i0.hdslb.com/bfs/garb/84a3395cc94d62ef982e04884fed63d4f9265a7b.png"
+      },
+      {
+        "key": "UPOWER_80827077_流汗",
+        "val": "https://i0.hdslb.com/bfs/garb/04f1a2930a442509ee94bbc6bc5b627d3087797c.png"
+      },
+      {
+        "key": "UPOWER_80827077_脱单",
+        "val": "https://i0.hdslb.com/bfs/garb/b91fb3face81b97acb47f773021141bb733f7d95.png"
+      },
+      {
+        "key": "UPOWER_80827077_惊恐",
+        "val": "https://i0.hdslb.com/bfs/garb/33a15f38a27ac57732014bba223017f644056628.png"
+      },
+      {
+        "key": "UPOWER_80827077_高兴",
+        "val": "https://i0.hdslb.com/bfs/garb/ea21aac7266d6ff844456c77b2e8f14dd358e395.png"
+      },
+      {
+        "key": "UPOWER_80827077_欢欣",
+        "val": "https://i0.hdslb.com/bfs/garb/ed9f9bc9f4f951c205ef849e22acbb0367a0c8ea.png"
+      },
+      {
+        "key": "UPOWER_80827077_思考",
+        "val": "https://i0.hdslb.com/bfs/garb/7a4b36ad41fc15ea88b83a635463848cdb23551f.png"
+      }
+    ]
+  }
+]

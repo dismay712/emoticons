@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Liyuu动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "Liyuu动态表情包_打call",
+        "val": "https://i0.hdslb.com/bfs/emote/8f4d5c2bad24abdd91ed6100f46b1d33a4c8c2ed.gif"
+      },
+      {
+        "key": "Liyuu动态表情包_饿了",
+        "val": "https://i0.hdslb.com/bfs/emote/6604331a52d2231e3e7ea6caa6d9e055c34d966b.gif"
+      },
+      {
+        "key": "Liyuu动态表情包_飞吻",
+        "val": "https://i0.hdslb.com/bfs/emote/f254c0ec4f34004bb3157c0d8f73bb2f7eb8301e.gif"
+      },
+      {
+        "key": "Liyuu动态表情包_哭",
+        "val": "https://i0.hdslb.com/bfs/emote/1acd21c30539892b7f516ce0767045015c07610a.gif"
+      },
+      {
+        "key": "Liyuu动态表情包_溜了",
+        "val": "https://i0.hdslb.com/bfs/emote/598c591961cd8bc936866e72bc6858e22042c8a8.gif"
+      },
+      {
+        "key": "Liyuu动态表情包_期待",
+        "val": "https://i0.hdslb.com/bfs/emote/d74f50e5e6c724e96d320bfda5b7faa83bbff351.gif"
+      },
+      {
+        "key": "Liyuu动态表情包_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/d557e6d818150e5470393ae7aec7e56e09ce6de6.gif"
+      },
+      {
+        "key": "Liyuu动态表情包_真棒",
+        "val": "https://i0.hdslb.com/bfs/emote/b5730e3efc52ff309801a912cb1b1bb17326cd4f.gif"
+      },
+      {
+        "key": "Liyuu动态表情包_开心",
+        "val": "https://i0.hdslb.com/bfs/emote/2b3b5a221f43a038aa5672eb275887b4f6603756.gif"
+      }
+    ]
+  }
+]

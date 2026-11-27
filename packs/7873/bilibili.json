@@ -1,0 +1,32 @@
+[
+  {
+    "name": "魔女小姐姐动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "魔女小姐姐动态表情包_惊喜",
+        "val": "https://i0.hdslb.com/bfs/emote/09dfcf125253784a0fd14d662bf890fb09fcc4a7.gif"
+      },
+      {
+        "key": "魔女小姐姐动态表情包_翻书",
+        "val": "https://i0.hdslb.com/bfs/emote/bfaa43cc763259d7bf348d1b179d5a77a8f9d2f0.gif"
+      },
+      {
+        "key": "魔女小姐姐动态表情包_疑惑",
+        "val": "https://i0.hdslb.com/bfs/emote/9474b9eadd7aef6eb72ccbcc09a5ed10604d185d.gif"
+      },
+      {
+        "key": "魔女小姐姐动态表情包_煮药",
+        "val": "https://i0.hdslb.com/bfs/emote/a931409aadb1e08f6b5e474198f360746c0ecca7.gif"
+      },
+      {
+        "key": "魔女小姐姐动态表情包_睡觉",
+        "val": "https://i0.hdslb.com/bfs/emote/5ff53ee67e3f35c7cc884ec5756ee0fdc5c20ab3.gif"
+      },
+      {
+        "key": "魔女小姐姐动态表情包_大哭",
+        "val": "https://i0.hdslb.com/bfs/emote/2cae3f1223a9154ab9c9eca0083b579116cc3969.gif"
+      }
+    ]
+  }
+]

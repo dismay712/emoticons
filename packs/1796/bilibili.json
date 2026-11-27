@@ -1,0 +1,48 @@
+[
+  {
+    "name": "漂流瓶",
+    "type": "image",
+    "items": [
+      {
+        "key": "漂流瓶_哭了",
+        "val": "https://i0.hdslb.com/bfs/garb/item/ad375109f370de85317bff6a4042d24cabcc24a9.png"
+      },
+      {
+        "key": "漂流瓶_潜水",
+        "val": "https://i0.hdslb.com/bfs/garb/item/882a95a528f2464b26fad6101ce975162f126f6d.png"
+      },
+      {
+        "key": "漂流瓶_网上冲浪",
+        "val": "https://i0.hdslb.com/bfs/garb/item/e42ed6c60e0874f651de43b16e4d59a7765d9bc8.png"
+      },
+      {
+        "key": "漂流瓶_飘走",
+        "val": "https://i0.hdslb.com/bfs/garb/item/246f8bb255766f8a87f06ec2f23dcf7d41863b2b.png"
+      },
+      {
+        "key": "漂流瓶_等你",
+        "val": "https://i0.hdslb.com/bfs/garb/item/2b7e7109ec906afeda8eaddf660c15dca665f230.png"
+      },
+      {
+        "key": "漂流瓶_漂流瓶联系",
+        "val": "https://i0.hdslb.com/bfs/garb/item/72bfa0dc7d85528c91d0562df8b9225025fdb627.png"
+      },
+      {
+        "key": "漂流瓶_摇人",
+        "val": "https://i0.hdslb.com/bfs/garb/item/835a8f6e87bf69a8d34ef1fbb531d7aabecb43f2.png"
+      },
+      {
+        "key": "漂流瓶_hi",
+        "val": "https://i0.hdslb.com/bfs/garb/item/c57fabe54a01b41fabeaa4561121a12dcbe901a2.png"
+      },
+      {
+        "key": "漂流瓶_已下线",
+        "val": "https://i0.hdslb.com/bfs/garb/item/1dd94c6c47eda28bd89425605741cdb916cc18ef.png"
+      },
+      {
+        "key": "漂流瓶_捞捞",
+        "val": "https://i0.hdslb.com/bfs/garb/item/3eb3ff2d90c495a92602ff4ce0ac718bf7549054.png"
+      }
+    ]
+  }
+]

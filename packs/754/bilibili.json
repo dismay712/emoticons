@@ -1,0 +1,72 @@
+[
+  {
+    "name": "花卷羊",
+    "type": "image",
+    "items": [
+      {
+        "key": "花卷羊_让我听听",
+        "val": "https://i0.hdslb.com/bfs/garb/item/c10dcea8dfdf339966bcdbd48c086789249a0ca9.png"
+      },
+      {
+        "key": "花卷羊_好困",
+        "val": "https://i0.hdslb.com/bfs/garb/item/cc633a64c166122c9ba107e2f490765cba66d376.png"
+      },
+      {
+        "key": "花卷羊_呜呜",
+        "val": "https://i0.hdslb.com/bfs/garb/item/ed17126bed6be2e3ca5dc9397eed42ccf6325937.png"
+      },
+      {
+        "key": "花卷羊_爱会消失",
+        "val": "https://i0.hdslb.com/bfs/garb/item/b0222dcfb54654591fa9798c1798745b532d6395.png"
+      },
+      {
+        "key": "花卷羊_不理笨蛋",
+        "val": "https://i0.hdslb.com/bfs/garb/item/7d6301751a7b906a2733189f3f81cfd4a4fa0951.png"
+      },
+      {
+        "key": "花卷羊_嗨嗨",
+        "val": "https://i0.hdslb.com/bfs/garb/item/fd92d14dd26498786300a383dc946064f2f483a5.png"
+      },
+      {
+        "key": "花卷羊_爱你",
+        "val": "https://i0.hdslb.com/bfs/garb/item/2cb1997cdf836cfc63be669f086435501f083ba0.png"
+      },
+      {
+        "key": "花卷羊_快逃",
+        "val": "https://i0.hdslb.com/bfs/garb/item/68456188f9044225bdcb8bd7bdaea1a5d0b65811.png"
+      },
+      {
+        "key": "花卷羊_好椰",
+        "val": "https://i0.hdslb.com/bfs/garb/item/e19775e3198d17ae772c8f842eb100c54c98c128.png"
+      },
+      {
+        "key": "花卷羊_打咩",
+        "val": "https://i0.hdslb.com/bfs/garb/item/8816bf7db7c8bd7642677d1e1352ebccd5017490.png"
+      },
+      {
+        "key": "花卷羊_干杯",
+        "val": "https://i0.hdslb.com/bfs/emote/6795e28ef11450e1b18a01b40830016203c6c756.png"
+      },
+      {
+        "key": "花卷羊_看看",
+        "val": "https://i0.hdslb.com/bfs/emote/b6f87fd50454874331dad17c3f9e1dfeaf5604e8.png"
+      },
+      {
+        "key": "花卷羊_燃起来了",
+        "val": "https://i0.hdslb.com/bfs/emote/d6d75dea96ef0dfded7c2bd62d1d05eac2ac79d4.png"
+      },
+      {
+        "key": "花卷羊_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/f2ce302d071ff25858bf1b2a1b802012317d6430.png"
+      },
+      {
+        "key": "花卷羊_问号",
+        "val": "https://i0.hdslb.com/bfs/emote/337c0dd61d77df5d8e6a2a1f907c2940c5de96df.png"
+      },
+      {
+        "key": "花卷羊_应得的",
+        "val": "https://i0.hdslb.com/bfs/emote/d05d1eeaaf602f6ba9034ccbcdb03ab32255ef47.png"
+      }
+    ]
+  }
+]

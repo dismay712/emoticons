@@ -1,0 +1,44 @@
+[
+  {
+    "name": "长夜动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "长夜动态表情包_搬砖勿扰",
+        "val": "https://i0.hdslb.com/bfs/emote/9a623144b6488b3bca37dde96403da8881fddb31.gif"
+      },
+      {
+        "key": "长夜动态表情包_地球886",
+        "val": "https://i0.hdslb.com/bfs/emote/b3776533ba8423a3214380870e795c061950c4cc.gif"
+      },
+      {
+        "key": "长夜动态表情包_地铁看手机",
+        "val": "https://i0.hdslb.com/bfs/emote/71ea1dc7060cd669880934f6e7902ccb4928dda1.gif"
+      },
+      {
+        "key": "长夜动态表情包_告辞",
+        "val": "https://i0.hdslb.com/bfs/emote/96812bbd269d6936661cc155dc7a4c503a18ed2a.gif"
+      },
+      {
+        "key": "长夜动态表情包_给我看看",
+        "val": "https://i0.hdslb.com/bfs/emote/a5043a55d60bb70344c16a7b63bdb40b84816ccc.gif"
+      },
+      {
+        "key": "长夜动态表情包_你好香啊",
+        "val": "https://i0.hdslb.com/bfs/emote/be8cd098f44efed8d96498e2d26d3f9ec0eada46.gif"
+      },
+      {
+        "key": "长夜动态表情包_你是在玩火",
+        "val": "https://i0.hdslb.com/bfs/emote/bb370e7b57c62307bceb251dd5d46753389dc5db.gif"
+      },
+      {
+        "key": "长夜动态表情包_我会一直注视你",
+        "val": "https://i0.hdslb.com/bfs/emote/2a33569d17be978034b3de682ad268aaafa946ea.gif"
+      },
+      {
+        "key": "长夜动态表情包_无语",
+        "val": "https://i0.hdslb.com/bfs/emote/bfa3f49cb4fe709553a57b6cf2e71b03a7db8b9c.gif"
+      }
+    ]
+  }
+]

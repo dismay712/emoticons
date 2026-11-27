@@ -1,0 +1,88 @@
+[
+  {
+    "name": "DOTA2 dodo",
+    "type": "image",
+    "items": [
+      {
+        "key": "DOTA2_dodo_吃面",
+        "val": "https://i0.hdslb.com/bfs/emote/7f5d5141a773bcd78eb81de5b379311ae9b0fbda.png"
+      },
+      {
+        "key": "DOTA2_dodo_酬勤",
+        "val": "https://i0.hdslb.com/bfs/emote/b1cb296bac38f1860b7de02456aae978c6c75583.png"
+      },
+      {
+        "key": "DOTA2_dodo_大爱心眼",
+        "val": "https://i0.hdslb.com/bfs/emote/ab39f56a565063235e995ed94728cd6aa4078174.png"
+      },
+      {
+        "key": "DOTA2_dodo_大笑",
+        "val": "https://i0.hdslb.com/bfs/emote/b7521ce59015a4285959f3dc4b95cd6c3bf730aa.png"
+      },
+      {
+        "key": "DOTA2_dodo_盖小被",
+        "val": "https://i0.hdslb.com/bfs/emote/51fb3e757c74a8f0c6531dc8607b0eb13999d61f.png"
+      },
+      {
+        "key": "DOTA2_dodo_鼓掌",
+        "val": "https://i0.hdslb.com/bfs/emote/6ed7d0599b86c8cda9f43491dab84429ec4a48d8.png"
+      },
+      {
+        "key": "DOTA2_dodo_僵住",
+        "val": "https://i0.hdslb.com/bfs/emote/4e68961acea941c4a271aab58b89ce6d0602101e.png"
+      },
+      {
+        "key": "DOTA2_dodo_紧张",
+        "val": "https://i0.hdslb.com/bfs/emote/afa2c7e61f873f4c81fa2a8618e5111c93df11e4.png"
+      },
+      {
+        "key": "DOTA2_dodo_卡兵了",
+        "val": "https://i0.hdslb.com/bfs/emote/9d1a1cab920a74d61d88ec29298f18b43abeca82.png"
+      },
+      {
+        "key": "DOTA2_dodo_开心",
+        "val": "https://i0.hdslb.com/bfs/emote/3d4cf6bfa7044d3448fbdeb3682b7babbb788e9d.png"
+      },
+      {
+        "key": "DOTA2_dodo_哭哭",
+        "val": "https://i0.hdslb.com/bfs/emote/5970bde6ab648d8d096a1e09daa3032878e5a2fc.png"
+      },
+      {
+        "key": "DOTA2_dodo_愣住",
+        "val": "https://i0.hdslb.com/bfs/emote/453587c15ee9d4da0f96ecdf8e57a88a5a938b32.png"
+      },
+      {
+        "key": "DOTA2_dodo_两眼一黑",
+        "val": "https://i0.hdslb.com/bfs/emote/21fd17a5852cf9b8b7afd2799e913816931245f1.png"
+      },
+      {
+        "key": "DOTA2_dodo_牛牛",
+        "val": "https://i0.hdslb.com/bfs/emote/09082caa97a3366772b901bd3de9df35b7b17942.png"
+      },
+      {
+        "key": "DOTA2_dodo_上分",
+        "val": "https://i0.hdslb.com/bfs/emote/fc00f55bb93d5d579e83959e77ab3b26d9632936.png"
+      },
+      {
+        "key": "DOTA2_dodo_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/909e7848f187a044543511df41d1deadd188250a.png"
+      },
+      {
+        "key": "DOTA2_dodo_省略号",
+        "val": "https://i0.hdslb.com/bfs/emote/4936d6e0484f2bf1d6f2c19fcd82206404fc0756.png"
+      },
+      {
+        "key": "DOTA2_dodo_问号",
+        "val": "https://i0.hdslb.com/bfs/emote/f5a0bd650cbed13013404bc1d26ada70563288de.png"
+      },
+      {
+        "key": "DOTA2_dodo_阴险坏笑_",
+        "val": "https://i0.hdslb.com/bfs/emote/069acb245f62ca1924e675b4f0007915ac782cc4.png"
+      },
+      {
+        "key": "DOTA2_dodo_自闭",
+        "val": "https://i0.hdslb.com/bfs/emote/6ff6349a97fa2249a0ec7a2ebdbafda6281ebdf5.png"
+      }
+    ]
+  }
+]

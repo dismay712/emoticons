@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Alban表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "Alban_晚安",
+        "val": "https://i0.hdslb.com/bfs/garb/item/073a59c6fc9d7f76194fb1b5b65baa74820734ef.png"
+      },
+      {
+        "key": "Alban_打call",
+        "val": "https://i0.hdslb.com/bfs/garb/item/e0b98a0b4b03a191e12bd9cf5998b96e34a0cfe1.png"
+      },
+      {
+        "key": "Alban_爱",
+        "val": "https://i0.hdslb.com/bfs/garb/item/a9bbc6f675821063891d5a70b31f73f583954dbb.png"
+      },
+      {
+        "key": "Alban_困",
+        "val": "https://i0.hdslb.com/bfs/garb/item/4b6c47aba2f42792dfc0d8e41677f4b44c44efc5.png"
+      },
+      {
+        "key": "Alban_害羞",
+        "val": "https://i0.hdslb.com/bfs/garb/item/8ecebaad09a820c65426327294af303ab0ae9390.png"
+      },
+      {
+        "key": "Alban_pew_pew",
+        "val": "https://i0.hdslb.com/bfs/garb/item/027d285dfec46806544d06ad5c1ac98253c0d584.png"
+      },
+      {
+        "key": "Alban_拒绝",
+        "val": "https://i0.hdslb.com/bfs/garb/item/0bf936e2bab9417bfbdcc3815326e620ea61c473.png"
+      },
+      {
+        "key": "Alban_欢迎光临",
+        "val": "https://i0.hdslb.com/bfs/garb/item/abc41cc02346b4f1f2aa8d0f600e0213dec82a40.png"
+      },
+      {
+        "key": "Alban_思考",
+        "val": "https://i0.hdslb.com/bfs/garb/item/2c5acb1e82f61536c36e313062c9ca473f778b02.png"
+      },
+      {
+        "key": "Alban_cool",
+        "val": "https://i0.hdslb.com/bfs/garb/item/94e410ef5ca597e1dc481ad021126bb6ff7b2bb7.png"
+      },
+      {
+        "key": "Alban_oh_no",
+        "val": "https://i0.hdslb.com/bfs/garb/item/d61981b7ab3d585469ba9941eb80903953c23554.png"
+      },
+      {
+        "key": "Alban_不满",
+        "val": "https://i0.hdslb.com/bfs/garb/item/3a7fc4011d73aa55c6127eae3932f2df5ebc27d7.png"
+      },
+      {
+        "key": "Alban_哭哭",
+        "val": "https://i0.hdslb.com/bfs/garb/item/2327ffff18b6c8472bcf5343b30f9a64c3b6c152.png"
+      },
+      {
+        "key": "Alban_害怕",
+        "val": "https://i0.hdslb.com/bfs/garb/item/b82547343c6b9a168630c4914cd9962e165b35eb.png"
+      },
+      {
+        "key": "Alban_摸摸",
+        "val": "https://i0.hdslb.com/bfs/garb/item/819643fa48e2fdcf1bf289fd90ff6f05c79e1a81.png"
+      },
+      {
+        "key": "Alban_nya_",
+        "val": "https://i0.hdslb.com/bfs/garb/item/1a74c22566ba6063cfabb8bc495f5326abaf2f7c.png"
+      },
+      {
+        "key": "Alban_TSKR",
+        "val": "https://i0.hdslb.com/bfs/garb/item/1ade365c2e936f201b2a8b05708ea42fd1fba8b8.png"
+      },
+      {
+        "key": "Alban_bonk",
+        "val": "https://i0.hdslb.com/bfs/garb/item/985df20b9497c091b183f04ba5ef18ff1e5b3231.png"
+      },
+      {
+        "key": "Alban_宇宙猫",
+        "val": "https://i0.hdslb.com/bfs/garb/item/aacf45a722337bde819a48305de7de2944d3246e.png"
+      },
+      {
+        "key": "Alban_Let_s_go",
+        "val": "https://i0.hdslb.com/bfs/garb/item/1f3b1a73bf1d77050c5911d5b5277d1a00f75f77.png"
+      }
+    ]
+  }
+]

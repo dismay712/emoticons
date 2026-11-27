@@ -1,0 +1,52 @@
+[
+  {
+    "name": "血量动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "血量动态表情包_10血",
+        "val": "https://i0.hdslb.com/bfs/emote/4ba479f2c4424e2cf4d678cecb1d826b9ce91197.gif"
+      },
+      {
+        "key": "血量动态表情包_20血",
+        "val": "https://i0.hdslb.com/bfs/emote/5d75f05d383b9a93f2b543872b20076e38349527.gif"
+      },
+      {
+        "key": "血量动态表情包_30血",
+        "val": "https://i0.hdslb.com/bfs/emote/93730543b7f6d6d02d5db39671b5496cc7ec686f.gif"
+      },
+      {
+        "key": "血量动态表情包_40血",
+        "val": "https://i0.hdslb.com/bfs/emote/9facaf1b262cec1504a53e71887bcde23e421b15.gif"
+      },
+      {
+        "key": "血量动态表情包_50血",
+        "val": "https://i0.hdslb.com/bfs/emote/89851d2d858f3a75fbcc81ad8093ea13c4bf308a.gif"
+      },
+      {
+        "key": "血量动态表情包_60血",
+        "val": "https://i0.hdslb.com/bfs/emote/9d7089051cdc276673f7cde28884cf98e337a97c.gif"
+      },
+      {
+        "key": "血量动态表情包_70血",
+        "val": "https://i0.hdslb.com/bfs/emote/ebb721dd85e53d178a7dfc1584e5cf4eedfb22e5.gif"
+      },
+      {
+        "key": "血量动态表情包_80血",
+        "val": "https://i0.hdslb.com/bfs/emote/5d3240fbe51377a76c966ac17e4b6da8318f51b8.gif"
+      },
+      {
+        "key": "血量动态表情包_90血",
+        "val": "https://i0.hdslb.com/bfs/emote/2cd2707f3d1868bd70f2a92d4f2e755c5a4e108c.gif"
+      },
+      {
+        "key": "血量动态表情包_100血",
+        "val": "https://i0.hdslb.com/bfs/emote/961bfb381fb9c8aa528c2db1eeadaf3f98e38c68.gif"
+      },
+      {
+        "key": "血量动态表情包_战败",
+        "val": "https://i0.hdslb.com/bfs/emote/c16eb82175f4cb7644e505e81feab1721fdaf260.gif"
+      }
+    ]
+  }
+]

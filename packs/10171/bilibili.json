@@ -1,0 +1,32 @@
+[
+  {
+    "name": "上班族22表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "上班族22表情包_信息轰炸",
+        "val": "https://i0.hdslb.com/bfs/garb/202650e67c16db68c6654bc8d222e7bc7263ba17.png"
+      },
+      {
+        "key": "上班族22表情包_收到",
+        "val": "https://i0.hdslb.com/bfs/garb/ca5724b22e4dffc1267a39937cb99c83347a021a.png"
+      },
+      {
+        "key": "上班族22表情包_黑眼圈",
+        "val": "https://i0.hdslb.com/bfs/garb/1ad7b5e3e7de1810fa224bf222a880d2beabc205.png"
+      },
+      {
+        "key": "上班族22表情包_飞奔下班",
+        "val": "https://i0.hdslb.com/bfs/garb/e84531b9b719e21b71970d5cc340a8a0f1188e85.png"
+      },
+      {
+        "key": "上班族22表情包_喝茶",
+        "val": "https://i0.hdslb.com/bfs/garb/b540fd0e339dd11ac0b32fc176fead580e74d591.png"
+      },
+      {
+        "key": "上班族22表情包_忙",
+        "val": "https://i0.hdslb.com/bfs/garb/a51ee3ffefb769542eac5270063e29611308fd77.png"
+      }
+    ]
+  }
+]

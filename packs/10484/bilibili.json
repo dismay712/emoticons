@@ -1,0 +1,68 @@
+[
+  {
+    "name": "小幽灵酱",
+    "type": "image",
+    "items": [
+      {
+        "key": "小幽灵酱_喜欢",
+        "val": "https://i0.hdslb.com/bfs/garb/8cf3dbe7a1a64d3cbc8142e30297f2a64b0b208d.png"
+      },
+      {
+        "key": "小幽灵酱_吃糖",
+        "val": "https://i0.hdslb.com/bfs/garb/e9a906cd8a65fe5221005d15af54ffa4a27aaff6.png"
+      },
+      {
+        "key": "小幽灵酱_鬼脸",
+        "val": "https://i0.hdslb.com/bfs/garb/724f2cc8707c1904127a4a1fa13a821be5a98ff4.png"
+      },
+      {
+        "key": "小幽灵酱_喝茶",
+        "val": "https://i0.hdslb.com/bfs/garb/17684cfc5ebec4530b85cd94cce31d15047b4e20.png"
+      },
+      {
+        "key": "小幽灵酱_急",
+        "val": "https://i0.hdslb.com/bfs/garb/1c6b41859b0116ec266837e538693c35ec7b230b.png"
+      },
+      {
+        "key": "小幽灵酱_干杯",
+        "val": "https://i0.hdslb.com/bfs/garb/cc8aa4d5a62cd36f2ca8dfea0eb520b046cd6b22.png"
+      },
+      {
+        "key": "小幽灵酱_飘",
+        "val": "https://i0.hdslb.com/bfs/garb/1f54e0b221600ba6f70a4909c41c4e93ca8d7378.png"
+      },
+      {
+        "key": "小幽灵酱_睡觉",
+        "val": "https://i0.hdslb.com/bfs/garb/8aca253db0919541bc994c1b26874175858adefa.png"
+      },
+      {
+        "key": "小幽灵酱_害怕",
+        "val": "https://i0.hdslb.com/bfs/garb/86fda1401e22025a9677da30475b3ece68d47445.png"
+      },
+      {
+        "key": "小幽灵酱_哭",
+        "val": "https://i0.hdslb.com/bfs/garb/3dc1366f9bf4b25b74b07fd29fd538935a83d239.png"
+      },
+      {
+        "key": "小幽灵酱_朋友",
+        "val": "https://i0.hdslb.com/bfs/garb/1af6ac6aa4fe50847d047ce3b5715eda91b45393.png"
+      },
+      {
+        "key": "小幽灵酱_花",
+        "val": "https://i0.hdslb.com/bfs/garb/96b85a8f4d70e1a2a604968b39a02b8ea6860051.png"
+      },
+      {
+        "key": "小幽灵酱_补丁幽灵",
+        "val": "https://i0.hdslb.com/bfs/garb/c4dca3a57f25a356585c5e9dd3108885daa78e48.png"
+      },
+      {
+        "key": "小幽灵酱_脸红",
+        "val": "https://i0.hdslb.com/bfs/garb/5c857dc79c6c0210731cfbb2d1d186f476483299.png"
+      },
+      {
+        "key": "小幽灵酱_灰溜溜",
+        "val": "https://i0.hdslb.com/bfs/garb/93ffc77b60493b46832db8b4dc19ca35deae95a1.png"
+      }
+    ]
+  }
+]

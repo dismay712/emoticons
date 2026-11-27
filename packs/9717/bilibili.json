@@ -1,0 +1,20 @@
+[
+  {
+    "name": "大雨塔塔（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_477726187_你行你上",
+        "val": "https://i0.hdslb.com/bfs/garb/d44a1cbde53e7cf73d0e3f2ffd88d05a3facce84.png"
+      },
+      {
+        "key": "UPOWER_477726187_太难了",
+        "val": "https://i0.hdslb.com/bfs/garb/71be0daa5824783d95532496a45d5aea23ddc0a4.png"
+      },
+      {
+        "key": "UPOWER_477726187_领取好运",
+        "val": "https://i0.hdslb.com/bfs/garb/e8ddaa1283b3dd5a8bf9598480ea43376e2335a0.png"
+      }
+    ]
+  }
+]

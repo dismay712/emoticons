@@ -1,0 +1,68 @@
+[
+  {
+    "name": "小铲彩虹小马",
+    "type": "image",
+    "items": [
+      {
+        "key": "小铲彩虹小马_开心",
+        "val": "https://i0.hdslb.com/bfs/garb/0b57a01151583606a172c71a935f91ab21e04fdc.png"
+      },
+      {
+        "key": "小铲彩虹小马_蓝色小马",
+        "val": "https://i0.hdslb.com/bfs/garb/9a65e474c58dd1f89c1cd5cb8996088eadcecc00.png"
+      },
+      {
+        "key": "小铲彩虹小马_小猫天使",
+        "val": "https://i0.hdslb.com/bfs/garb/356f4e89c52b5a04fe62020ad7e6019353feb6c9.png"
+      },
+      {
+        "key": "小铲彩虹小马_黄色小马",
+        "val": "https://i0.hdslb.com/bfs/garb/2f1c1394abe3cc113d1a75a4a26a3016d0cc4be4.png"
+      },
+      {
+        "key": "小铲彩虹小马_紫色小马",
+        "val": "https://i0.hdslb.com/bfs/garb/085108c5baa88928c83f7cfe8ee9523e3e838146.png"
+      },
+      {
+        "key": "小铲彩虹小马_天使",
+        "val": "https://i0.hdslb.com/bfs/garb/f02776cfeba0395127d24cff1db3019c315f99d4.png"
+      },
+      {
+        "key": "小铲彩虹小马_小马来啦",
+        "val": "https://i0.hdslb.com/bfs/garb/9cbb827ea865fa53522e7ab4763c62bf7a52270a.png"
+      },
+      {
+        "key": "小铲彩虹小马_猪猪叹气",
+        "val": "https://i0.hdslb.com/bfs/garb/502c6f0a24179a0a076e462cbe6016a308a5a505.png"
+      },
+      {
+        "key": "小铲彩虹小马_红色小马",
+        "val": "https://i0.hdslb.com/bfs/garb/1182f9ff46cd940861727e24219677bd3e515a3c.png"
+      },
+      {
+        "key": "小铲彩虹小马_睡啦",
+        "val": "https://i0.hdslb.com/bfs/garb/3f18f5947a69307e95629f14ced506f39987ec33.png"
+      },
+      {
+        "key": "小铲彩虹小马_可爱",
+        "val": "https://i0.hdslb.com/bfs/garb/d08360a5d87e89ae0671534b9f6db62fffb4247f.png"
+      },
+      {
+        "key": "小铲彩虹小马_元宝",
+        "val": "https://i0.hdslb.com/bfs/garb/71d6f13ae42ec7a2b1640f590493bd37706a93b5.png"
+      },
+      {
+        "key": "小铲彩虹小马_爱心",
+        "val": "https://i0.hdslb.com/bfs/garb/b425484bbbfa9e71eec983686e3a2f658ecbd4cb.png"
+      },
+      {
+        "key": "小铲彩虹小马_粉色小马",
+        "val": "https://i0.hdslb.com/bfs/garb/f751969401ee416b0d245e64c8a796bb87077ea1.png"
+      },
+      {
+        "key": "小铲彩虹小马_星星",
+        "val": "https://i0.hdslb.com/bfs/garb/c75fd2eb162aab1fb800b40a9500cb1f0bc04bd9.png"
+      }
+    ]
+  }
+]

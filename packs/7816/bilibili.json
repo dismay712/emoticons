@@ -1,0 +1,88 @@
+[
+  {
+    "name": "米塔",
+    "type": "image",
+    "items": [
+      {
+        "key": "米塔_比耶",
+        "val": "https://i0.hdslb.com/bfs/garb/0fd492d58348a2eaeb943e1025774f60ffc3fb05.png"
+      },
+      {
+        "key": "米塔_大拇指",
+        "val": "https://i0.hdslb.com/bfs/garb/f3586d3b895e315063098499777043c15616f4db.png"
+      },
+      {
+        "key": "米塔_喝咖啡",
+        "val": "https://i0.hdslb.com/bfs/garb/7d676a4615bf29fba18d7d2bb5b67c8035fe020a.png"
+      },
+      {
+        "key": "米塔_弹吉他",
+        "val": "https://i0.hdslb.com/bfs/garb/8cc0ebc2b9647d322645a0dad51cf5e879e3a8c2.png"
+      },
+      {
+        "key": "米塔_邪笑",
+        "val": "https://i0.hdslb.com/bfs/garb/309fbf392f4cfe05bb1fc578852b4c065674c03f.png"
+      },
+      {
+        "key": "米塔_扒门",
+        "val": "https://i0.hdslb.com/bfs/garb/a0d4643eaddac03cfd9371808ac10e2510c39428.png"
+      },
+      {
+        "key": "米塔_推眼镜",
+        "val": "https://i0.hdslb.com/bfs/garb/5dda9e244ee3e7d9e1196de7404d7c5126414663.png"
+      },
+      {
+        "key": "米塔_扮鬼脸",
+        "val": "https://i0.hdslb.com/bfs/garb/53bdf4253bf72b6238a54ce9e0376f506a402771.png"
+      },
+      {
+        "key": "米塔_呆",
+        "val": "https://i0.hdslb.com/bfs/garb/9ca74f9d1944faf8507a411d14730a0860ef78cf.png"
+      },
+      {
+        "key": "米塔_掏锤子",
+        "val": "https://i0.hdslb.com/bfs/garb/dab992fe0350a78706be6065162f66782f76250c.png"
+      },
+      {
+        "key": "米塔_拿戒指",
+        "val": "https://i0.hdslb.com/bfs/garb/70ffedf7e74bf070797e893ab906fbebfd1a933b.png"
+      },
+      {
+        "key": "米塔_电锯",
+        "val": "https://i0.hdslb.com/bfs/garb/2ec0017633197862e146da6c0a87a364314aaa50.png"
+      },
+      {
+        "key": "米塔_卡带",
+        "val": "https://i0.hdslb.com/bfs/garb/e93163543b0b57dafc8ab73f836d18306ffcd743.png"
+      },
+      {
+        "key": "米塔_问号",
+        "val": "https://i0.hdslb.com/bfs/garb/8aedd271526a86d6d6018bf7ce7c9301f845e37e.png"
+      },
+      {
+        "key": "米塔_流汗",
+        "val": "https://i0.hdslb.com/bfs/garb/1376d046e1185440d9e86d229addd793cf16759b.png"
+      },
+      {
+        "key": "米塔_迷糊",
+        "val": "https://i0.hdslb.com/bfs/garb/57c439168d068adf092d7e9d4bf09bc8424ff42f.png"
+      },
+      {
+        "key": "米塔_钻桌子",
+        "val": "https://i0.hdslb.com/bfs/garb/9de85711751bd83d9bd9789e68348182a66a7a9b.png"
+      },
+      {
+        "key": "米塔_探头",
+        "val": "https://i0.hdslb.com/bfs/garb/372a2386876e1a0ab69d8964d542f8ee7e8a1f57.png"
+      },
+      {
+        "key": "米塔_害羞",
+        "val": "https://i0.hdslb.com/bfs/garb/75fb941da52c50cfdd435dc8ad7fb633cb81d677.png"
+      },
+      {
+        "key": "米塔_使坏",
+        "val": "https://i0.hdslb.com/bfs/garb/a6396cda5ff137d44324657cefc3e82285d64829.png"
+      }
+    ]
+  }
+]

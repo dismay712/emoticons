@@ -1,0 +1,32 @@
+[
+  {
+    "name": "赛博甜心",
+    "type": "image",
+    "items": [
+      {
+        "key": "赛博甜心_卖萌",
+        "val": "https://i0.hdslb.com/bfs/emote/d1b41e126e1ad2f3711e61c9395338d0e6864aa2.gif"
+      },
+      {
+        "key": "赛博甜心_沉思",
+        "val": "https://i0.hdslb.com/bfs/emote/ff0822e12065ebce14bf2417bbb1aa7f84e5eee1.gif"
+      },
+      {
+        "key": "赛博甜心_迷惑",
+        "val": "https://i0.hdslb.com/bfs/emote/9858108e540a9ef7e4d0e1218c0f30037ff92702.gif"
+      },
+      {
+        "key": "赛博甜心_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/cb8c33524c7e14d8204cd9b5847ecf072ca7e81e.gif"
+      },
+      {
+        "key": "赛博甜心_狙击",
+        "val": "https://i0.hdslb.com/bfs/emote/aa7baca4263616f490346ae0cd266fd7b807c808.gif"
+      },
+      {
+        "key": "赛博甜心_无语",
+        "val": "https://i0.hdslb.com/bfs/emote/d2be519acc2c50f45a3c87d3179f1233f7574cce.gif"
+      }
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "name": "甜蜜时光动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "甜蜜时光动态表情包_诶嘿嘿",
+        "val": "https://i0.hdslb.com/bfs/emote/75933394179e445c9ca44b4f652a47ffe95109e3.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_醒来",
+        "val": "https://i0.hdslb.com/bfs/emote/062c7edd704f1aa9d5e8f39afa02d49c7fd8b7d3.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_好吃",
+        "val": "https://i0.hdslb.com/bfs/emote/e520b0be5fe054376c46cad3b5d1d4eb855d8250.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_激动",
+        "val": "https://i0.hdslb.com/bfs/emote/acdfcf54bf52f5485ea898d827ce42b38ce2f808.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_撒娇",
+        "val": "https://i0.hdslb.com/bfs/emote/83bff02c24ac4a532a1d1c08c4520a3417a5f448.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_喜翻",
+        "val": "https://i0.hdslb.com/bfs/emote/1851bfde7d7485f8cb87ae8d387336aa22dd2844.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_哈_哈_",
+        "val": "https://i0.hdslb.com/bfs/emote/73caa5adaac085ca1a22f38dee72fe64708a13c1.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_慌乱",
+        "val": "https://i0.hdslb.com/bfs/emote/06efb634fcf4dea80a4a2e4f8369868193567fb2.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_NO",
+        "val": "https://i0.hdslb.com/bfs/emote/defa3e5014ff7d6f905a175a50650214b8185960.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_暴露",
+        "val": "https://i0.hdslb.com/bfs/emote/b287fa5b7dcc27c990d19123b608990eaa4831bb.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_好疼",
+        "val": "https://i0.hdslb.com/bfs/emote/5d866c335f81f41163c461ad83701e7abe0fd948.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_打call",
+        "val": "https://i0.hdslb.com/bfs/emote/4791aac67792527cfdf45714a852f4243c21effc.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_震惊",
+        "val": "https://i0.hdslb.com/bfs/emote/9d7e2100587fbd6f81a31e522324669e0aad7326.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_开心",
+        "val": "https://i0.hdslb.com/bfs/emote/cb09e00b2ff7e8a1c0512337ffb0ddc3603e853e.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包__",
+        "val": "https://i0.hdslb.com/bfs/emote/051a41adb297efbb9cd4ad623d415633ae213075.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_应援",
+        "val": "https://i0.hdslb.com/bfs/emote/e9da41c673cab54415eca5a85ae49381da4a2a61.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_POWER",
+        "val": "https://i0.hdslb.com/bfs/emote/e5f447fde75934320440730e3d4a3d3227e1b535.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_吸氧",
+        "val": "https://i0.hdslb.com/bfs/emote/a7e6bfe70175984995a650bdb9b4e17ae044a3ac.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_盘算",
+        "val": "https://i0.hdslb.com/bfs/emote/7e609910f4196b63b3b2afe2fccfbcbd68c55240.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_闪亮登场",
+        "val": "https://i0.hdslb.com/bfs/emote/a263ec2ca58df03a65b697ee7a31ea888e3a237c.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_打哈欠",
+        "val": "https://i0.hdslb.com/bfs/emote/6c7024ccc24844ae4d5806711efdfc0b63156681.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_发觉",
+        "val": "https://i0.hdslb.com/bfs/emote/a77bfdfce1e478b034e23c5d6389c659053ad9ba.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_超大声",
+        "val": "https://i0.hdslb.com/bfs/emote/a156322ac092808ac92b3b8ca1c7a96e221adf86.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_横跳",
+        "val": "https://i0.hdslb.com/bfs/emote/ceafe35a1e5acb20fd47451d706ef2a9b8bda96d.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_比心",
+        "val": "https://i0.hdslb.com/bfs/emote/f016b3d79d774bb5c8c4fb105ef03a8884b27c0d.gif"
+      },
+      {
+        "key": "甜蜜时光动态表情包_膝枕",
+        "val": "https://i0.hdslb.com/bfs/emote/c7ec1d91519b07d8c2bcc655f7d055e39a414977.gif"
+      }
+    ]
+  }
+]

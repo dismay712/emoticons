@@ -1,0 +1,48 @@
+[
+  {
+    "name": "面具古墓",
+    "type": "image",
+    "items": [
+      {
+        "key": "面具古墓_大笑",
+        "val": "https://i0.hdslb.com/bfs/emote/514641ede0269f43350ecd093f4228c214f43157.png"
+      },
+      {
+        "key": "面具古墓_嘟嘴",
+        "val": "https://i0.hdslb.com/bfs/emote/dad32271b0bf59a24b5ff63b909b6897d8b57407.png"
+      },
+      {
+        "key": "面具古墓_尴尬",
+        "val": "https://i0.hdslb.com/bfs/emote/bf322a4434cfb5f3098f1bf561a5e473057eb031.png"
+      },
+      {
+        "key": "面具古墓_害怕",
+        "val": "https://i0.hdslb.com/bfs/emote/5cb999e82f893a645103b581c1a622e8152ed5b2.png"
+      },
+      {
+        "key": "面具古墓_害羞",
+        "val": "https://i0.hdslb.com/bfs/emote/833f62e0b8d66bd88843246b130db69269f95747.png"
+      },
+      {
+        "key": "面具古墓_哭",
+        "val": "https://i0.hdslb.com/bfs/emote/d22ac02a8c7c5d9db48d5442623b30debe5a3d4e.png"
+      },
+      {
+        "key": "面具古墓_捏脸",
+        "val": "https://i0.hdslb.com/bfs/emote/00f098417dcbbe24e33654bf2d51ca1036a600db.png"
+      },
+      {
+        "key": "面具古墓_生气",
+        "val": "https://i0.hdslb.com/bfs/emote/1365276c68a3c90a4a1aa5e0cfce78ef81dea7cb.png"
+      },
+      {
+        "key": "面具古墓_踢球",
+        "val": "https://i0.hdslb.com/bfs/emote/b28b5e9663bb578f976b6aab6e09a05a299a1c4f.png"
+      },
+      {
+        "key": "面具古墓_疑惑",
+        "val": "https://i0.hdslb.com/bfs/emote/fc82e4107e078219f1db63b1bba359f8b7a3f554.png"
+      }
+    ]
+  }
+]

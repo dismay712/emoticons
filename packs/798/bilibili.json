@@ -1,0 +1,32 @@
+[
+  {
+    "name": "HuangFuRen（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_23630128_告辞",
+        "val": "https://i0.hdslb.com/bfs/garb/a16f449424510135a61cef6bcc04a45d54b9e75d.png"
+      },
+      {
+        "key": "UPOWER_23630128_口亨",
+        "val": "https://i0.hdslb.com/bfs/garb/15180621c78ae40911dfeb9fd6522a519bd558f6.png"
+      },
+      {
+        "key": "UPOWER_23630128_警告",
+        "val": "https://i0.hdslb.com/bfs/garb/613455aa8dbc2a3aada5cd5f0a47c20caf590133.png"
+      },
+      {
+        "key": "UPOWER_23630128_略略",
+        "val": "https://i0.hdslb.com/bfs/garb/cbe903787f5b0a9865d8bb6eedccf7f28aeaaaf7.png"
+      },
+      {
+        "key": "UPOWER_23630128_嚣张",
+        "val": "https://i0.hdslb.com/bfs/garb/985b5e0d44f052aab4746af7663046cc9a84bdc0.png"
+      },
+      {
+        "key": "UPOWER_23630128_疑惑",
+        "val": "https://i0.hdslb.com/bfs/garb/b9b4ae02a39774f21d7736e1f35c24ae054547b8.png"
+      }
+    ]
+  }
+]

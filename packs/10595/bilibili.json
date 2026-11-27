@@ -1,0 +1,32 @@
+[
+  {
+    "name": "小姐姐殿下表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "小姐姐殿下表情包_行礼",
+        "val": "https://i0.hdslb.com/bfs/garb/770595ee9fe2def3decd68ce2df9d985e883fe2f.gif"
+      },
+      {
+        "key": "小姐姐殿下表情包_撒花瓣",
+        "val": "https://i0.hdslb.com/bfs/garb/357947cab8c753503ac5854a68b06fe43176cb1d.gif"
+      },
+      {
+        "key": "小姐姐殿下表情包_记下来",
+        "val": "https://i0.hdslb.com/bfs/garb/08ecc2e2d0a4be90bf7345ffddfddc7cc8b5b783.gif"
+      },
+      {
+        "key": "小姐姐殿下表情包_加冕",
+        "val": "https://i0.hdslb.com/bfs/garb/530eb37d03850e74594302a91c12f28547f38593.gif"
+      },
+      {
+        "key": "小姐姐殿下表情包_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/b6634c7feae2ad3143f6c9940f39ae1e58bb673f.gif"
+      },
+      {
+        "key": "小姐姐殿下表情包_耍帅",
+        "val": "https://i0.hdslb.com/bfs/garb/cb07b8802d39f466a8fa8989d5622de1f5625621.gif"
+      }
+    ]
+  }
+]

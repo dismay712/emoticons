@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Aimer",
+    "type": "image",
+    "items": [
+      {
+        "key": "Aimer_吃冰沙",
+        "val": "https://i0.hdslb.com/bfs/garb/38f96bff71bd8f6e892d8b57aedd0f339816570b.png"
+      },
+      {
+        "key": "Aimer_哭",
+        "val": "https://i0.hdslb.com/bfs/garb/40cc5b491a8df618e471d22547d91b3aa457db9f.png"
+      },
+      {
+        "key": "Aimer_唱歌",
+        "val": "https://i0.hdslb.com/bfs/garb/20291e90385dd3f261f1a32c21175fb4f1cf1c5b.png"
+      },
+      {
+        "key": "Aimer_心动",
+        "val": "https://i0.hdslb.com/bfs/garb/430d94ac323caf32b7b064a427d93763a7ac2f20.png"
+      },
+      {
+        "key": "Aimer_好耶",
+        "val": "https://i0.hdslb.com/bfs/garb/03278235765ffa322afc13ca77073319d80ba8b5.png"
+      },
+      {
+        "key": "Aimer_害羞",
+        "val": "https://i0.hdslb.com/bfs/garb/8ea4caf5cae07517622eb5fd5ce2350bd9cdb2af.png"
+      },
+      {
+        "key": "Aimer_干杯",
+        "val": "https://i0.hdslb.com/bfs/garb/91ca4041a23ab9d78d604b48f257d7087d78025b.png"
+      },
+      {
+        "key": "Aimer_点赞",
+        "val": "https://i0.hdslb.com/bfs/garb/87145500ab9e58b5e2c348a537b7e1be5f8c061d.png"
+      },
+      {
+        "key": "Aimer_心累",
+        "val": "https://i0.hdslb.com/bfs/garb/19beb3433b99fb2af42fb3f83455a8c86dfdb5e4.png"
+      },
+      {
+        "key": "Aimer_慌张",
+        "val": "https://i0.hdslb.com/bfs/garb/a8723aac7998f52f9c7b5deaa0c667054419677c.png"
+      },
+      {
+        "key": "Aimer_打招呼",
+        "val": "https://i0.hdslb.com/bfs/garb/84ac1ab15b9e77d6af98ca67966dc592b052f592.png"
+      },
+      {
+        "key": "Aimer_晚安",
+        "val": "https://i0.hdslb.com/bfs/garb/e524c4814657fb31d17671c20cd06f0d290f2153.png"
+      },
+      {
+        "key": "Aimer_暗中观察",
+        "val": "https://i0.hdslb.com/bfs/garb/c4437fff7610e0d84418e46928de3500ec956854.png"
+      },
+      {
+        "key": "Aimer_比心",
+        "val": "https://i0.hdslb.com/bfs/garb/70d58a0e6d76afd807b23dcd912741a13ef70dee.png"
+      },
+      {
+        "key": "Aimer_打call",
+        "val": "https://i0.hdslb.com/bfs/garb/72985fc95926fc9273007eab1fe2a10200ed8f73.png"
+      },
+      {
+        "key": "Aimer_生气",
+        "val": "https://i0.hdslb.com/bfs/garb/ecfb6dee203b60857415903f3b3d6fbc7b0013a6.png"
+      },
+      {
+        "key": "Aimer_疑问",
+        "val": "https://i0.hdslb.com/bfs/garb/41648f10d897f2c14b77fb72a834a4414109d6e6.png"
+      },
+      {
+        "key": "Aimer_祈祷",
+        "val": "https://i0.hdslb.com/bfs/garb/6107ff1827f9ea40d44507d041c8f2c205a1221f.png"
+      },
+      {
+        "key": "Aimer_邪笑",
+        "val": "https://i0.hdslb.com/bfs/garb/1bf44e1a133eb3226f0c81b538ae7c444e7643a5.png"
+      },
+      {
+        "key": "Aimer_震惊",
+        "val": "https://i0.hdslb.com/bfs/garb/0115ed02924ded538e4244d0f0ca88d431a8f8be.png"
+      }
+    ]
+  }
+]

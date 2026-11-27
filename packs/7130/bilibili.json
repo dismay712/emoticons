@@ -1,0 +1,44 @@
+[
+  {
+    "name": "邦邦的日常-动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "邦邦的日常-动态表情包_打瞌睡",
+        "val": "https://i0.hdslb.com/bfs/garb/ebfdd8eee4776818273fb5af25e8daf4b742c2da.gif"
+      },
+      {
+        "key": "邦邦的日常-动态表情包_红温",
+        "val": "https://i0.hdslb.com/bfs/garb/0d8196072d1012967709ae300d0ebd5c865a03bf.gif"
+      },
+      {
+        "key": "邦邦的日常-动态表情包_真诚",
+        "val": "https://i0.hdslb.com/bfs/garb/d7108cadc5c079ccc36621977666d2a1141d6e9b.gif"
+      },
+      {
+        "key": "邦邦的日常-动态表情包_emo",
+        "val": "https://i0.hdslb.com/bfs/garb/ee8ed0005d71d3c2137f6adb6b2a2740437ad354.gif"
+      },
+      {
+        "key": "邦邦的日常-动态表情包_哭了",
+        "val": "https://i0.hdslb.com/bfs/garb/e767c84042e45f44809bb95bf92246865bd6581a.gif"
+      },
+      {
+        "key": "邦邦的日常-动态表情包_啊啊啊啊",
+        "val": "https://i0.hdslb.com/bfs/garb/2a96770d57f5f932d8ce4ddc577289861ee53f4e.gif"
+      },
+      {
+        "key": "邦邦的日常-动态表情包_我错了",
+        "val": "https://i0.hdslb.com/bfs/garb/3f7b610c2e13a0ecbb5cea6c4c0183183c41f172.gif"
+      },
+      {
+        "key": "邦邦的日常-动态表情包_开心",
+        "val": "https://i0.hdslb.com/bfs/garb/b4a3966611aace15b8a20a86f472bd9cb0a5b6ef.gif"
+      },
+      {
+        "key": "邦邦的日常-动态表情包_欢迎",
+        "val": "https://i0.hdslb.com/bfs/garb/79e0a0eba8499e6269be560d35957fbd1e2fa939.gif"
+      }
+    ]
+  }
+]

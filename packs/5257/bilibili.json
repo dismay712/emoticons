@@ -1,0 +1,68 @@
+[
+  {
+    "name": "人格类型 rest",
+    "type": "image",
+    "items": [
+      {
+        "key": "人格类型_rest_床门",
+        "val": "https://i0.hdslb.com/bfs/garb/05b9e06bda17dca20dd8c697a08f767686a47e7e.png"
+      },
+      {
+        "key": "人格类型_rest_睡大觉",
+        "val": "https://i0.hdslb.com/bfs/garb/e6e54a599982ff2877d17a588aa9c1e1848cddd4.png"
+      },
+      {
+        "key": "人格类型_rest_睡美人",
+        "val": "https://i0.hdslb.com/bfs/garb/39952fb881c55e743e5b22b8e69018877821a0de.png"
+      },
+      {
+        "key": "人格类型_rest_万睡",
+        "val": "https://i0.hdslb.com/bfs/garb/38c7036a6c227cff8d28faff15e2c3bdeef787e5.png"
+      },
+      {
+        "key": "人格类型_rest_鳄梦",
+        "val": "https://i0.hdslb.com/bfs/garb/79127bc930a1f73052f6c20c1dd518118a6f4d8f.png"
+      },
+      {
+        "key": "人格类型_rest_起床",
+        "val": "https://i0.hdslb.com/bfs/garb/d00dcce121d4e0f44f025605305114bcaeda9665.png"
+      },
+      {
+        "key": "人格类型_rest_啊_",
+        "val": "https://i0.hdslb.com/bfs/garb/4b3f6e854eb01ec78aa890b979481e83509d81fc.png"
+      },
+      {
+        "key": "人格类型_rest_醒了",
+        "val": "https://i0.hdslb.com/bfs/garb/3129c854eb68309f34b1ca2a3daafa79a2a35886.png"
+      },
+      {
+        "key": "人格类型_rest_早上好",
+        "val": "https://i0.hdslb.com/bfs/garb/eb36ce2653dbb8605e199835f33f56f97d1bd290.png"
+      },
+      {
+        "key": "人格类型_rest_困得摇头",
+        "val": "https://i0.hdslb.com/bfs/garb/f3c3ade37f3bedf4b67e4aec673cbaedeefeb0df.png"
+      },
+      {
+        "key": "人格类型_rest_昏昏浴睡",
+        "val": "https://i0.hdslb.com/bfs/garb/2d20e11e79d59cd03042b87f5cbd4cb8fc5d8619.png"
+      },
+      {
+        "key": "人格类型_rest_打倒睡魔",
+        "val": "https://i0.hdslb.com/bfs/garb/afd0d60be31430fa0462d8c0f619ac440e481ef3.png"
+      },
+      {
+        "key": "人格类型_rest_打完了",
+        "val": "https://i0.hdslb.com/bfs/garb/37cf7d67711b7ee722706997006d8c67cf6da82f.png"
+      },
+      {
+        "key": "人格类型_rest_马上就睡",
+        "val": "https://i0.hdslb.com/bfs/garb/2fbed89c4ae44f1f408104510d5f56a12decc0d0.png"
+      },
+      {
+        "key": "人格类型_rest_裹紧被子",
+        "val": "https://i0.hdslb.com/bfs/garb/ec5abd713d12262ad0d712d81bbd1b2ac1a83b94.png"
+      }
+    ]
+  }
+]

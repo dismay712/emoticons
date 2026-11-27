@@ -1,0 +1,32 @@
+[
+  {
+    "name": "阿萨Aza（充电）",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_480680646_打call",
+        "val": "https://i0.hdslb.com/bfs/garb/66abf493f5908c1afb3349fb1bc4f9b58bd477ba.png"
+      },
+      {
+        "key": "UPOWER_480680646_思考",
+        "val": "https://i0.hdslb.com/bfs/garb/91d194926eacf0a794055c88b7a2f9a2ad622006.png"
+      },
+      {
+        "key": "UPOWER_480680646_探头",
+        "val": "https://i0.hdslb.com/bfs/garb/da491a62fe20eee2b0bc554a9f447d1ca0ea17df.png"
+      },
+      {
+        "key": "UPOWER_480680646_哇哦",
+        "val": "https://i0.hdslb.com/bfs/garb/5d7629eb8305246f100c20582bcb7c8e8f24ddc4.png"
+      },
+      {
+        "key": "UPOWER_480680646_赞",
+        "val": "https://i0.hdslb.com/bfs/garb/b5d9bfeadaea5988bb3784aa4981308be6cce495.png"
+      },
+      {
+        "key": "UPOWER_480680646_震惊",
+        "val": "https://i0.hdslb.com/bfs/garb/576ee513afb70bc1c4cbd67999db1db5b98d240f.png"
+      }
+    ]
+  }
+]

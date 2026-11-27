@@ -1,0 +1,32 @@
+[
+  {
+    "name": "水中22动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "水中22动态表情包_冲浪",
+        "val": "https://i0.hdslb.com/bfs/emote/21a88efdc032b28172c1c243344f306f793c2aca.gif"
+      },
+      {
+        "key": "水中22动态表情包_游泳",
+        "val": "https://i0.hdslb.com/bfs/emote/9bcd2300cb74a6eb002a705aba2847af6719963e.gif"
+      },
+      {
+        "key": "水中22动态表情包_划水",
+        "val": "https://i0.hdslb.com/bfs/emote/282db6607ed31acf9ca0b59493d5e4a83234a784.gif"
+      },
+      {
+        "key": "水中22动态表情包_呛水",
+        "val": "https://i0.hdslb.com/bfs/emote/4389eab0dda5815c49d944b91e16076dd5f0d388.gif"
+      },
+      {
+        "key": "水中22动态表情包_摸鱼",
+        "val": "https://i0.hdslb.com/bfs/emote/e47d5bdd70d96d23f42cd1a7d651cf6e8c25ba31.gif"
+      },
+      {
+        "key": "水中22动态表情包_唱歌",
+        "val": "https://i0.hdslb.com/bfs/emote/8394776c8ef338c9ea51e8a1082c235b50a7625f.gif"
+      }
+    ]
+  }
+]

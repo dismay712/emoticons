@@ -1,0 +1,16 @@
+[
+  {
+    "name": "预演01",
+    "type": "image",
+    "items": [
+      {
+        "key": "预演01_蛤",
+        "val": "https://i0.hdslb.com/bfs/emote/64f2bb389abf3e7946cca66c50f9e0c689e5df79.png"
+      },
+      {
+        "key": "预演01_害羞",
+        "val": "https://i0.hdslb.com/bfs/emote/94f640565e4fcee895cba0b54653bcaa28b89d4a.png"
+      }
+    ]
+  }
+]

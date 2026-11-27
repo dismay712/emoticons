@@ -1,0 +1,36 @@
+[
+  {
+    "name": "男法师动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "男法师动态表情包_输出",
+        "val": "https://i0.hdslb.com/bfs/emote/4eecb7a724e5e9f8e73d3cb84b59d6ba4bfa41a5.gif"
+      },
+      {
+        "key": "男法师动态表情包_嘲讽",
+        "val": "https://i0.hdslb.com/bfs/emote/b53910cf7c1ebc700d0e2f5ea7a2ffb1d57019db.gif"
+      },
+      {
+        "key": "男法师动态表情包_攻击动作",
+        "val": "https://i0.hdslb.com/bfs/emote/1cfd3f0e24ebec7ce88c1baf06d77c363109d3af.gif"
+      },
+      {
+        "key": "男法师动态表情包_攻击特效",
+        "val": "https://i0.hdslb.com/bfs/emote/933cf35265886b2e977e3b682db09ee5f6d8d348.gif"
+      },
+      {
+        "key": "男法师动态表情包_格挡",
+        "val": "https://i0.hdslb.com/bfs/emote/6a33bc39c3b9b42d8c68b5200bfef5cd58ddfb49.gif"
+      },
+      {
+        "key": "男法师动态表情包_跑步",
+        "val": "https://i0.hdslb.com/bfs/emote/df8fbbda684c58a69ee95aa6ce6f51b4b99b3ad9.gif"
+      },
+      {
+        "key": "男法师动态表情包_闪烁",
+        "val": "https://i0.hdslb.com/bfs/emote/16752217971fdd7e527c982057f2a49eb0a1c4e0.gif"
+      }
+    ]
+  }
+]
