@@ -1,0 +1,208 @@
+[
+  {
+    "name": "小电视",
+    "type": "image",
+    "items": [
+      {
+        "key": "tv_白眼",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/2665e0e22b67a2034133546c.gif"
+      },
+      {
+        "key": "tv_doge",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/828a89d5023ba8ec41e2c365.gif"
+      },
+      {
+        "key": "tv_坏笑",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/6954702743e9c8fd27141715.gif"
+      },
+      {
+        "key": "tv_难过",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/7ac4d170827a7ca9c198e34e.gif"
+      },
+      {
+        "key": "tv_生气",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/a8e21d30c46e51e45cb9a073.gif"
+      },
+      {
+        "key": "tv_委屈",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/2380efe1dd392525d8a1ec8c.gif"
+      },
+      {
+        "key": "tv_斜眼笑",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/53fe51ead0c191fee549e914.gif"
+      },
+      {
+        "key": "tv_呆",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/7a14d5b939071b12086ce606.gif"
+      },
+      {
+        "key": "tv_发怒",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/50336abf95a2ea86d76e8153.gif"
+      },
+      {
+        "key": "tv_惊吓",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/bfc6c48d164f62ce69ca981e.gif"
+      },
+      {
+        "key": "tv_呕吐",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/d1c1a9e5263eec1fc0c85053.gif"
+      },
+      {
+        "key": "tv_思考",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/d645d052bb86102f0f752400.gif"
+      },
+      {
+        "key": "tv_微笑",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/fd03a95c7361922d9d913af2.gif"
+      },
+      {
+        "key": "tv_疑问",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/f715fb5be01b28c8db2dee3a.gif"
+      },
+      {
+        "key": "tv_大哭",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/de7d979753dd929f4fc246f9.gif"
+      },
+      {
+        "key": "tv_鼓掌",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/beaaf03969628b2dcab9df93.gif"
+      },
+      {
+        "key": "tv_抠鼻",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/7be95b67c45604e0c1c39a89.gif"
+      },
+      {
+        "key": "tv_亲亲",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/19638797a1112f120116b784.gif"
+      },
+      {
+        "key": "tv_调皮",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/1308d22f0d2bffd8b585c558.gif"
+      },
+      {
+        "key": "tv_笑哭",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/8d3a19438877de8bd95388f9.gif"
+      },
+      {
+        "key": "tv_晕",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/b8718f9e24e5b7681ab9278c.gif"
+      },
+      {
+        "key": "tv_点赞",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/0737f9c53ddd80c02884ac10.gif"
+      },
+      {
+        "key": "tv_害羞",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/a368859e50833845dea10bfa.gif"
+      },
+      {
+        "key": "tv_睡着",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/bf5244a0294748a349c0a240.gif"
+      },
+      {
+        "key": "tv_色",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/8e3a346de8cc190484e4cab0.gif"
+      },
+      {
+        "key": "tv_吐血",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/bbb80593930c8e4e49376189.gif"
+      },
+      {
+        "key": "tv_无奈",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/bd531b837f4c42c51a381c61.gif"
+      },
+      {
+        "key": "tv_再见",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/419fd03b278c179736797b9c.gif"
+      },
+      {
+        "key": "tv_流汗",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/03ecf5bd3290f30aac5b2dee.gif"
+      },
+      {
+        "key": "tv_偷笑",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/21dcec10f2c977fcabb2e453.gif"
+      },
+      {
+        "key": "tv_抓狂",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/2fb9a561cc422b2f63471d17.gif"
+      },
+      {
+        "key": "tv_黑人问号",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/b91e39d0f575962443f3d390.gif"
+      },
+      {
+        "key": "tv_困",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/653a0384169db70d8cb94691.gif"
+      },
+      {
+        "key": "tv_打脸",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/ad73f68659eb7197773cb2b5.gif"
+      },
+      {
+        "key": "tv_闭嘴",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/07b92501dd746d92dec51aed.gif"
+      },
+      {
+        "key": "tv_鄙视",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/8060512f2f93e4b883e7ff33.gif"
+      },
+      {
+        "key": "tv_腼腆",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/fcdb8d1b384e6e0915cd375b.gif"
+      },
+      {
+        "key": "tv_馋",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/6d2048dd5dff5570e9e1287c.gif"
+      },
+      {
+        "key": "tv_可爱",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/868591e074d0c1183dfd1b33.gif"
+      },
+      {
+        "key": "tv_发财",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/14fc8622db28324c889688f4.gif"
+      },
+      {
+        "key": "tv_生病",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/f4bbada885ae761fe1425b61.gif"
+      },
+      {
+        "key": "tv_流鼻血",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/24204c19b63082c2980fc649.gif"
+      },
+      {
+        "key": "tv_尴尬",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/fe29086d1c893ccbc43f1315.gif"
+      },
+      {
+        "key": "tv_大佬",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/0bc2c3bd0e7d5cc4778f92a9.gif"
+      },
+      {
+        "key": "tv_流泪",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/90519d5608afa9e3041c5841.png"
+      },
+      {
+        "key": "tv_冷漠",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/7c32d01de2c2cf72ff39403a.png"
+      },
+      {
+        "key": "tv_皱眉",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/64dd5329425d595a9320afe6.png"
+      },
+      {
+        "key": "tv_鬼脸",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/6cc9a6cfed119cd929b7e072.png"
+      },
+      {
+        "key": "tv_调侃",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/bf82cdb2bd6acef4e9c522f5.png"
+      },
+      {
+        "key": "tv_目瞪口呆",
+        "val": "https://raw.githubusercontent.com/dismay712/emoticons/main/images/2/0577461ab955c830e5bcb85a.png"
+      }
+    ]
+  }
+]
