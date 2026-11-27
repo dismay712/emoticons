@@ -51,7 +51,7 @@ frontend:
     - https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/packs/2/cdn.json
 ```
 
-按照 Artalk 的[官方说明](https://artalk.js.org/zh/guide/frontend/emoticons)，后端配置文件及控制中心中的表情设置优先于前端配置。如果修改前端后没有生效，请同时检查这两处。
+按照 Artalk 当前的[界面配置说明](https://artalk.js.org/zh/guide/frontend/config.html)，v2.10.0 及以上默认优先使用前端 `Artalk.init()` 配置（`preferRemoteConf: false`）；设置 `preferRemoteConf: true` 时优先使用远程配置。旧版 v2.9.x 的默认优先级不同。建议把表情包配置集中在前端或后台一处，避免两边的 `emoticons` 数组被合并加载；[当前合并实现](https://github.com/ArtalkJS/Artalk/blob/34481bd9d273b75bdfe94a4f925a91643e0f7bd3/ui/artalk/src/lib/merge-deep.ts)会拼接数组。`useBackendConf` 已废弃，不应再用它控制配置优先级。
 
 ### 三种图片地址
 
