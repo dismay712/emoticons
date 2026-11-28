@@ -1,0 +1,405 @@
+name: Preview gallery
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Regenerate all pack previews
+        type: boolean
+        default: false
+        required: false
+  workflow_run:
+    workflows:
+      - Sync emoticons
+    types:
+      - completed
+    branches:
+      - main
+  push:
+    branches:
+      - main
+    paths:
+      - site/**
+      - scripts/preview.py
+      - tests/test_preview.py
+      - requirements-preview.txt
+      - .github/workflows/preview.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: emoticons-preview
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: '1'
+
+jobs:
+  prepare:
+    if: >-
+      ${{ (github.event_name == 'workflow_run' &&
+           github.event.workflow_run.conclusion == 'success' &&
+           github.event.workflow_run.head_branch == 'main' &&
+           github.event.workflow_run.head_repository.full_name == github.repository) ||
+          (github.event_name != 'workflow_run' && github.ref == 'refs/heads/main') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      source_sha: ${{ steps.source.outputs.sha }}
+      artifact_key: ${{ steps.source.outputs.artifact_key }}
+      data_branch_sha: ${{ steps.state.outputs.sha }}
+      matrix: ${{ steps.plan.outputs.matrix }}
+      changed_count: ${{ steps.plan.outputs.changed_count }}
+      needs_publish: ${{ steps.plan.outputs.needs_publish }}
+    steps:
+      - name: Check out the current trusted main branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Fix the source revision for every job
+        id: source
+        shell: bash
+        run: |
+          printf 'sha=%s\n' "$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          printf 'artifact_key=preview-%s-%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
+
+      - name: Restore the persistent preview snapshot
+        id: state
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .preview-data
+          set +e
+          preview_remote=$(git ls-remote --exit-code --heads origin refs/heads/preview-data)
+          preview_status=$?
+          set -e
+          if [ "$preview_status" -eq 2 ]; then
+            printf 'sha=\n' >> "$GITHUB_OUTPUT"
+            echo "No preview-data branch yet; preparing the first build."
+          elif [ "$preview_status" -ne 0 ]; then
+            echo "Cannot read preview-data; refusing to treat a network or permission error as an empty snapshot." >&2
+            exit "$preview_status"
+          else
+            read -r preview_sha preview_ref <<< "$preview_remote"
+            [[ "$preview_sha" =~ ^[0-9a-f]{40}$ && "$preview_ref" == refs/heads/preview-data ]]
+            git fetch --no-tags --depth=1 origin "$preview_sha"
+            git archive "$preview_sha" | tar -x -C .preview-data
+            printf 'sha=%s\n' "$preview_sha" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-preview.txt
+
+      - name: Install preview dependencies
+        run: python -m pip install -r requirements-preview.txt
+
+      - name: Test incremental preview generation
+        run: python -m unittest discover -s tests -p 'test_preview.py' -v
+
+      - name: Set up Node for gallery syntax validation
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Check the gallery script
+        run: node --check site/app.js
+
+      - name: Plan only changed packs
+        id: plan
+        shell: bash
+        env:
+          FORCE_PREVIEWS: ${{ github.event_name == 'workflow_dispatch' && inputs.force || false }}
+          REPUBLISH_PREVIEWS: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          set -euo pipefail
+          preview_options=()
+          if [ "$FORCE_PREVIEWS" = true ]; then
+            preview_options+=(--force)
+          fi
+          python scripts/preview.py plan --root . --state-dir .preview-data \
+            --plan .preview-plan.json --shards 16 "${preview_options[@]}"
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          plan = json.loads(Path('.preview-plan.json').read_text())
+          assert isinstance(plan['needs_publish'], bool)
+          assert isinstance(plan['changed_count'], int) and plan['changed_count'] >= 0
+          if os.environ['REPUBLISH_PREVIEWS'] == 'true':
+              plan['needs_publish'] = True
+              Path('.preview-plan.json').write_text(json.dumps(plan, ensure_ascii=False) + '\n')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write('matrix=' + json.dumps(plan['matrix'], separators=(',', ':')) + '\n')
+              output.write('changed_count=' + str(plan['changed_count']) + '\n')
+              output.write('needs_publish=' + str(plan['needs_publish']).lower() + '\n')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('## Preview plan\n\n')
+              summary.write(f"Changed or pending packs: **{plan['changed_count']}**\n\n")
+              summary.write(f"Publish required: **{plan['needs_publish']}**\n")
+          PY
+
+      - name: Share the immutable build plan
+        if: steps.plan.outputs.needs_publish == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ steps.source.outputs.artifact_key }}-plan
+          path: .preview-plan.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: true
+
+  render:
+    needs: prepare
+    if: needs.prepare.outputs.changed_count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - name: Check out the planned source revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.prepare.outputs.source_sha }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Download the build plan
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ${{ needs.prepare.outputs.artifact_key }}-plan
+          path: .
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-preview.txt
+
+      - name: Install preview dependencies
+        run: python -m pip install -r requirements-preview.txt
+
+      - name: Restore reusable thumbnails for this shard
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/preview-thumbs
+          key: preview-thumbs-v1-${{ runner.os }}-shard-${{ matrix.shard }}-${{ matrix.cache_key }}
+          restore-keys: |
+            preview-thumbs-v1-${{ runner.os }}-shard-${{ matrix.shard }}-
+
+      - name: Render changed packs
+        id: render
+        timeout-minutes: 110
+        shell: bash
+        env:
+          PREVIEW_SHARD: ${{ matrix.shard }}
+        run: |
+          python scripts/preview.py render --root . --plan .preview-plan.json \
+            --shard "$PREVIEW_SHARD" --cache-dir .cache/preview-thumbs \
+            --output .preview-shard --workers 6
+
+      - name: Upload this shard's images and result
+        if: ${{ always() && hashFiles('.preview-shard/result.json') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ needs.prepare.outputs.artifact_key }}-shard-${{ matrix.shard }}
+          path: .preview-shard/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: true
+
+  assemble:
+    needs:
+      - prepare
+      - render
+    if: >-
+      ${{ always() && !cancelled() && needs.prepare.result == 'success' &&
+          needs.prepare.outputs.needs_publish == 'true' &&
+          (needs.render.result == 'success' || needs.render.result == 'failure' ||
+           needs.render.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      publish: ${{ steps.persist.outputs.publish }}
+    steps:
+      - name: Check out the planned source revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.prepare.outputs.source_sha }}
+          fetch-depth: 1
+
+      - name: Restore the exact preview base used by the plan
+        shell: bash
+        env:
+          DATA_BRANCH_SHA: ${{ needs.prepare.outputs.data_branch_sha }}
+        run: |
+          set -euo pipefail
+          mkdir -p .preview-data .preview-results
+          if [ -n "$DATA_BRANCH_SHA" ]; then
+            [[ "$DATA_BRANCH_SHA" =~ ^[0-9a-f]{40}$ ]]
+            git fetch --no-tags --depth=1 origin "$DATA_BRANCH_SHA"
+            git archive "$DATA_BRANCH_SHA" | tar -x -C .preview-data
+          fi
+
+      - name: Download the build plan
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ${{ needs.prepare.outputs.artifact_key }}-plan
+          path: .
+
+      - name: Download every rendered shard
+        if: needs.prepare.outputs.changed_count != '0'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: ${{ needs.prepare.outputs.artifact_key }}-shard-*
+          path: .preview-results
+          merge-multiple: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-preview.txt
+
+      - name: Install preview dependencies
+        run: python -m pip install -r requirements-preview.txt
+
+      - name: Assemble the gallery and preserve unchanged previews
+        run: >-
+          python scripts/preview.py assemble --root . --plan .preview-plan.json
+          --state-dir .preview-data --results-dir .preview-results
+          --site-dir site --output _site
+
+      - name: Persist changed preview data without touching main
+        id: persist
+        shell: bash
+        env:
+          DATA_BRANCH_SHA: ${{ needs.prepare.outputs.data_branch_sha }}
+          REPUBLISH_PREVIEWS: ${{ github.event_name == 'workflow_dispatch' }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          set -euo pipefail
+          preview_git_dir=$(git rev-parse --absolute-git-dir)
+          preview_index="$RUNNER_TEMP/preview-index-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          trap 'rm -f "$preview_index"' EXIT
+          preview_git() {
+            GIT_INDEX_FILE="$preview_index" git -C .preview-data \
+              --git-dir="$preview_git_dir" --work-tree="$GITHUB_WORKSPACE/.preview-data" "$@"
+          }
+          preview_git read-tree --empty
+          preview_git add --all
+          preview_tree=$(preview_git write-tree)
+          preview_changed=true
+          if [ -n "$DATA_BRANCH_SHA" ] && [ "$preview_tree" = "$(git rev-parse "$DATA_BRANCH_SHA^{tree}")" ]; then
+            preview_changed=false
+          fi
+          if [ "$preview_changed" = false ] && [ "$REPUBLISH_PREVIEWS" != true ]; then
+            echo "Preview data is unchanged; skipping the Pages upload and deployment."
+            printf 'publish=false\n' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          set +e
+          preview_remote=$(git ls-remote --exit-code --heads origin refs/heads/preview-data)
+          preview_status=$?
+          set -e
+          if [ "$preview_status" -eq 2 ]; then
+            preview_current_sha=''
+          elif [ "$preview_status" -ne 0 ]; then
+            echo "Cannot verify preview-data before publishing." >&2
+            exit "$preview_status"
+          else
+            read -r preview_current_sha preview_ref <<< "$preview_remote"
+            [[ "$preview_current_sha" =~ ^[0-9a-f]{40}$ && "$preview_ref" == refs/heads/preview-data ]]
+          fi
+          if [ "$preview_current_sha" != "$DATA_BRANCH_SHA" ]; then
+            # Retrying after a successful data push is safe when the exact tree
+            # is already present. A different tree must be replanned.
+            if [ -n "$preview_current_sha" ]; then
+              git fetch --no-tags --depth=1 origin "$preview_current_sha"
+              if [ "$preview_tree" = "$(git rev-parse "$preview_current_sha^{tree}")" ]; then
+                echo "This exact preview tree is already persisted; retrying publication."
+                printf 'publish=true\n' >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+            fi
+            echo "preview-data changed since this plan; refusing to overwrite it. Run the workflow again." >&2
+            exit 1
+          fi
+          if [ "$preview_changed" = false ]; then
+            echo "Manually republishing the existing preview data."
+            printf 'publish=true\n' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          preview_parents=()
+          if [ -n "$DATA_BRANCH_SHA" ]; then
+            preview_parents=(-p "$DATA_BRANCH_SHA")
+          fi
+          preview_commit=$(printf 'chore: update preview gallery data\n' | \
+            git commit-tree "$preview_tree" "${preview_parents[@]}")
+          git push origin "$preview_commit:refs/heads/preview-data"
+          printf 'publish=true\n' >> "$GITHUB_OUTPUT"
+
+      - name: Summarize generated previews
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          data = json.loads(Path('build-summary.json').read_text())
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('## Preview results\n\n| Item | Count |\n| --- | ---: |\n')
+              for key in ('ready_packs', 'pending_packs', 'stale_packs', 'failed_packs', 'rendered_packs', 'changed_files', 'site_bytes'):
+                  summary.write(f'| {key} | {data[key]} |\n')
+          PY
+
+      - name: Configure GitHub Pages
+        if: steps.persist.outputs.publish == 'true'
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Upload the complete Pages site
+        if: steps.persist.outputs.publish == 'true'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+          retention-days: 7
+
+  deploy:
+    needs: assemble
+    if: >-
+      ${{ always() && !cancelled() && needs.assemble.result == 'success' &&
+          needs.assemble.outputs.publish == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the preview gallery
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

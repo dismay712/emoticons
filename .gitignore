@@ -10,3 +10,11 @@ sync_failures.json
 download_failures.json
 .sync.lock
 .sync-staging/
+.cache/preview-thumbs/
+.preview-data/
+.preview-plan.json
+.preview-shard/
+.preview-results/
+.preview-site-*/
+_site/
+build-summary.json
