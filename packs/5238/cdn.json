@@ -1,0 +1,68 @@
+[
+  {
+    "name": "有兽焉可动塔罗",
+    "type": "image",
+    "items": [
+      {
+        "key": "有兽焉可动塔罗_你醒啦",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/f3afe4689fffc014c961b496.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_举手",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/07702925eda2325607758ff2.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_拍照",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/27f5f15ab49c03069acc38bb.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_风火轮",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/3845009eb4785c7b5d6488a6.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_害怕",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/b7cda8c8c036c941244aab2b.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_快跑",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/d4c79a9af0fd62bf6230d918.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_略略略",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/e4959df70bf73b6f9ce1b8e3.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_睡觉",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/80950a15430775a0c1d73ae1.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_干杯",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/6a818177473477580e348bfb.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_发射",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/4781f9c63ce2214bb681ddde.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_拼手速",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/bf6fdedf452568fa972bc598.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_撒钱",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/c240781cf1484f1f5f5e624f.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_笔芯",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/f770d0510b1aef635cbb6e17.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_好香",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/da4ae1f5f3246fcac8a996d5.gif"
+      },
+      {
+        "key": "有兽焉可动塔罗_晕倒",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/5238/a2a44c42d09663274bd1179c.gif"
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "name": "UP主发电机",
+    "type": "image",
+    "items": [
+      {
+        "key": "UPOWER_1453409239_充充充",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/4630137a1fde112e230f1fe1.png"
+      },
+      {
+        "key": "UPOWER_1453409239_充电中",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/904cd8f71fabeb8f969eebdc.png"
+      },
+      {
+        "key": "UPOWER_1453409239_电量不足",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/e2a958b8f8c805254b072ee4.png"
+      },
+      {
+        "key": "UPOWER_1453409239_电你电你",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/f19e6fb7a9a7ea5c62b9caf1.png"
+      },
+      {
+        "key": "UPOWER_1453409239_十万伏特",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/d072fc7acedf5e38ded3df9f.png"
+      },
+      {
+        "key": "UPOWER_1453409239_电力饱满",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/2aac146b7e722611b1f750dc.png"
+      },
+      {
+        "key": "UPOWER_1453409239_急需充电",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/6769edc33053f357a011d17c.png"
+      },
+      {
+        "key": "UPOWER_1453409239_干杯",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/9e25e42020cd3f150a52ff5f.png"
+      },
+      {
+        "key": "UPOWER_1453409239_满电复活",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/2cb0a11b1551d4b93df1bd80.png"
+      },
+      {
+        "key": "UPOWER_1453409239_期待期待",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/3825/53f0700c106485177f4433cb.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "提督",
+    "type": "image",
+    "items": [
+      {
+        "key": "提督_棒",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/ca2479374e6f87a223a7d02e.png"
+      },
+      {
+        "key": "提督_mua",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/92665e346ea2e44e306421ff.png"
+      },
+      {
+        "key": "提督_啊咧",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/a7fff59ce44915a751a57756.png"
+      },
+      {
+        "key": "提督_傲娇",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/8750ba346d7eeb1f2df08c7b.png"
+      },
+      {
+        "key": "提督_抱抱",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/06c1401bb3634ffd5bae1e1d.png"
+      },
+      {
+        "key": "提督_呆住",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/d1bd7f1b5ec38030ced1b8c6.png"
+      },
+      {
+        "key": "提督_好耶",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/80da728991f2cb5cb0e44f7d.png"
+      },
+      {
+        "key": "提督_警觉",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/e2c966c122293c24b1ba3826.png"
+      },
+      {
+        "key": "提督_哭笑不得",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/cbd3ffdc283dac07e02526ea.png"
+      },
+      {
+        "key": "提督_泪目",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/42dd0042e0b742dd7c1b9024.png"
+      },
+      {
+        "key": "提督_生气",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/11fd76ac456e74af9fbe1eb5.png"
+      },
+      {
+        "key": "提督_耍酷",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/10edeafab53a1c8c50b5bd55.png"
+      },
+      {
+        "key": "提督_嘻嘻",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/059080011a46959a4f658689.png"
+      },
+      {
+        "key": "提督_心动",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/951751bf8e1686c346cdfd30.png"
+      },
+      {
+        "key": "提督_召唤好运",
+        "val": "https://cdn.jsdelivr.net/gh/dismay712/emoticons@main/images/216/5dfa69e3bf9cff790d76a06e.png"
+      }
+    ]
+  }
+]
