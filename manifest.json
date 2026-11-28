@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "fca495345345c5bf908229fd8871a736d88ab120",
+    "commit": "626c95da0b9cd4f32acbdaa71e590adc3e25372e",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "c48569634c46ff96370a65b71508c779d8939679a910a7c772d59eedfa862d25",
-    "pack_count": 8015
+    "catalog_sha256": "e60286b9f3652a2c3cf6eb497244407f4dd37b4f9da4b5864c51355ae8e407f7",
+    "pack_count": 8017
   },
   "native_packs": [
     {
@@ -56119,6 +56119,20 @@
       "file": "10632-炫神表情包.json",
       "name": "炫神表情包",
       "count": 20
+    },
+    {
+      "id": "10633",
+      "pack_key": "10633",
+      "file": "10633-JJALTOON（充电）.json",
+      "name": "JJALTOON（充电）",
+      "count": 18
+    },
+    {
+      "id": "10634",
+      "pack_key": "10634",
+      "file": "10634-海猫鸣泣之时咲表情包.json",
+      "name": "海猫鸣泣之时咲表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64136,7 +64150,9 @@
     "10629",
     "10630",
     "10631",
-    "10632"
+    "10632",
+    "10633",
+    "10634"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64163,7 +64179,7 @@
     "9813-a8806198",
     "9813-54b6a7e6"
   ],
-  "native_total_entries": 142802,
+  "native_total_entries": 142840,
   "packs": [
     {
       "id": "1",
