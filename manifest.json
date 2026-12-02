@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "626c95da0b9cd4f32acbdaa71e590adc3e25372e",
+    "commit": "cbe48b04b1dd93e9235ddbc213217b3f22e35701",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "e60286b9f3652a2c3cf6eb497244407f4dd37b4f9da4b5864c51355ae8e407f7",
-    "pack_count": 8017
+    "catalog_sha256": "d6d161dd46a31b48804d2a05a19b0071f2756a870ddde8942a2c1c62fdfae0b4",
+    "pack_count": 8019
   },
   "native_packs": [
     {
@@ -56133,6 +56133,20 @@
       "file": "10634-海猫鸣泣之时咲表情包.json",
       "name": "海猫鸣泣之时咲表情包",
       "count": 20
+    },
+    {
+      "id": "10635",
+      "pack_key": "10635",
+      "file": "10635-章北海official（充电）.json",
+      "name": "章北海official（充电）",
+      "count": 10
+    },
+    {
+      "id": "10636",
+      "pack_key": "10636",
+      "file": "10636-时箱表情包.json",
+      "name": "时箱表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64152,7 +64166,9 @@
     "10631",
     "10632",
     "10633",
-    "10634"
+    "10634",
+    "10635",
+    "10636"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64179,7 +64195,7 @@
     "9813-a8806198",
     "9813-54b6a7e6"
   ],
-  "native_total_entries": 142840,
+  "native_total_entries": 142870,
   "packs": [
     {
       "id": "1",
