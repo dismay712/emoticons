@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "cbe48b04b1dd93e9235ddbc213217b3f22e35701",
+    "commit": "56a30549d07c2236cbe85b43637b95cf350f38d3",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "d6d161dd46a31b48804d2a05a19b0071f2756a870ddde8942a2c1c62fdfae0b4",
-    "pack_count": 8019
+    "catalog_sha256": "d6b0b945e582d645c5ed677f655d7b10e32d0011aefc626a3c5158dd0ee3e434",
+    "pack_count": 8023
   },
   "native_packs": [
     {
@@ -56147,6 +56147,34 @@
       "file": "10636-时箱表情包.json",
       "name": "时箱表情包",
       "count": 20
+    },
+    {
+      "id": "10637",
+      "pack_key": "10637",
+      "file": "10637-区宝宝日常.json",
+      "name": "区宝宝日常",
+      "count": 15
+    },
+    {
+      "id": "10638",
+      "pack_key": "10638",
+      "file": "10638-小蓝兔女仆.json",
+      "name": "小蓝兔女仆",
+      "count": 15
+    },
+    {
+      "id": "10639",
+      "pack_key": "10639",
+      "file": "10639-樱桃的书包.萌萌国度.json",
+      "name": "樱桃的书包．萌萌国度",
+      "count": 15
+    },
+    {
+      "id": "10640",
+      "pack_key": "10640",
+      "file": "10640-芋你同行静态表情包.json",
+      "name": "芋你同行静态表情包",
+      "count": 25
     }
   ],
   "native_pack_keys": [
@@ -64168,7 +64196,11 @@
     "10633",
     "10634",
     "10635",
-    "10636"
+    "10636",
+    "10637",
+    "10638",
+    "10639",
+    "10640"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64195,7 +64227,7 @@
     "9813-a8806198",
     "9813-54b6a7e6"
   ],
-  "native_total_entries": 142870,
+  "native_total_entries": 142940,
   "packs": [
     {
       "id": "1",
