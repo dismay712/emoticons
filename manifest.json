@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "42e7ec51c7230cbe558aebc635999c11ce369a00",
+    "commit": "a70c0129253a07cde5af3e05d57db39cb58cff84",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "1eeeaba5c4d62137278e763bb33a4cb26ad636194742c057586c14394fdcb2ff",
-    "pack_count": 8030
+    "catalog_sha256": "59178f96fe30b6a4a40753a9caaca96a93dc55085c8fd370a1113152054e3080",
+    "pack_count": 8033
   },
   "native_packs": [
     {
@@ -56224,6 +56224,27 @@
       "file": "10647-洛天依闪耀静态表情包.json",
       "name": "洛天依闪耀静态表情包",
       "count": 20
+    },
+    {
+      "id": "10648",
+      "pack_key": "10648",
+      "file": "10648-蚊叽叽（充电）.json",
+      "name": "蚊叽叽（充电）",
+      "count": 0
+    },
+    {
+      "id": "10650",
+      "pack_key": "10650",
+      "file": "10650-薇命苦啊.json",
+      "name": "薇命苦啊",
+      "count": 20
+    },
+    {
+      "id": "10651",
+      "pack_key": "10651",
+      "file": "10651-乐队小拉.json",
+      "name": "乐队小拉",
+      "count": 25
     }
   ],
   "native_pack_keys": [
@@ -64256,7 +64277,10 @@
     "10644",
     "10645",
     "10646",
-    "10647"
+    "10647",
+    "10648",
+    "10650",
+    "10651"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64281,9 +64305,10 @@
     "9750-9a1e4e57",
     "9750-9fe34300",
     "9813-a8806198",
-    "9813-54b6a7e6"
+    "9813-54b6a7e6",
+    "10648"
   ],
-  "native_total_entries": 143075,
+  "native_total_entries": 143120,
   "packs": [
     {
       "id": "1",
