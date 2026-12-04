@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "56a30549d07c2236cbe85b43637b95cf350f38d3",
+    "commit": "42e7ec51c7230cbe558aebc635999c11ce369a00",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "d6b0b945e582d645c5ed677f655d7b10e32d0011aefc626a3c5158dd0ee3e434",
-    "pack_count": 8023
+    "catalog_sha256": "1eeeaba5c4d62137278e763bb33a4cb26ad636194742c057586c14394fdcb2ff",
+    "pack_count": 8030
   },
   "native_packs": [
     {
@@ -56175,6 +56175,55 @@
       "file": "10640-芋你同行静态表情包.json",
       "name": "芋你同行静态表情包",
       "count": 25
+    },
+    {
+      "id": "10641",
+      "pack_key": "10641",
+      "file": "10641-梨安收藏集动态表情包.json",
+      "name": "梨安收藏集动态表情包",
+      "count": 20
+    },
+    {
+      "id": "10642",
+      "pack_key": "10642",
+      "file": "10642-日蚀牧师.json",
+      "name": "日蚀牧师",
+      "count": 15
+    },
+    {
+      "id": "10643",
+      "pack_key": "10643",
+      "file": "10643-小花仙花境回廊系列.json",
+      "name": "小花仙花境回廊系列",
+      "count": 25
+    },
+    {
+      "id": "10644",
+      "pack_key": "10644",
+      "file": "10644-白色相簿2表情包.json",
+      "name": "白色相簿2表情包",
+      "count": 20
+    },
+    {
+      "id": "10645",
+      "pack_key": "10645",
+      "file": "10645-蓝虎皮鹦鹉.json",
+      "name": "蓝虎皮鹦鹉",
+      "count": 15
+    },
+    {
+      "id": "10646",
+      "pack_key": "10646",
+      "file": "10646-洛天依闪耀动态表情包.json",
+      "name": "洛天依闪耀动态表情包",
+      "count": 20
+    },
+    {
+      "id": "10647",
+      "pack_key": "10647",
+      "file": "10647-洛天依闪耀静态表情包.json",
+      "name": "洛天依闪耀静态表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64200,7 +64249,14 @@
     "10637",
     "10638",
     "10639",
-    "10640"
+    "10640",
+    "10641",
+    "10642",
+    "10643",
+    "10644",
+    "10645",
+    "10646",
+    "10647"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64227,7 +64283,7 @@
     "9813-a8806198",
     "9813-54b6a7e6"
   ],
-  "native_total_entries": 142940,
+  "native_total_entries": 143075,
   "packs": [
     {
       "id": "1",
