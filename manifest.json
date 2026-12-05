@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "a70c0129253a07cde5af3e05d57db39cb58cff84",
+    "commit": "d510498d46bc9dd2c6560d2056850774cce334a0",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "59178f96fe30b6a4a40753a9caaca96a93dc55085c8fd370a1113152054e3080",
-    "pack_count": 8033
+    "catalog_sha256": "a64bf0ae3ba87d6785268d3c2637b67202a30b6fe4e435dd9e03876e66c85741",
+    "pack_count": 8034
   },
   "native_packs": [
     {
@@ -174,7 +174,7 @@
       "pack_key": "53",
       "file": "53-热词系列一.json",
       "name": "热词系列",
-      "count": 86
+      "count": 87
     },
     {
       "id": "55",
@@ -56233,6 +56233,13 @@
       "count": 0
     },
     {
+      "id": "10649",
+      "pack_key": "10649",
+      "file": "10649-爽剧漫工厂（充电）.json",
+      "name": "爽剧漫工厂（充电）",
+      "count": 12
+    },
+    {
       "id": "10650",
       "pack_key": "10650",
       "file": "10650-薇命苦啊.json",
@@ -64279,6 +64286,7 @@
     "10646",
     "10647",
     "10648",
+    "10649",
     "10650",
     "10651"
   ],
@@ -64308,7 +64316,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143120,
+  "native_total_entries": 143133,
   "packs": [
     {
       "id": "1",
@@ -66675,6 +66683,13 @@
       "variant": "auto",
       "items": [
         {
+          "key": "潜水中",
+          "source_url": "https://i0.hdslb.com/bfs/emote/f9f8b5c18b497e3ea2f2c46eadd6e02316e08e0f.png",
+          "path": "images/53/2123edf9a31d4a09136e39cb.png",
+          "size_bytes": 8329,
+          "sha256": "e2607941b00ff1885f2dd26b802b4a3942ae130d4595820040c5728e17db15ff"
+        },
+        {
           "key": "牧神记_一剑开皇",
           "source_url": "https://i0.hdslb.com/bfs/emote/fdf94601f03fa4b189653e0e841357905719591c.png",
           "path": "images/53/f8fd55952ebab8df0770d191.png",
@@ -67278,7 +67293,7 @@
         }
       ],
       "source_file": "sources/53.json",
-      "source_sha256": "f54964881511704a62637f1a34b73f36692e5e155814c2e2b670bf64e85c0278"
+      "source_sha256": "c15e009b25645e4d5675929a24c8f53cbdc4215cb133f4efcc4e531546ba7b8b"
     },
     {
       "id": "110",
@@ -77837,6 +77852,6 @@
       "source_sha256": "7401cb2862151aa688b4ab55fc3138e2e5ac8b663e91c11e9bd0a6ccd6dafe47"
     }
   ],
-  "total_images": 1790,
-  "total_bytes": 54722431
+  "total_images": 1791,
+  "total_bytes": 54730760
 }
