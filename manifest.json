@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "515d7a7184eb1b438bb79c582038f48af10d57f6",
+    "commit": "5f18ea5228df37a8173dd5168c7935ccffb19722",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "0535266de1facbb37f0114b4be7ec8288e8171f0d829dc7707363c9aebb9917b",
-    "pack_count": 8035
+    "catalog_sha256": "f26311222401c50aa4971eb1ff9fe36375f9334bf0771f262e6b49533e49ccca",
+    "pack_count": 8039
   },
   "native_packs": [
     {
@@ -56259,6 +56259,34 @@
       "file": "10652-灵笼·遇见你是最美好的事.json",
       "name": "灵笼·遇见你是最美好的事",
       "count": 15
+    },
+    {
+      "id": "10653",
+      "pack_key": "10653",
+      "file": "10653-机智罗_LX（充电）.json",
+      "name": "机智罗_LX（充电）",
+      "count": 1
+    },
+    {
+      "id": "10654",
+      "pack_key": "10654",
+      "file": "10654-薄荷Miint表情.json",
+      "name": "薄荷Miint表情",
+      "count": 20
+    },
+    {
+      "id": "10655",
+      "pack_key": "10655",
+      "file": "10655-小芙表情包动态.json",
+      "name": "小芙表情包动态",
+      "count": 20
+    },
+    {
+      "id": "10656",
+      "pack_key": "10656",
+      "file": "10656-小芙表情包静.json",
+      "name": "小芙表情包静",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64296,7 +64324,11 @@
     "10649",
     "10650",
     "10651",
-    "10652"
+    "10652",
+    "10653",
+    "10654",
+    "10655",
+    "10656"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64324,7 +64356,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143148,
+  "native_total_entries": 143209,
   "packs": [
     {
       "id": "1",
