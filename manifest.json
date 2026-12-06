@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "d510498d46bc9dd2c6560d2056850774cce334a0",
+    "commit": "515d7a7184eb1b438bb79c582038f48af10d57f6",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "a64bf0ae3ba87d6785268d3c2637b67202a30b6fe4e435dd9e03876e66c85741",
-    "pack_count": 8034
+    "catalog_sha256": "0535266de1facbb37f0114b4be7ec8288e8171f0d829dc7707363c9aebb9917b",
+    "pack_count": 8035
   },
   "native_packs": [
     {
@@ -56252,6 +56252,13 @@
       "file": "10651-乐队小拉.json",
       "name": "乐队小拉",
       "count": 25
+    },
+    {
+      "id": "10652",
+      "pack_key": "10652",
+      "file": "10652-灵笼·遇见你是最美好的事.json",
+      "name": "灵笼·遇见你是最美好的事",
+      "count": 15
     }
   ],
   "native_pack_keys": [
@@ -64288,7 +64295,8 @@
     "10648",
     "10649",
     "10650",
-    "10651"
+    "10651",
+    "10652"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64316,7 +64324,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143133,
+  "native_total_entries": 143148,
   "packs": [
     {
       "id": "1",
