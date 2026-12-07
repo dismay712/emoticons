@@ -8,10 +8,10 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "5f18ea5228df37a8173dd5168c7935ccffb19722",
+    "commit": "eefa354f57e4523201438deb67ae9d6174487c50",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "f26311222401c50aa4971eb1ff9fe36375f9334bf0771f262e6b49533e49ccca",
+    "catalog_sha256": "d90d3172954481a29f361582419d534f7386e08d3ce5ce260b174d2d07c85808",
     "pack_count": 8039
   },
   "native_packs": [
@@ -41215,7 +41215,7 @@
       "pack_key": "8240",
       "file": "8240-大温温温（充电）.json",
       "name": "大温温温（充电）",
-      "count": 4
+      "count": 5
     },
     {
       "id": "8241",
@@ -64356,7 +64356,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143209,
+  "native_total_entries": 143210,
   "packs": [
     {
       "id": "1",
