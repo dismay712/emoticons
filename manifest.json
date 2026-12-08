@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "8b7fae3731d3352be34c5b521c648675dbf81b12",
+    "commit": "1b2d9be3fdbe944c614866bbdb251055030b7e20",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "0bdd017de10449bb37538447002136c5381f9746b8cb7801295c6e490857df0e",
-    "pack_count": 8043
+    "catalog_sha256": "6df0a0fc941d7c10b8728ddc326d5e4d81c402439768aa6850b3af2958c0198d",
+    "pack_count": 8047
   },
   "native_packs": [
     {
@@ -56315,6 +56315,34 @@
       "file": "10660-月光收藏集·表情包.json",
       "name": "月光收藏集·表情包",
       "count": 20
+    },
+    {
+      "id": "10661",
+      "pack_key": "10661",
+      "file": "10661-春物表情包.json",
+      "name": "春物表情包",
+      "count": 20
+    },
+    {
+      "id": "10662",
+      "pack_key": "10662",
+      "file": "10662-今夜共罪静态表情.json",
+      "name": "今夜共罪静态表情",
+      "count": 20
+    },
+    {
+      "id": "10663",
+      "pack_key": "10663",
+      "file": "10663-社畜兔.json",
+      "name": "社畜兔",
+      "count": 15
+    },
+    {
+      "id": "10664",
+      "pack_key": "10664",
+      "file": "10664-冰凍果冻·绯樱序曲.json",
+      "name": "冰凍果冻·绯樱序曲",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64360,7 +64388,11 @@
     "10657",
     "10658",
     "10659",
-    "10660"
+    "10660",
+    "10661",
+    "10662",
+    "10663",
+    "10664"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64388,7 +64420,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143290,
+  "native_total_entries": 143365,
   "packs": [
     {
       "id": "1",
@@ -77774,10 +77806,10 @@
         },
         {
           "key": "星沃_闲暇时光_唱歌",
-          "source_url": "https://i0.hdslb.com/bfs/garb/9e001b680fd5f6636a0f2447922c9a557a4de6db.png",
-          "path": "images/10623/b538dced967400ef0d8bf90c.png",
-          "size_bytes": 30244,
-          "sha256": "70b7d4aa9d303cf217b61deaa864035fb11459cef129f5c193bc154c1031c6f5"
+          "source_url": "https://i0.hdslb.com/bfs/garb/item/47c830d7faddd59a370244173b92c47a0046f74c.png",
+          "path": "images/10623/73db1907598029d28660ae04.png",
+          "size_bytes": 30483,
+          "sha256": "659afcebaf5d08ad6aef912b1159e3ba806832376653ca943a7ee7d9c60879fd"
         },
         {
           "key": "星沃_闲暇时光_对不起",
@@ -77788,10 +77820,10 @@
         },
         {
           "key": "星沃_闲暇时光_尴尬",
-          "source_url": "https://i0.hdslb.com/bfs/garb/d0559e226781e429c1ecf50881c780ac6882d0c9.png",
-          "path": "images/10623/d82ab5ef6d356af136983863.png",
-          "size_bytes": 30651,
-          "sha256": "c1a4e220ea6cff1a84187a2db16fe3aa3c0cd56e60806d0876f17e956877b0d0"
+          "source_url": "https://i0.hdslb.com/bfs/garb/item/55d9ee51543f46776ce708e2a629da0daced3603.png",
+          "path": "images/10623/db905eb2f9115e38309be66b.png",
+          "size_bytes": 30948,
+          "sha256": "40aaefe4074ad851a73ffefeae075914b0e72586854153d1385955ede5f90a66"
         },
         {
           "key": "星沃_闲暇时光_小事一桩",
@@ -77830,10 +77862,10 @@
         },
         {
           "key": "星沃_闲暇时光_惊吓",
-          "source_url": "https://i0.hdslb.com/bfs/garb/94eb441979913f65c37a4a7463c8484048e6e43e.png",
-          "path": "images/10623/2b4e41d21990d81a445868df.png",
-          "size_bytes": 31986,
-          "sha256": "60136c32775147fd7da6410f5b3ceaa131978cba4291b68001547eb52d6e8f77"
+          "source_url": "https://i0.hdslb.com/bfs/garb/item/d590039ca39e8639cc5068f616cffcbf140a560c.png",
+          "path": "images/10623/eda0b31c9de4cb08ddf82991.png",
+          "size_bytes": 32348,
+          "sha256": "3471ad4e1972c5ca108a03190153d857a6660e5aab3d2c2ac600dc62ea9fd54b"
         },
         {
           "key": "星沃_闲暇时光_比耶",
@@ -77851,10 +77883,10 @@
         },
         {
           "key": "星沃_闲暇时光_要摸摸",
-          "source_url": "https://i0.hdslb.com/bfs/garb/413652da461eecebaeab9d36f4b409ef71222189.png",
-          "path": "images/10623/09f570d4c0bda06853978153.png",
-          "size_bytes": 28505,
-          "sha256": "e95f72a982d3ed341f1d464aabd983f319ca91074e68690fc0d51d49838d2d29"
+          "source_url": "https://i0.hdslb.com/bfs/garb/item/1399808a573b0fdfefa73d22dc51c0527b5f2944.png",
+          "path": "images/10623/35b0c5edae65dc4197ba8634.png",
+          "size_bytes": 29174,
+          "sha256": "daf7ce0b8a3ca5684a52c95b27da533b5742df7ec76ca7d277b9bb66cd953856"
         },
         {
           "key": "星沃_闲暇时光_疑惑",
@@ -77921,9 +77953,9 @@
         }
       ],
       "source_file": "sources/10623.json",
-      "source_sha256": "7401cb2862151aa688b4ab55fc3138e2e5ac8b663e91c11e9bd0a6ccd6dafe47"
+      "source_sha256": "9130bdd21af158fecc9d98bb04118338b808cb33a959c1d7891abece54dee54c"
     }
   ],
   "total_images": 1791,
-  "total_bytes": 54730760
+  "total_bytes": 54732327
 }
