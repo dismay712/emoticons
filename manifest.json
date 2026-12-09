@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "1b2d9be3fdbe944c614866bbdb251055030b7e20",
+    "commit": "b35229e5287d128227e9182ce482ae2170975146",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "6df0a0fc941d7c10b8728ddc326d5e4d81c402439768aa6850b3af2958c0198d",
-    "pack_count": 8047
+    "catalog_sha256": "756564e8a260aceb1a04b7034662d24157ee26a68f9552a495e329239269ffff",
+    "pack_count": 8048
   },
   "native_packs": [
     {
@@ -56343,6 +56343,13 @@
       "file": "10664-冰凍果冻·绯樱序曲.json",
       "name": "冰凍果冻·绯樱序曲",
       "count": 20
+    },
+    {
+      "id": "10665",
+      "pack_key": "10665",
+      "file": "10665-咸鱼梦想家-蛋壳（充电）.json",
+      "name": "咸鱼梦想家-蛋壳（充电）",
+      "count": 4
     }
   ],
   "native_pack_keys": [
@@ -64392,7 +64399,8 @@
     "10661",
     "10662",
     "10663",
-    "10664"
+    "10664",
+    "10665"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64420,7 +64428,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143365,
+  "native_total_entries": 143369,
   "packs": [
     {
       "id": "1",
