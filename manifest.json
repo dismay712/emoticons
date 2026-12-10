@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "2c2b8ffd3069ebb1a0dcea19b84f50f6dd2450a8",
+    "commit": "f850ae6a9012169d55b8e0d6afd4bf67681e60a9",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "5984196750d8618670228244b6d81733e8f6e0e737a179195066580f29f6e1af",
-    "pack_count": 8051
+    "catalog_sha256": "94655286a0445524b2d88c2c34480297b15b9bc200ce63e26fec1eec50f99953",
+    "pack_count": 8054
   },
   "native_packs": [
     {
@@ -56349,7 +56349,7 @@
       "pack_key": "10665",
       "file": "10665-咸鱼梦想家-蛋壳（充电）.json",
       "name": "咸鱼梦想家-蛋壳（充电）",
-      "count": 4
+      "count": 5
     },
     {
       "id": "10666",
@@ -56370,6 +56370,27 @@
       "pack_key": "10668",
       "file": "10668-徵羽摩柯八周年表情包.json",
       "name": "徵羽摩柯八周年表情包",
+      "count": 20
+    },
+    {
+      "id": "10669",
+      "pack_key": "10669",
+      "file": "10669-原神表情包.json",
+      "name": "原神表情包",
+      "count": 5
+    },
+    {
+      "id": "10670",
+      "pack_key": "10670",
+      "file": "10670-小圆企鹅.json",
+      "name": "小圆企鹅",
+      "count": 15
+    },
+    {
+      "id": "10671",
+      "pack_key": "10671",
+      "file": "10671-横耀三十年表情包.json",
+      "name": "横耀三十年表情包",
       "count": 20
     }
   ],
@@ -64424,7 +64445,10 @@
     "10665",
     "10666",
     "10667",
-    "10668"
+    "10668",
+    "10669",
+    "10670",
+    "10671"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64452,7 +64476,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143405,
+  "native_total_entries": 143446,
   "packs": [
     {
       "id": "1",
