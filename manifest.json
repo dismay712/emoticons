@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "b35229e5287d128227e9182ce482ae2170975146",
+    "commit": "2c2b8ffd3069ebb1a0dcea19b84f50f6dd2450a8",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "756564e8a260aceb1a04b7034662d24157ee26a68f9552a495e329239269ffff",
-    "pack_count": 8048
+    "catalog_sha256": "5984196750d8618670228244b6d81733e8f6e0e737a179195066580f29f6e1af",
+    "pack_count": 8051
   },
   "native_packs": [
     {
@@ -56350,6 +56350,27 @@
       "file": "10665-咸鱼梦想家-蛋壳（充电）.json",
       "name": "咸鱼梦想家-蛋壳（充电）",
       "count": 4
+    },
+    {
+      "id": "10666",
+      "pack_key": "10666",
+      "file": "10666-美菌基地（充电）.json",
+      "name": "美菌基地（充电）",
+      "count": 1
+    },
+    {
+      "id": "10667",
+      "pack_key": "10667",
+      "file": "10667-外星猫联盟.json",
+      "name": "外星猫联盟",
+      "count": 15
+    },
+    {
+      "id": "10668",
+      "pack_key": "10668",
+      "file": "10668-徵羽摩柯八周年表情包.json",
+      "name": "徵羽摩柯八周年表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64400,7 +64421,10 @@
     "10662",
     "10663",
     "10664",
-    "10665"
+    "10665",
+    "10666",
+    "10667",
+    "10668"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64428,7 +64452,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143369,
+  "native_total_entries": 143405,
   "packs": [
     {
       "id": "1",
