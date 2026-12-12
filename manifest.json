@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "8389ae05ac98a62d99f8b45236ba9d27570e159a",
+    "commit": "669dd00bfee63bd588e48c26161f4506dc055037",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "8eead402dde55f4c5a98728b658403ddebaba368d369f78386df7991839f6f78",
-    "pack_count": 8056
+    "catalog_sha256": "91c7029f308072454af30de77b0e567a2a78dc49f9767cb88936a9acbc18517f",
+    "pack_count": 8060
   },
   "native_packs": [
     {
@@ -56406,6 +56406,34 @@
       "file": "10673-银幕叙章·动态表情包.json",
       "name": "银幕叙章·动态表情包",
       "count": 20
+    },
+    {
+      "id": "10674",
+      "pack_key": "10674",
+      "file": "10674-外星汪.json",
+      "name": "外星汪",
+      "count": 15
+    },
+    {
+      "id": "10675",
+      "pack_key": "10675",
+      "file": "10675-绣球小黑猫2.0.json",
+      "name": "绣球小黑猫2．0",
+      "count": 15
+    },
+    {
+      "id": "10676",
+      "pack_key": "10676",
+      "file": "10676-草莓兔.json",
+      "name": "草莓兔",
+      "count": 15
+    },
+    {
+      "id": "10677",
+      "pack_key": "10677",
+      "file": "10677-森乐园2表情包.json",
+      "name": "森乐园2表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64464,7 +64492,11 @@
     "10670",
     "10671",
     "10672",
-    "10673"
+    "10673",
+    "10674",
+    "10675",
+    "10676",
+    "10677"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64492,7 +64524,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143486,
+  "native_total_entries": 143551,
   "packs": [
     {
       "id": "1",
