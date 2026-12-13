@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "669dd00bfee63bd588e48c26161f4506dc055037",
+    "commit": "288c73096c6e15953f94bd2d3e58a3e873f6d03e",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "91c7029f308072454af30de77b0e567a2a78dc49f9767cb88936a9acbc18517f",
-    "pack_count": 8060
+    "catalog_sha256": "2ba5d21a860ca54204bb9c97a34c9f2de8c8c6e8513c8e855146cba60cd88cef",
+    "pack_count": 8064
   },
   "native_packs": [
     {
@@ -56434,6 +56434,34 @@
       "file": "10677-森乐园2表情包.json",
       "name": "森乐园2表情包",
       "count": 20
+    },
+    {
+      "id": "10678",
+      "pack_key": "10678",
+      "file": "10678-纱耶·动态表情包.json",
+      "name": "纱耶·动态表情包",
+      "count": 20
+    },
+    {
+      "id": "10679",
+      "pack_key": "10679",
+      "file": "10679-菲莉丝_Phyllis.json",
+      "name": "菲莉丝_Phyllis",
+      "count": 20
+    },
+    {
+      "id": "10680",
+      "pack_key": "10680",
+      "file": "10680-魔女放映厅（充电）.json",
+      "name": "魔女放映厅（充电）",
+      "count": 20
+    },
+    {
+      "id": "10681",
+      "pack_key": "10681",
+      "file": "10681-天占milo_Official（充电）.json",
+      "name": "天占milo_Official（充电）",
+      "count": 4
     }
   ],
   "native_pack_keys": [
@@ -64496,7 +64524,11 @@
     "10674",
     "10675",
     "10676",
-    "10677"
+    "10677",
+    "10678",
+    "10679",
+    "10680",
+    "10681"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64524,7 +64556,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143551,
+  "native_total_entries": 143615,
   "packs": [
     {
       "id": "1",
