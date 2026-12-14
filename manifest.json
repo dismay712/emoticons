@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "288c73096c6e15953f94bd2d3e58a3e873f6d03e",
+    "commit": "5dec398dafe808a10e6d2b6307bee2d7ab5ad017",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "2ba5d21a860ca54204bb9c97a34c9f2de8c8c6e8513c8e855146cba60cd88cef",
-    "pack_count": 8064
+    "catalog_sha256": "50281a5e5bf26cb0d4a744c214fd2cf5a472b76d15010e829f54e1ad867a7627",
+    "pack_count": 8066
   },
   "native_packs": [
     {
@@ -56462,6 +56462,20 @@
       "file": "10681-天占milo_Official（充电）.json",
       "name": "天占milo_Official（充电）",
       "count": 4
+    },
+    {
+      "id": "10682",
+      "pack_key": "10682",
+      "file": "10682-DRACU_RIOT!表情包.json",
+      "name": "DRACU_RIOT!表情包",
+      "count": 25
+    },
+    {
+      "id": "10683",
+      "pack_key": "10683",
+      "file": "10683-童话物语表情包.json",
+      "name": "童话物语表情包",
+      "count": 25
     }
   ],
   "native_pack_keys": [
@@ -64528,7 +64542,9 @@
     "10678",
     "10679",
     "10680",
-    "10681"
+    "10681",
+    "10682",
+    "10683"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64556,7 +64572,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143615,
+  "native_total_entries": 143665,
   "packs": [
     {
       "id": "1",
