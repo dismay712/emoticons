@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "5dec398dafe808a10e6d2b6307bee2d7ab5ad017",
+    "commit": "2ee4271cd495229cc33ad75a8ed352cdbb44d26e",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "50281a5e5bf26cb0d4a744c214fd2cf5a472b76d15010e829f54e1ad867a7627",
-    "pack_count": 8066
+    "catalog_sha256": "b01dd15db5699027325c0fd2967072868c6bf2a64bafd73dfc2d0f6fd8313f15",
+    "pack_count": 8073
   },
   "native_packs": [
     {
@@ -56476,6 +56476,55 @@
       "file": "10683-童话物语表情包.json",
       "name": "童话物语表情包",
       "count": 25
+    },
+    {
+      "id": "10684",
+      "pack_key": "10684",
+      "file": "10684-弥月Mizuki（充电）.json",
+      "name": "弥月Mizuki（充电）",
+      "count": 20
+    },
+    {
+      "id": "10685",
+      "pack_key": "10685",
+      "file": "10685-奶牛猫哞 着陆!.json",
+      "name": "奶牛猫哞 着陆!",
+      "count": 15
+    },
+    {
+      "id": "10686",
+      "pack_key": "10686",
+      "file": "10686-心动漫画少女.json",
+      "name": "心动漫画少女",
+      "count": 15
+    },
+    {
+      "id": "10687",
+      "pack_key": "10687",
+      "file": "10687-轻音少女2表情包.json",
+      "name": "轻音少女2表情包",
+      "count": 20
+    },
+    {
+      "id": "10688",
+      "pack_key": "10688",
+      "file": "10688-不存在的莉莉丝表情包.json",
+      "name": "不存在的莉莉丝表情包",
+      "count": 25
+    },
+    {
+      "id": "10689",
+      "pack_key": "10689",
+      "file": "10689-莓果包.json",
+      "name": "莓果包",
+      "count": 15
+    },
+    {
+      "id": "10690",
+      "pack_key": "10690",
+      "file": "10690-古早橘子狸.json",
+      "name": "古早橘子狸",
+      "count": 15
     }
   ],
   "native_pack_keys": [
@@ -64544,7 +64593,14 @@
     "10680",
     "10681",
     "10682",
-    "10683"
+    "10683",
+    "10684",
+    "10685",
+    "10686",
+    "10687",
+    "10688",
+    "10689",
+    "10690"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64572,7 +64628,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143665,
+  "native_total_entries": 143790,
   "packs": [
     {
       "id": "1",
