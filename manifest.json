@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "2ee4271cd495229cc33ad75a8ed352cdbb44d26e",
+    "commit": "544cf1aa843908011e928c36937d44ed6ec09925",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "b01dd15db5699027325c0fd2967072868c6bf2a64bafd73dfc2d0f6fd8313f15",
-    "pack_count": 8073
+    "catalog_sha256": "1235f20723b052abaa6198d4201c99f63e05dfe06f52a413bc40f20e1fdfbea2",
+    "pack_count": 8074
   },
   "native_packs": [
     {
@@ -56525,6 +56525,13 @@
       "file": "10690-古早橘子狸.json",
       "name": "古早橘子狸",
       "count": 15
+    },
+    {
+      "id": "10691",
+      "pack_key": "10691",
+      "file": "10691-某二两（充电）.json",
+      "name": "某二两（充电）",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64600,7 +64607,8 @@
     "10687",
     "10688",
     "10689",
-    "10690"
+    "10690",
+    "10691"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64628,7 +64636,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143790,
+  "native_total_entries": 143810,
   "packs": [
     {
       "id": "1",
