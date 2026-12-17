@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "544cf1aa843908011e928c36937d44ed6ec09925",
+    "commit": "675a9aea99493b547c2faaf2f9d878c207382f5b",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "1235f20723b052abaa6198d4201c99f63e05dfe06f52a413bc40f20e1fdfbea2",
-    "pack_count": 8074
+    "catalog_sha256": "3268505163b1bf46c4738b6d2081136cbe9c0f04338ab146a52f3281a05712a9",
+    "pack_count": 8077
   },
   "native_packs": [
     {
@@ -56532,6 +56532,27 @@
       "file": "10691-某二两（充电）.json",
       "name": "某二两（充电）",
       "count": 20
+    },
+    {
+      "id": "10692",
+      "pack_key": "10692",
+      "file": "10692-潦草鼠鼠2.json",
+      "name": "潦草鼠鼠2",
+      "count": 15
+    },
+    {
+      "id": "10693",
+      "pack_key": "10693",
+      "file": "10693-3.5周年表情包动态.json",
+      "name": "3．5周年表情包动态",
+      "count": 20
+    },
+    {
+      "id": "10694",
+      "pack_key": "10694",
+      "file": "10694-3.5周年表情包静态.json",
+      "name": "3．5周年表情包静态",
+      "count": 25
     }
   ],
   "native_pack_keys": [
@@ -64608,7 +64629,10 @@
     "10688",
     "10689",
     "10690",
-    "10691"
+    "10691",
+    "10692",
+    "10693",
+    "10694"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64636,7 +64660,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143810,
+  "native_total_entries": 143870,
   "packs": [
     {
       "id": "1",
