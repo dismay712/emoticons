@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "675a9aea99493b547c2faaf2f9d878c207382f5b",
+    "commit": "ef55d5233c1245aac234c53fe68cd0d3fbd0a169",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "3268505163b1bf46c4738b6d2081136cbe9c0f04338ab146a52f3281a05712a9",
-    "pack_count": 8077
+    "catalog_sha256": "ea95bb18a65e78c2253a2897a2e12971caf9e273943ba8292b8a588b80beb71e",
+    "pack_count": 8081
   },
   "native_packs": [
     {
@@ -56553,6 +56553,34 @@
       "file": "10694-3.5周年表情包静态.json",
       "name": "3．5周年表情包静态",
       "count": 25
+    },
+    {
+      "id": "10695",
+      "pack_key": "10695",
+      "file": "10695-心动讯号收藏集.json",
+      "name": "心动讯号收藏集",
+      "count": 20
+    },
+    {
+      "id": "10696",
+      "pack_key": "10696",
+      "file": "10696-战双帕弥什·周年放映.json",
+      "name": "战双帕弥什·周年放映",
+      "count": 25
+    },
+    {
+      "id": "10697",
+      "pack_key": "10697",
+      "file": "10697-猫法师静态表情包.json",
+      "name": "猫法师静态表情包",
+      "count": 9
+    },
+    {
+      "id": "10698",
+      "pack_key": "10698",
+      "file": "10698-魔法航线.json",
+      "name": "魔法航线",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64632,7 +64660,11 @@
     "10691",
     "10692",
     "10693",
-    "10694"
+    "10694",
+    "10695",
+    "10696",
+    "10697",
+    "10698"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64660,7 +64692,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143870,
+  "native_total_entries": 143944,
   "packs": [
     {
       "id": "1",

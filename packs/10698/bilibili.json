@@ -1,0 +1,88 @@
+[
+  {
+    "name": "魔法航线",
+    "type": "image",
+    "items": [
+      {
+        "key": "魔法航线_早安",
+        "val": "https://i0.hdslb.com/bfs/garb/aaa12a4b05c6a3ea019206da1572d44c4361be82.gif"
+      },
+      {
+        "key": "魔法航线_晚安",
+        "val": "https://i0.hdslb.com/bfs/garb/517d7aee74501a7ad897aa768e647535fee67931.gif"
+      },
+      {
+        "key": "魔法航线_收到",
+        "val": "https://i0.hdslb.com/bfs/garb/5f56d066ab36539809f927443ddfae03304bf9b8.gif"
+      },
+      {
+        "key": "魔法航线_谢谢",
+        "val": "https://i0.hdslb.com/bfs/garb/2df84f778d652ce723f230d3d03c5afa441f1c0f.gif"
+      },
+      {
+        "key": "魔法航线_吃惊",
+        "val": "https://i0.hdslb.com/bfs/garb/e888db12e0b1c3a9b77d72cfc64cd7282bc438e3.gif"
+      },
+      {
+        "key": "魔法航线_加油",
+        "val": "https://i0.hdslb.com/bfs/garb/5d576bbfc705d32e6a12b0aaa8090b2181167288.gif"
+      },
+      {
+        "key": "魔法航线_好运",
+        "val": "https://i0.hdslb.com/bfs/garb/445e5ed1c16668586f051fc898837697dd67a0a9.gif"
+      },
+      {
+        "key": "魔法航线_抱抱",
+        "val": "https://i0.hdslb.com/bfs/garb/93ca187506b17918b5a0aecb77bae71a5b0da6c9.gif"
+      },
+      {
+        "key": "魔法航线_投币",
+        "val": "https://i0.hdslb.com/bfs/garb/b38c9d3c745611fb967a57d12e11752360820d27.gif"
+      },
+      {
+        "key": "魔法航线_治愈",
+        "val": "https://i0.hdslb.com/bfs/garb/306552d3412a46d133f069a29fe7597180dc9738.gif"
+      },
+      {
+        "key": "魔法航线_思考中",
+        "val": "https://i0.hdslb.com/bfs/garb/b496e92b1a596f4de1cb655138e623a587a4fedf.gif"
+      },
+      {
+        "key": "魔法航线_学习中",
+        "val": "https://i0.hdslb.com/bfs/garb/896bcb2c6fd480e7399ffe6d16e2dc783f6f7400.gif"
+      },
+      {
+        "key": "魔法航线_等一下",
+        "val": "https://i0.hdslb.com/bfs/garb/c2059a1d6de103daa10ca57369540b5f2d23d714.gif"
+      },
+      {
+        "key": "魔法航线_充电中",
+        "val": "https://i0.hdslb.com/bfs/garb/827562ba177ed2b24f84a9cbdd7b8eaad95a3d77.gif"
+      },
+      {
+        "key": "魔法航线_抽牌中",
+        "val": "https://i0.hdslb.com/bfs/garb/0f5d9dad391a50e625a8e966fd5f67098e18107e.gif"
+      },
+      {
+        "key": "魔法航线_魔法失败",
+        "val": "https://i0.hdslb.com/bfs/garb/314f55698188d7fb90b578850baccedbd690daf8.gif"
+      },
+      {
+        "key": "魔法航线_迷茫",
+        "val": "https://i0.hdslb.com/bfs/garb/ce7ec6784cb3193f5f7e4e8d42de466361ee3522.gif"
+      },
+      {
+        "key": "魔法航线_没电啦",
+        "val": "https://i0.hdslb.com/bfs/garb/3192d9cddee0822e8bee997748007b89a7001520.gif"
+      },
+      {
+        "key": "魔法航线_出发",
+        "val": "https://i0.hdslb.com/bfs/garb/183d85b0a6d6a10ab3c14f4580504971da86a65c.gif"
+      },
+      {
+        "key": "魔法航线_一键三连",
+        "val": "https://i0.hdslb.com/bfs/garb/fd7c54057b3933c8e63480ac6cf6720d31e3e3f1.gif"
+      }
+    ]
+  }
+]
