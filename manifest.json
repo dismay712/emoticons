@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "ef55d5233c1245aac234c53fe68cd0d3fbd0a169",
+    "commit": "2691947db369fd139df003b1637688f8768f2c91",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "ea95bb18a65e78c2253a2897a2e12971caf9e273943ba8292b8a588b80beb71e",
-    "pack_count": 8081
+    "catalog_sha256": "e5838c8918b5549329a8f4aacf6e25bdc2306c92f7c21971373c85d830631c03",
+    "pack_count": 8085
   },
   "native_packs": [
     {
@@ -56581,6 +56581,34 @@
       "file": "10698-魔法航线.json",
       "name": "魔法航线",
       "count": 20
+    },
+    {
+      "id": "10699",
+      "pack_key": "10699",
+      "file": "10699-卷卷猫收藏集动态.json",
+      "name": "卷卷猫收藏集动态",
+      "count": 15
+    },
+    {
+      "id": "10700",
+      "pack_key": "10700",
+      "file": "10700-卷卷猫收藏集静态.json",
+      "name": "卷卷猫收藏集静态",
+      "count": 15
+    },
+    {
+      "id": "10701",
+      "pack_key": "10701",
+      "file": "10701-老师好我叫飞莎儿（充电）.json",
+      "name": "老师好我叫飞莎儿（充电）",
+      "count": 20
+    },
+    {
+      "id": "10702",
+      "pack_key": "10702",
+      "file": "10702-blacksouls动态表情包.json",
+      "name": "blacksouls动态表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64664,7 +64692,11 @@
     "10695",
     "10696",
     "10697",
-    "10698"
+    "10698",
+    "10699",
+    "10700",
+    "10701",
+    "10702"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64692,7 +64724,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 143944,
+  "native_total_entries": 144014,
   "packs": [
     {
       "id": "1",
