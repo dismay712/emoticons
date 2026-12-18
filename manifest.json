@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "2691947db369fd139df003b1637688f8768f2c91",
+    "commit": "e653357c436a0c07a4776d1684304bf30ea6d197",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "e5838c8918b5549329a8f4aacf6e25bdc2306c92f7c21971373c85d830631c03",
-    "pack_count": 8085
+    "catalog_sha256": "7521384ee655b41d330a5b2e8133568c7b1e0d0ea27338062848761601b412aa",
+    "pack_count": 8088
   },
   "native_packs": [
     {
@@ -56609,6 +56609,27 @@
       "file": "10702-blacksouls动态表情包.json",
       "name": "blacksouls动态表情包",
       "count": 20
+    },
+    {
+      "id": "10703",
+      "pack_key": "10703",
+      "file": "10703-言和自有频率动态表情包.json",
+      "name": "言和自有频率动态表情包",
+      "count": 20
+    },
+    {
+      "id": "10704",
+      "pack_key": "10704",
+      "file": "10704-言和自有频率静态表情包.json",
+      "name": "言和自有频率静态表情包",
+      "count": 20
+    },
+    {
+      "id": "10705",
+      "pack_key": "10705",
+      "file": "10705-kangpang学吧（充电）.json",
+      "name": "kangpang学吧（充电）",
+      "count": 6
     }
   ],
   "native_pack_keys": [
@@ -64696,7 +64717,10 @@
     "10699",
     "10700",
     "10701",
-    "10702"
+    "10702",
+    "10703",
+    "10704",
+    "10705"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64724,7 +64748,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144014,
+  "native_total_entries": 144060,
   "packs": [
     {
       "id": "1",
