@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "e653357c436a0c07a4776d1684304bf30ea6d197",
+    "commit": "4e89b20997d9e5442b09ba94f570d92bdb316940",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "7521384ee655b41d330a5b2e8133568c7b1e0d0ea27338062848761601b412aa",
-    "pack_count": 8088
+    "catalog_sha256": "37aef6c6589c7499a0e8504a68fae152b14010ab20e26c1d78ecf007c297666a",
+    "pack_count": 8090
   },
   "native_packs": [
     {
@@ -56630,6 +56630,20 @@
       "file": "10705-kangpang学吧（充电）.json",
       "name": "kangpang学吧（充电）",
       "count": 6
+    },
+    {
+      "id": "10706",
+      "pack_key": "10706",
+      "file": "10706-4姐小羊（充电）.json",
+      "name": "4姐小羊（充电）",
+      "count": 5
+    },
+    {
+      "id": "10707",
+      "pack_key": "10707",
+      "file": "10707-在下叶观南（充电）.json",
+      "name": "在下叶观南（充电）",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64720,7 +64734,9 @@
     "10702",
     "10703",
     "10704",
-    "10705"
+    "10705",
+    "10706",
+    "10707"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64748,7 +64764,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144060,
+  "native_total_entries": 144085,
   "packs": [
     {
       "id": "1",
