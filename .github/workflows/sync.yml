@@ -59,6 +59,8 @@ jobs:
         run: node --test tests/*.mjs
 
       - name: Build all Bilibili lists and download selected packs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/sync.py --repo "$GITHUB_REPOSITORY" --ref "$SYNC_BRANCH"
 
       - name: Validate all lists and selected assets

@@ -119,10 +119,12 @@ class SyncTests(unittest.TestCase):
         self.thread.join(timeout=2)
         self.temporary.cleanup()
 
-    def route_request(self, url, timeout=30):
+    def route_request(self, url, timeout=30, *, github_api=False):
         self.external_calls.append(url)
         if url.startswith("https://api.github.com/repos/lrhtony/BiliEmoji-cron/commits/"):
+            self.assertTrue(github_api)
             return self.original_request(self.base + "/head.json", timeout)
+        self.assertFalse(github_api)
         if url.startswith("https://codeload.github.com/lrhtony/BiliEmoji-cron/zip/"):
             return self.original_request(self.base + "/archive.zip", timeout)
         if url.startswith(self.base + "/"):

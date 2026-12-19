@@ -46,6 +46,7 @@ HEADERS = {
 IMAGE_EXTS = {".png", ".apng", ".jpg", ".jpeg", ".gif", ".webp", ".avif", ".bmp", ".ico"}
 VARIANTS = {"auto", "url", "webp"}
 RETRY_CODES = {408, 429, 500, 502, 503, 504}
+MAX_GITHUB_WAIT = 300  # 单次最长等待 5 分钟，为后续下载和校验留出时间。
 REGEX_CHARS = dict(zip(r"\^$.*+?{}[]()|", "＼＾＄．＊＋？｛｝［］（）｜"))
 
 
@@ -185,14 +186,37 @@ def retryable(error):
     return isinstance(error, (URLError, TimeoutError, ConnectionError, OSError, EOFError, IncompleteRead))
 
 
-def request(url, timeout=30):
-    return urlopen(Request(url, headers=HEADERS), timeout=timeout)
+def request(url, timeout=30, *, github_api=False):
+    req = Request(url, headers=HEADERS)
+    if github_api:
+        if req.type != "https" or req.host != "api.github.com":
+            raise SyncError("GitHub API 请求必须指向 https://api.github.com")
+        if token := os.environ.get("GITHUB_TOKEN"):
+            # 不把令牌写入共享 HEADERS，也不转发给重定向目标。
+            req.add_unredirected_header("Authorization", f"Bearer {token}")
+    return urlopen(req, timeout=timeout)
 
 
-def get_source(url, retries=2):
+def github_rate_limit_delay(error, attempt):
+    """只重试限流响应，普通权限错误直接报告。"""
+    headers = error.headers or {}
+    after = headers.get("Retry-After", "")
+    exhausted = headers.get("X-RateLimit-Remaining") == "0"
+    if (error.code == 403 and not exhausted and not after
+            and "rate limit" not in str(error.reason).lower()
+            and b"rate limit" not in error.read(4096).lower()):
+        return None
+    delays = [int(after)] if after.isdigit() else []
+    reset = headers.get("X-RateLimit-Reset", "")
+    if exhausted and reset.isdigit():
+        delays.append(int(reset) - int(time.time()) + 1)
+    return max(1, max(delays, default=60 * 2 ** attempt))
+
+
+def get_source(url, retries=2, *, github_api=False):
     for attempt in range(retries + 1):
         try:
-            with request(url) as response:
+            with request(url, github_api=github_api) as response:
                 if response.status != 200:
                     raise SyncError(f"源 JSON 需要 HTTP 200，实际为 {response.status}")
                 data = response.read(10_000_001)
@@ -200,11 +224,20 @@ def get_source(url, retries=2):
                     raise SyncError("单个源 JSON 超过 10 MB 上限")
                 return json.loads(data.decode("utf-8-sig"))
         except Exception as error:
+            delay = None
             if isinstance(error, HTTPError):
-                error.close()
-            if attempt == retries or not retryable(error):
+                with error:
+                    if github_api and error.code in {403, 429}:
+                        delay = github_rate_limit_delay(error, attempt)
+            if delay is not None:
+                if attempt == retries or delay > MAX_GITHUB_WAIT:
+                    raise SyncError(f"GitHub API 限流（HTTP {error.code}），请在 {delay} 秒后重试") from error
+                print(f"GitHub API 限流（HTTP {error.code}），{delay} 秒后重试", file=sys.stderr)
+            elif attempt == retries or not retryable(error):
                 raise
-            time.sleep(0.5 * 2 ** attempt)
+            else:
+                delay = 0.5 * 2 ** attempt
+            time.sleep(delay)
 
 
 def get_binary(url, max_bytes=MAX_ARCHIVE_BYTES, retries=2):
@@ -295,7 +328,7 @@ def fetch_upstream_catalog(config):
     upstream = config["upstream"]
     repository, ref, directory = (upstream[key] for key in ("repository", "ref", "directory"))
     api_url = f"https://api.github.com/repos/{repository}/commits/{quote(ref, safe='')}"
-    commit_data = get_source(api_url)
+    commit_data = get_source(api_url, github_api=True)
     commit = commit_data.get("sha") if isinstance(commit_data, dict) else None
     if not isinstance(commit, str) or not re.fullmatch(r"[0-9a-fA-F]{40}", commit):
         raise SyncError("无法从 GitHub 取得固定上游 commit")
