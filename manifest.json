@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "4e89b20997d9e5442b09ba94f570d92bdb316940",
+    "commit": "bf4f6956788b37e77d6bc470aa0d18baa02d5019",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "37aef6c6589c7499a0e8504a68fae152b14010ab20e26c1d78ecf007c297666a",
-    "pack_count": 8090
+    "catalog_sha256": "9f6dda27dfc8bc7390f2f015aaff39c5637e25f73a6239f9351b1121138943f2",
+    "pack_count": 8091
   },
   "native_packs": [
     {
@@ -56644,6 +56644,13 @@
       "file": "10707-在下叶观南（充电）.json",
       "name": "在下叶观南（充电）",
       "count": 20
+    },
+    {
+      "id": "10708",
+      "pack_key": "10708",
+      "file": "10708-心动象限.json",
+      "name": "心动象限",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64736,7 +64743,8 @@
     "10704",
     "10705",
     "10706",
-    "10707"
+    "10707",
+    "10708"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64764,7 +64772,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144085,
+  "native_total_entries": 144105,
   "packs": [
     {
       "id": "1",
