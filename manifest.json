@@ -8,10 +8,10 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "bf4f6956788b37e77d6bc470aa0d18baa02d5019",
+    "commit": "1bf18fefc04b297ecabd481b3898f5f9ca907cc9",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "9f6dda27dfc8bc7390f2f015aaff39c5637e25f73a6239f9351b1121138943f2",
+    "catalog_sha256": "6eb286fd4baf7a170cc4256caa014a93cdd906995da6a200ceab597fe3e2cd70",
     "pack_count": 8091
   },
   "native_packs": [
@@ -41061,7 +41061,7 @@
       "pack_key": "8217",
       "file": "8217-醍醐虎太郎（充电）.json",
       "name": "醍醐虎太郎（充电）",
-      "count": 20
+      "count": 34
     },
     {
       "id": "8218",
@@ -64772,7 +64772,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144105,
+  "native_total_entries": 144119,
   "packs": [
     {
       "id": "1",
