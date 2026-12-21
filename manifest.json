@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "1bf18fefc04b297ecabd481b3898f5f9ca907cc9",
+    "commit": "40c3549de42b42b8cdd88631c9ee47fb3c76d738",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "6eb286fd4baf7a170cc4256caa014a93cdd906995da6a200ceab597fe3e2cd70",
-    "pack_count": 8091
+    "catalog_sha256": "063484224b321da04ded1e1313585f610953fe23eddb1eac6fe16409e4c3a8de",
+    "pack_count": 8094
   },
   "native_packs": [
     {
@@ -56651,6 +56651,27 @@
       "file": "10708-心动象限.json",
       "name": "心动象限",
       "count": 20
+    },
+    {
+      "id": "10709",
+      "pack_key": "10709",
+      "file": "10709-箜月表情包.json",
+      "name": "箜月表情包",
+      "count": 20
+    },
+    {
+      "id": "10710",
+      "pack_key": "10710",
+      "file": "10710-茧表情包.json",
+      "name": "茧表情包",
+      "count": 25
+    },
+    {
+      "id": "10711",
+      "pack_key": "10711",
+      "file": "10711-·稀光不早睡·.json",
+      "name": "·稀光不早睡·",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64744,7 +64765,10 @@
     "10705",
     "10706",
     "10707",
-    "10708"
+    "10708",
+    "10709",
+    "10710",
+    "10711"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64772,7 +64796,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144119,
+  "native_total_entries": 144184,
   "packs": [
     {
       "id": "1",
