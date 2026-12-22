@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "b2f4802abe07d6eddddb8aa50aae66e87cd60978",
+    "commit": "23aaca3afd899e5e389874c4bfcbff68380a3472",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "087aa7f1c1e0093c86cd2fc26ce89751295751c4a1dcf422f093a7b9a3522eb9",
-    "pack_count": 8099
+    "catalog_sha256": "610bbd79e2b8d966721c57133d61323bd4046b97925f66557e2639d08ecb7ae0",
+    "pack_count": 8102
   },
   "native_packs": [
     {
@@ -56707,6 +56707,27 @@
       "file": "10716-13月的奇迹.json",
       "name": "13月的奇迹",
       "count": 25
+    },
+    {
+      "id": "10717",
+      "pack_key": "10717",
+      "file": "10717-天使鸡蛋金毛卷（充电）.json",
+      "name": "天使鸡蛋金毛卷（充电）",
+      "count": 16
+    },
+    {
+      "id": "10718",
+      "pack_key": "10718",
+      "file": "10718-正直少年李发卡（充电）.json",
+      "name": "正直少年李发卡（充电）",
+      "count": 10
+    },
+    {
+      "id": "10719",
+      "pack_key": "10719",
+      "file": "10719-黑咕咕.json",
+      "name": "黑咕咕",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64808,7 +64829,10 @@
     "10713",
     "10714",
     "10715",
-    "10716"
+    "10716",
+    "10717",
+    "10718",
+    "10719"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64836,7 +64860,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144279,
+  "native_total_entries": 144325,
   "packs": [
     {
       "id": "1",
