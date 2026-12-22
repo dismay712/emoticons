@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "40c3549de42b42b8cdd88631c9ee47fb3c76d738",
+    "commit": "b2f4802abe07d6eddddb8aa50aae66e87cd60978",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "063484224b321da04ded1e1313585f610953fe23eddb1eac6fe16409e4c3a8de",
-    "pack_count": 8094
+    "catalog_sha256": "087aa7f1c1e0093c86cd2fc26ce89751295751c4a1dcf422f093a7b9a3522eb9",
+    "pack_count": 8099
   },
   "native_packs": [
     {
@@ -56672,6 +56672,41 @@
       "file": "10711-·稀光不早睡·.json",
       "name": "·稀光不早睡·",
       "count": 20
+    },
+    {
+      "id": "10712",
+      "pack_key": "10712",
+      "file": "10712-境界触发者表情包.json",
+      "name": "境界触发者表情包",
+      "count": 15
+    },
+    {
+      "id": "10713",
+      "pack_key": "10713",
+      "file": "10713-2027cny表情包测试.json",
+      "name": "2027cny表情包测试",
+      "count": 15
+    },
+    {
+      "id": "10714",
+      "pack_key": "10714",
+      "file": "10714-BLG冠军收藏集表情包.json",
+      "name": "BLG冠军收藏集表情包",
+      "count": 20
+    },
+    {
+      "id": "10715",
+      "pack_key": "10715",
+      "file": "10715-13月的奇迹动态表情.json",
+      "name": "13月的奇迹动态表情",
+      "count": 20
+    },
+    {
+      "id": "10716",
+      "pack_key": "10716",
+      "file": "10716-13月的奇迹.json",
+      "name": "13月的奇迹",
+      "count": 25
     }
   ],
   "native_pack_keys": [
@@ -64768,7 +64803,12 @@
     "10708",
     "10709",
     "10710",
-    "10711"
+    "10711",
+    "10712",
+    "10713",
+    "10714",
+    "10715",
+    "10716"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64796,7 +64836,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144184,
+  "native_total_entries": 144279,
   "packs": [
     {
       "id": "1",
