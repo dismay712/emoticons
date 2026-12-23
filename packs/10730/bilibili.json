@@ -1,0 +1,32 @@
+[
+  {
+    "name": "麋鹿小姐姐动态表情包",
+    "type": "image",
+    "items": [
+      {
+        "key": "麋鹿小姐姐动态表情包_哇塞",
+        "val": "https://i0.hdslb.com/bfs/garb/339dc7ac4bb653cce5ff824be492ca474b15a5ba.gif"
+      },
+      {
+        "key": "麋鹿小姐姐动态表情包_爱心",
+        "val": "https://i0.hdslb.com/bfs/garb/76cff16e1802c59a14913c050ef2d5b96ae0d358.gif"
+      },
+      {
+        "key": "麋鹿小姐姐动态表情包_小礼物",
+        "val": "https://i0.hdslb.com/bfs/garb/2b32af5dfa83b3f3b79b3ce81bebfdbbeca0ca5f.gif"
+      },
+      {
+        "key": "麋鹿小姐姐动态表情包_救我",
+        "val": "https://i0.hdslb.com/bfs/garb/e6c7b32e972bc3f06a5c4a392b654aaf28d2484d.gif"
+      },
+      {
+        "key": "麋鹿小姐姐动态表情包_庆祝",
+        "val": "https://i0.hdslb.com/bfs/garb/2a724c74a8a4f8f579a0d0f6ee3bae4ae0317981.gif"
+      },
+      {
+        "key": "麋鹿小姐姐动态表情包_圣诞快乐",
+        "val": "https://i0.hdslb.com/bfs/garb/b585578be9036ba8171b239b6272aff2232cd2f3.gif"
+      }
+    ]
+  }
+]
