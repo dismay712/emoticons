@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "624348fdfeb049d9248ff3307edbe5e262dd107b",
+    "commit": "c071d07135eaaf722e3d2a0fa720d2ad55463073",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "61cd459279352051cc14a59ff1420a3279dfa8993c790fcbd0c7f41a2173b6c3",
-    "pack_count": 8117
+    "catalog_sha256": "b1414e10076bbe489aa959af66a569269e70bf79d51bf6f3e7d8037d477cf833",
+    "pack_count": 8120
   },
   "native_packs": [
     {
@@ -56833,6 +56833,27 @@
       "file": "10735-余多多Dudu圣诞魅影收藏集.json",
       "name": "余多多Dudu圣诞魅影收藏集",
       "count": 20
+    },
+    {
+      "id": "10736",
+      "pack_key": "10736",
+      "file": "10736-永雏塔菲老鼠集动态表情.json",
+      "name": "永雏塔菲老鼠集动态表情",
+      "count": 20
+    },
+    {
+      "id": "10737",
+      "pack_key": "10737",
+      "file": "10737-永雏塔菲老鼠集静态表情包.json",
+      "name": "永雏塔菲老鼠集静态表情包",
+      "count": 20
+    },
+    {
+      "id": "10738",
+      "pack_key": "10738",
+      "file": "10738-月咏坂栗圣月咏誓表情包.json",
+      "name": "月咏坂栗圣月咏誓表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64952,7 +64973,10 @@
     "10732",
     "10733",
     "10734",
-    "10735"
+    "10735",
+    "10736",
+    "10737",
+    "10738"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -64980,7 +65004,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144593,
+  "native_total_entries": 144653,
   "packs": [
     {
       "id": "1",
