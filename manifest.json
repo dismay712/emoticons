@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "c071d07135eaaf722e3d2a0fa720d2ad55463073",
+    "commit": "cdae875cd95e3240b23e35e41aa71ded8131996f",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "b1414e10076bbe489aa959af66a569269e70bf79d51bf6f3e7d8037d477cf833",
-    "pack_count": 8120
+    "catalog_sha256": "03ee32f35661e2ab6de19e9f189e615f7796f5dcbaf329fde2b6d3cc6c8bd0b4",
+    "pack_count": 8133
   },
   "native_packs": [
     {
@@ -34320,7 +34320,7 @@
       "pack_key": "7119",
       "file": "7119-暖言猫猫（充电）.json",
       "name": "暖言猫猫（充电）",
-      "count": 20
+      "count": 1
     },
     {
       "id": "7120",
@@ -38842,7 +38842,7 @@
       "pack_key": "7861",
       "file": "7861-土豆逗严肃科普（充电）.json",
       "name": "土豆逗严肃科普（充电）",
-      "count": 9
+      "count": 15
     },
     {
       "id": "7862",
@@ -56854,6 +56854,97 @@
       "file": "10738-月咏坂栗圣月咏誓表情包.json",
       "name": "月咏坂栗圣月咏誓表情包",
       "count": 20
+    },
+    {
+      "id": "10739",
+      "pack_key": "10739",
+      "file": "10739-冬日正经狼咖2.0.json",
+      "name": "冬日正经狼咖2．0",
+      "count": 15
+    },
+    {
+      "id": "10740",
+      "pack_key": "10740",
+      "file": "10740-圣诞星星.json",
+      "name": "圣诞星星",
+      "count": 15
+    },
+    {
+      "id": "10741",
+      "pack_key": "10741",
+      "file": "10741-爱美时刻表情包.json",
+      "name": "爱美时刻表情包",
+      "count": 15
+    },
+    {
+      "id": "10742",
+      "pack_key": "10742",
+      "file": "10742-鎏金之罪表情包.json",
+      "name": "鎏金之罪表情包",
+      "count": 25
+    },
+    {
+      "id": "10743",
+      "pack_key": "10743",
+      "file": "10743-鬼花まりすofficial（充电）.json",
+      "name": "鬼花まりすofficial（充电）",
+      "count": 10
+    },
+    {
+      "id": "10744",
+      "pack_key": "10744",
+      "file": "10744-绪力酱好吃吗（充电）.json",
+      "name": "绪力酱好吃吗（充电）",
+      "count": 15
+    },
+    {
+      "id": "10745",
+      "pack_key": "10745",
+      "file": "10745-梓猫表情包.json",
+      "name": "梓猫表情包",
+      "count": 20
+    },
+    {
+      "id": "10746",
+      "pack_key": "10746",
+      "file": "10746-神明的游戏.json",
+      "name": "神明的游戏",
+      "count": 20
+    },
+    {
+      "id": "10747",
+      "pack_key": "10747",
+      "file": "10747-白雾.json",
+      "name": "白雾",
+      "count": 20
+    },
+    {
+      "id": "10748",
+      "pack_key": "10748",
+      "file": "10748-时米芽表情包.json",
+      "name": "时米芽表情包",
+      "count": 25
+    },
+    {
+      "id": "10749",
+      "pack_key": "10749",
+      "file": "10749-小猫双探.json",
+      "name": "小猫双探",
+      "count": 25
+    },
+    {
+      "id": "10750",
+      "pack_key": "10750",
+      "file": "10750-綿綿糯米冰·烟花.json",
+      "name": "綿綿糯米冰·烟花",
+      "count": 15
+    },
+    {
+      "id": "10751",
+      "pack_key": "10751",
+      "file": "10751-喜欢你喵.json",
+      "name": "喜欢你喵",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -64976,7 +65067,20 @@
     "10735",
     "10736",
     "10737",
-    "10738"
+    "10738",
+    "10739",
+    "10740",
+    "10741",
+    "10742",
+    "10743",
+    "10744",
+    "10745",
+    "10746",
+    "10747",
+    "10748",
+    "10749",
+    "10750",
+    "10751"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65004,7 +65108,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144653,
+  "native_total_entries": 144880,
   "packs": [
     {
       "id": "1",
