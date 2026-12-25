@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "cf2b9734fa2e046b2941ac72b9b89fd8edb2ff1f",
+    "commit": "62bbbe9590acf26aeee3258cdf2335ce6f5269db",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "106960ceff5081a5f73eb31e3b618d646120c7561bdcd76474e05c5bd7b4775f",
-    "pack_count": 8138
+    "catalog_sha256": "32ba664bd7b25a2d63d66cc8e0b1cfde2a9ee8c74c16e881311209bf60148d83",
+    "pack_count": 8139
   },
   "native_packs": [
     {
@@ -56980,6 +56980,13 @@
       "file": "10756-阿梓溯光奇旅表情包.json",
       "name": "阿梓溯光奇旅表情包",
       "count": 20
+    },
+    {
+      "id": "10757",
+      "pack_key": "10757",
+      "file": "10757-夜的昼鸣曲.json",
+      "name": "夜的昼鸣曲",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -65120,7 +65127,8 @@
     "10753",
     "10754",
     "10755",
-    "10756"
+    "10756",
+    "10757"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65148,7 +65156,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144996,
+  "native_total_entries": 145016,
   "packs": [
     {
       "id": "1",
