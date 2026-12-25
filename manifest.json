@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "cdae875cd95e3240b23e35e41aa71ded8131996f",
+    "commit": "cf2b9734fa2e046b2941ac72b9b89fd8edb2ff1f",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "03ee32f35661e2ab6de19e9f189e615f7796f5dcbaf329fde2b6d3cc6c8bd0b4",
-    "pack_count": 8133
+    "catalog_sha256": "106960ceff5081a5f73eb31e3b618d646120c7561bdcd76474e05c5bd7b4775f",
+    "pack_count": 8138
   },
   "native_packs": [
     {
@@ -34320,7 +34320,7 @@
       "pack_key": "7119",
       "file": "7119-暖言猫猫（充电）.json",
       "name": "暖言猫猫（充电）",
-      "count": 1
+      "count": 20
     },
     {
       "id": "7120",
@@ -56945,6 +56945,41 @@
       "file": "10751-喜欢你喵.json",
       "name": "喜欢你喵",
       "count": 20
+    },
+    {
+      "id": "10752",
+      "pack_key": "10752",
+      "file": "10752-帅气迷人小草草（充电）.json",
+      "name": "帅气迷人小草草（充电）",
+      "count": 20
+    },
+    {
+      "id": "10753",
+      "pack_key": "10753",
+      "file": "10753-诸葛墨镜（充电）.json",
+      "name": "诸葛墨镜（充电）",
+      "count": 12
+    },
+    {
+      "id": "10754",
+      "pack_key": "10754",
+      "file": "10754-潮光典藏表情包.json",
+      "name": "潮光典藏表情包",
+      "count": 25
+    },
+    {
+      "id": "10755",
+      "pack_key": "10755",
+      "file": "10755-崔兔子表情包.json",
+      "name": "崔兔子表情包",
+      "count": 20
+    },
+    {
+      "id": "10756",
+      "pack_key": "10756",
+      "file": "10756-阿梓溯光奇旅表情包.json",
+      "name": "阿梓溯光奇旅表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -65080,7 +65115,12 @@
     "10748",
     "10749",
     "10750",
-    "10751"
+    "10751",
+    "10752",
+    "10753",
+    "10754",
+    "10755",
+    "10756"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65108,7 +65148,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 144880,
+  "native_total_entries": 144996,
   "packs": [
     {
       "id": "1",
