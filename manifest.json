@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "62bbbe9590acf26aeee3258cdf2335ce6f5269db",
+    "commit": "61a6aeca2e03512294717f261a45b2068ee0e580",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "32ba664bd7b25a2d63d66cc8e0b1cfde2a9ee8c74c16e881311209bf60148d83",
-    "pack_count": 8139
+    "catalog_sha256": "a5063eefc2d6f9c650a1374289f2cb5e47155c6c679456b3df13c6660b7d0f8a",
+    "pack_count": 8140
   },
   "native_packs": [
     {
@@ -56987,6 +56987,13 @@
       "file": "10757-夜的昼鸣曲.json",
       "name": "夜的昼鸣曲",
       "count": 20
+    },
+    {
+      "id": "10758",
+      "pack_key": "10758",
+      "file": "10758-超绝可爱无邪酱（充电）.json",
+      "name": "超绝可爱无邪酱（充电）",
+      "count": 12
     }
   ],
   "native_pack_keys": [
@@ -65128,7 +65135,8 @@
     "10754",
     "10755",
     "10756",
-    "10757"
+    "10757",
+    "10758"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65156,7 +65164,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 145016,
+  "native_total_entries": 145028,
   "packs": [
     {
       "id": "1",
