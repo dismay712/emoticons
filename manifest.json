@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "b79540ed57bb99484fb1a423c81c8e75e2fd4509",
+    "commit": "6504fbba771b31ddcb547b2dfc9695ca9632fe8e",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "9b03bd5b3bbc97851fa4687d712d6b79e75004d36d24df280619135fcbdf0764",
-    "pack_count": 8141
+    "catalog_sha256": "3b524a935787ca95e6811ec9d318bbc02d1b0d1fa1b98077a599e67c587c2e60",
+    "pack_count": 8143
   },
   "native_packs": [
     {
@@ -57001,6 +57001,20 @@
       "file": "10759-2026露早GOGO表情包.json",
       "name": "2026露早GOGO表情包",
       "count": 20
+    },
+    {
+      "id": "10760",
+      "pack_key": "10760",
+      "file": "10760-朝阳不吐不快（充电）.json",
+      "name": "朝阳不吐不快（充电）",
+      "count": 20
+    },
+    {
+      "id": "10761",
+      "pack_key": "10761",
+      "file": "10761-阿正的深夜放送（充电）.json",
+      "name": "阿正的深夜放送（充电）",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -65144,7 +65158,9 @@
     "10756",
     "10757",
     "10758",
-    "10759"
+    "10759",
+    "10760",
+    "10761"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65172,7 +65188,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 145048,
+  "native_total_entries": 145088,
   "packs": [
     {
       "id": "1",
