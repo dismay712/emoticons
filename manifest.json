@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "61a6aeca2e03512294717f261a45b2068ee0e580",
+    "commit": "b79540ed57bb99484fb1a423c81c8e75e2fd4509",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "a5063eefc2d6f9c650a1374289f2cb5e47155c6c679456b3df13c6660b7d0f8a",
-    "pack_count": 8140
+    "catalog_sha256": "9b03bd5b3bbc97851fa4687d712d6b79e75004d36d24df280619135fcbdf0764",
+    "pack_count": 8141
   },
   "native_packs": [
     {
@@ -56994,6 +56994,13 @@
       "file": "10758-超绝可爱无邪酱（充电）.json",
       "name": "超绝可爱无邪酱（充电）",
       "count": 12
+    },
+    {
+      "id": "10759",
+      "pack_key": "10759",
+      "file": "10759-2026露早GOGO表情包.json",
+      "name": "2026露早GOGO表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -65136,7 +65143,8 @@
     "10755",
     "10756",
     "10757",
-    "10758"
+    "10758",
+    "10759"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65164,7 +65172,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 145028,
+  "native_total_entries": 145048,
   "packs": [
     {
       "id": "1",
