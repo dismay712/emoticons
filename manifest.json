@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "6504fbba771b31ddcb547b2dfc9695ca9632fe8e",
+    "commit": "5a1a24974d134dfe5bc8e2e9653f6403b52c26b8",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "3b524a935787ca95e6811ec9d318bbc02d1b0d1fa1b98077a599e67c587c2e60",
-    "pack_count": 8143
+    "catalog_sha256": "9cb89910caf687a67b3febda85e0498569630d03f2cdd38c3e0a9169dfaf3fbd",
+    "pack_count": 8144
   },
   "native_packs": [
     {
@@ -57015,6 +57015,13 @@
       "file": "10761-阿正的深夜放送（充电）.json",
       "name": "阿正的深夜放送（充电）",
       "count": 20
+    },
+    {
+      "id": "10762",
+      "pack_key": "10762",
+      "file": "10762-2026最美的夜静态表情包.json",
+      "name": "2026最美的夜静态表情包",
+      "count": 15
     }
   ],
   "native_pack_keys": [
@@ -65160,7 +65167,8 @@
     "10758",
     "10759",
     "10760",
-    "10761"
+    "10761",
+    "10762"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65188,7 +65196,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 145088,
+  "native_total_entries": 145103,
   "packs": [
     {
       "id": "1",
