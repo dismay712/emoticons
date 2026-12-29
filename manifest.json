@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "5a1a24974d134dfe5bc8e2e9653f6403b52c26b8",
+    "commit": "64fac75c23daf6c83e5444e16fce19fe3469c001",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "9cb89910caf687a67b3febda85e0498569630d03f2cdd38c3e0a9169dfaf3fbd",
-    "pack_count": 8144
+    "catalog_sha256": "efbfcf02a9458264079abf5c3e0d7377e4a0c670ea22f2244f96f1d7f8985673",
+    "pack_count": 8148
   },
   "native_packs": [
     {
@@ -57022,6 +57022,34 @@
       "file": "10762-2026最美的夜静态表情包.json",
       "name": "2026最美的夜静态表情包",
       "count": 15
+    },
+    {
+      "id": "10763",
+      "pack_key": "10763",
+      "file": "10763-阿虚-Kurv（充电）.json",
+      "name": "阿虚-Kurv（充电）",
+      "count": 14
+    },
+    {
+      "id": "10764",
+      "pack_key": "10764",
+      "file": "10764-梦限大表情包.json",
+      "name": "梦限大表情包",
+      "count": 25
+    },
+    {
+      "id": "10765",
+      "pack_key": "10765",
+      "file": "10765-小苍的动态表情包.json",
+      "name": "小苍的动态表情包",
+      "count": 15
+    },
+    {
+      "id": "10766",
+      "pack_key": "10766",
+      "file": "10766-小苍静态表情.json",
+      "name": "小苍静态表情",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -65168,7 +65196,11 @@
     "10759",
     "10760",
     "10761",
-    "10762"
+    "10762",
+    "10763",
+    "10764",
+    "10765",
+    "10766"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65196,7 +65228,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 145103,
+  "native_total_entries": 145177,
   "packs": [
     {
       "id": "1",
