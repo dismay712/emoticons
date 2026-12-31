@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "5749197b1430eaf72497c7ef0d9aabf2ff9e86ce",
+    "commit": "2a78c8927ed8d5c7275ee07f98003dec790f8da0",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "00129932dfa0ba70fe40d62692ea1750a83706a605dbf747cb1c06d90163d459",
-    "pack_count": 8154
+    "catalog_sha256": "4c1397e4c6014571be5364228bf1b2176185719922c1363945d788cc41d5ef01",
+    "pack_count": 8157
   },
   "native_packs": [
     {
@@ -56993,7 +56993,7 @@
       "pack_key": "10758",
       "file": "10758-超绝可爱无邪酱（充电）.json",
       "name": "超绝可爱无邪酱（充电）",
-      "count": 12
+      "count": 18
     },
     {
       "id": "10759",
@@ -57092,6 +57092,27 @@
       "file": "10772-水浒传表情包.json",
       "name": "水浒传表情包",
       "count": 25
+    },
+    {
+      "id": "10773",
+      "pack_key": "10773",
+      "file": "10773-天使小白猫2.json",
+      "name": "天使小白猫2",
+      "count": 15
+    },
+    {
+      "id": "10774",
+      "pack_key": "10774",
+      "file": "10774-治愈小黑猫.json",
+      "name": "治愈小黑猫",
+      "count": 20
+    },
+    {
+      "id": "10775",
+      "pack_key": "10775",
+      "file": "10775-非烟Mew表情包.json",
+      "name": "非烟Mew表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -65248,7 +65269,10 @@
     "10769",
     "10770",
     "10771",
-    "10772"
+    "10772",
+    "10773",
+    "10774",
+    "10775"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65276,7 +65300,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 145292,
+  "native_total_entries": 145353,
   "packs": [
     {
       "id": "1",
