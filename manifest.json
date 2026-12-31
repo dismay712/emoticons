@@ -8,10 +8,10 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "ec5f50b50900d397a85914ef8fe24594371ebf54",
+    "commit": "5749197b1430eaf72497c7ef0d9aabf2ff9e86ce",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "5fa70be742876e2a5a6289480d237433820c5fcb22630acc8976a65b310a7cdf",
+    "catalog_sha256": "00129932dfa0ba70fe40d62692ea1750a83706a605dbf747cb1c06d90163d459",
     "pack_count": 8154
   },
   "native_packs": [
