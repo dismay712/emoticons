@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "2a78c8927ed8d5c7275ee07f98003dec790f8da0",
+    "commit": "7dbac6727a99fcbf4badc2fe15fa6c35f5acacc5",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "4c1397e4c6014571be5364228bf1b2176185719922c1363945d788cc41d5ef01",
-    "pack_count": 8157
+    "catalog_sha256": "8ef445eb9f2e90e0f1a9097fbfc30172196e4207bec799077f182190fd44ee1d",
+    "pack_count": 8158
   },
   "native_packs": [
     {
@@ -57113,6 +57113,13 @@
       "file": "10775-非烟Mew表情包.json",
       "name": "非烟Mew表情包",
       "count": 20
+    },
+    {
+      "id": "10776",
+      "pack_key": "10776",
+      "file": "10776-自成微光.json",
+      "name": "自成微光",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -65272,7 +65279,8 @@
     "10772",
     "10773",
     "10774",
-    "10775"
+    "10775",
+    "10776"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65300,7 +65308,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 145353,
+  "native_total_entries": 145373,
   "packs": [
     {
       "id": "1",
