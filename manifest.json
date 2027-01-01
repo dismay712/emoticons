@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "7dbac6727a99fcbf4badc2fe15fa6c35f5acacc5",
+    "commit": "fea701f9d7a0a0a03bb44ce101d4268f1c3d6b76",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "8ef445eb9f2e90e0f1a9097fbfc30172196e4207bec799077f182190fd44ee1d",
-    "pack_count": 8158
+    "catalog_sha256": "ea84f2e7c78dc64443c73d04d8a221e6e122913b72f6bc20fbcfb5e797e96d4e",
+    "pack_count": 8159
   },
   "native_packs": [
     {
@@ -57120,6 +57120,13 @@
       "file": "10776-自成微光.json",
       "name": "自成微光",
       "count": 20
+    },
+    {
+      "id": "10777",
+      "pack_key": "10777",
+      "file": "10777-龙灵子·圣月狼神2027.json",
+      "name": "龙灵子·圣月狼神2027",
+      "count": 15
     }
   ],
   "native_pack_keys": [
@@ -65280,7 +65287,8 @@
     "10773",
     "10774",
     "10775",
-    "10776"
+    "10776",
+    "10777"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65308,7 +65316,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 145373,
+  "native_total_entries": 145388,
   "packs": [
     {
       "id": "1",
