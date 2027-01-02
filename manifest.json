@@ -8,11 +8,11 @@
   "upstream": {
     "repository": "lrhtony/BiliEmoji-cron",
     "ref": "master",
-    "commit": "fea701f9d7a0a0a03bb44ce101d4268f1c3d6b76",
+    "commit": "766a4ec9401ad93dfe4e3e314b1a39fd8cd71bf6",
     "directory": "list",
     "catalog_file": "sources/upstream.json.gz",
-    "catalog_sha256": "ea84f2e7c78dc64443c73d04d8a221e6e122913b72f6bc20fbcfb5e797e96d4e",
-    "pack_count": 8159
+    "catalog_sha256": "c2ad4dd4061a103b8cd2317ed3d00d9a1a95a6430aef45e6579218ada00af310",
+    "pack_count": 8160
   },
   "native_packs": [
     {
@@ -57127,6 +57127,13 @@
       "file": "10777-龙灵子·圣月狼神2027.json",
       "name": "龙灵子·圣月狼神2027",
       "count": 15
+    },
+    {
+      "id": "10780",
+      "pack_key": "10780",
+      "file": "10780-一生蓝白表情包.json",
+      "name": "一生蓝白表情包",
+      "count": 20
     }
   ],
   "native_pack_keys": [
@@ -65288,7 +65295,8 @@
     "10774",
     "10775",
     "10776",
-    "10777"
+    "10777",
+    "10780"
   ],
   "native_empty_pack_keys": [
     "431",
@@ -65316,7 +65324,7 @@
     "9813-54b6a7e6",
     "10648"
   ],
-  "native_total_entries": 145388,
+  "native_total_entries": 145408,
   "packs": [
     {
       "id": "1",
